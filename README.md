@@ -4,13 +4,14 @@
 
 *Timelapse de una partida real del 8 de diciembre de 2026: el robot juega con negras y da mate en 34 jugadas suyas. Son las 34 fotos de la cámara fija tomadas tras cada jugada (no es un vídeo continuo), recortadas para mostrar solo el robot y el tablero.*
 
-Proyecto del curso **Robótica Avanzada** (Mecatrónica, UTEC) de **José Rey Solé** ([@jose-rey-sole](https://github.com/jose-rey-sole)), desarrollado en equipo.
+Proyecto del curso **Robótica Avanzada** (Mecatrónica, UTEC).
 
-> ⚠️ **COMPLETAR antes de publicar:** equipo `[nombres de los integrantes]` · profesor `[nombre]` · feria `[nombre y fecha de la feria]`. Ver también las secciones «Mi contribución» y «Aporte del equipo».
+**Equipo:** [José Rey Solé](https://github.com/jose-rey-sole), Alessandro Cartagena Estremadoyro y Marcelo Marinios Herrera.  
+**Profesor:** Oscar Ramos.
 
 ## Resumen
 
-Un brazo robótico SO-101 de bajo costo juega partidas de ajedrez completas, con piezas físicas, contra personas. El motor es **Stockfish**, con Elo ajustable desde el visor (de 1350 a 2850), y el brazo juega con negras. Una persona mueve sus piezas a mano; el sistema lee la jugada con una **cámara fija**, decide la respuesta, la ejecuta con el brazo y corrige con una **cámara montada en la muñeca** antes de agarrar cada pieza. El proyecto ganó la feria `[COMPLETAR: nombre/fecha]` y fue seleccionado para **Demo Mode**.
+Un brazo robótico SO-101 de bajo costo juega partidas de ajedrez completas, con piezas físicas, contra personas. El motor es **Stockfish**, con Elo ajustable desde el visor (de 1350 a 2850), y el brazo juega con negras. Una persona mueve sus piezas a mano; el sistema lee la jugada con una **cámara fija**, decide la respuesta, la ejecuta con el brazo y corrige con una **cámara montada en la muñeca** antes de agarrar cada pieza. El proyecto ganó la feria y fue seleccionado para **Demo Mode**.
 
 El sistema combina visión con dos cámaras, detección y clasificación de piezas con redes neuronales, corrección visual de la posición del agarre (PBVS e IBVS), cinemática inversa calibrada, optimización de trayectorias y control dinámico del brazo. Más abajo se detalla qué técnica está realmente en el flujo de la partida y cuál es solo un módulo experimental.
 
@@ -78,30 +79,6 @@ Hay **dos caminos de movimiento** que conviven en el código:
 | **Control dinámico** | `src/dinamica/`, `src/calibrado/suave.py` | Identificación del modelo dinámico y varios controladores del curso (dinámica inversa, Slotine-Li, deslizantes, impedancia). En la partida se usa Slotine-Li |
 | **Reinforcement Learning** | `src/rl/` | ⚠️ **No forma parte del flujo del ajedrez.** Es un experimento de PPO en Isaac Lab sobre una tarea de llegar a una pose de juntas; solo hay corridas de prueba. Ver `src/rl/LEEME.md` |
 | **VLA (SmolVLA)** | `src/vision_smolvla/` | Experimento de centrado con un modelo de lenguaje-visión-acción. Opcional |
-
-## Mi contribución
-
-> ⚠️ **COMPLETAR.** El texto de abajo es un **borrador basado en el reparto previsto en la especificación inicial del proyecto y en el código de este repositorio**. El repositorio no registra quién escribió cada parte: confírmalo o corrígelo antes de publicar.
-
-*Robótica y percepción:*
-
-- Planificador de movimiento del brazo: cinemática inversa, trayectorias, secuencia de agarre y suelta, capturas y enroque (`src/control/`, `src/calibrado/`).
-- Percepción: detección de ocupación y de la jugada humana, centrado fino con la cámara de muñeca, redes de percepción y el detector YOLO (`src/camera_calib/`, `src/vision_red/`, `src/vision_yolo/`).
-- Calibración geométrica del robot y del tablero, identificación del modelo dinámico y controladores (`src/calibrado/`, `src/dinamica/`).
-
-`[COMPLETAR: lo que hiciste tú y no esté arriba, con ejemplos concretos]`
-
-## Aporte del equipo
-
-> ⚠️ **COMPLETAR.** Escribe aquí quién hizo qué. Partes del repositorio que probablemente haya que atribuir: el gestor de partida y la lectura de jugadas (`src/control/jugar.py`, `vision_temporal.py`), el visor web (`src/control/visor/`), y el diseño físico (tablero, piezas y montaje, en `hardware/`).
-
-| Integrante | Aporte |
-|---|---|
-| `[nombre]` | `[…]` |
-| `[nombre]` | `[…]` |
-| José Rey Solé | Ver «Mi contribución» |
-
-Profesor: `[nombre]`.
 
 ## Resultados
 

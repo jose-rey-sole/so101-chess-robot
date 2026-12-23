@@ -9,9 +9,9 @@ La tabla indica la licencia declarada por cada proyecto; no es asesoría legal. 
 | Componente | Dónde | Licencia | Verificado |
 |---|---|---|---|
 | Piezas de ajedrez **Maestro** (sadsnake1, vía Lichess) | `src/control/visor/web/piezas/*.svg` | ⚠️ CC BY-NC-SA 4.0 (**no comercial**, compartir igual) | Citada en el README original del proyecto; confirmar en el [COPYING de Lichess](https://github.com/lichess-org/lila/blob/master/COPYING.md) |
-| Modelos 3D del brazo SO-101 (base, soportes de motor, eslabones) | `hardware/model/`, `hardware/fusion_export/` | Apache-2.0 (diseño abierto SO-101 / SO-ARM100, TheRobotStudio) | ⚠️ **Sin verificar**: no hay archivo de licencia en esta carpeta. Confirmar en el repositorio original antes de publicar las mallas |
-| Pinza **Robonine** (cremallera-piñón) | `hardware/model/` | ⚠️ **No verificada** | Confirmar la licencia del diseño Robonine antes de publicar sus mallas |
-| Dedos, almohadillas TPU, tablón, tablero, soportes de cámara, **piezas de ajedrez impresas** | `hardware/` | ⚠️ Autoría **por confirmar** | Están en el documento Fusion `Robot_workspace_prueba_gripper` del equipo, pero este repositorio no dice quién diseñó cada componente ni de dónde salen las piezas (¿Maestro?, ¿propias?). Completar antes de publicar |
+| Modelos 3D del brazo SO-101 (base, soportes de motor, eslabones) | `hardware/model/`, `hardware/fusion_export/` | Apache-2.0, ver [`licenses/Apache-2.0.txt`](licenses/Apache-2.0.txt) (diseño abierto [SO-ARM100 / SO-101](https://github.com/TheRobotStudio/SO-ARM100), TheRobotStudio) | Licencia declarada en el repositorio original |
+| Pinza **Robonine** (cremallera-piñón) | `hardware/model/`, `hardware/fusion_export/` | CERN-OHL-P-2.0 para CAD y mallas ([repositorio original](https://github.com/roboninecom/SO-ARM100-101-Parallel-Gripper), © Robonine); las versiones hasta v0.3.1 se publicaron bajo GPL-3.0 | Licencia declarada en el repositorio original; aquí no consta de qué versión salió el CAD |
+| Dedos, almohadillas TPU, tablón, tablero, soportes de cámara, piezas de ajedrez impresas | `hardware/` | Sin licencia propia declarada | Forman parte del documento Fusion `Robot_workspace_prueba_gripper` del equipo |
 | Servo STS3215 (geometría del CAD) | `hardware/model/` | ⚠️ Origen **por confirmar** | Puede ser CAD del fabricante (Feetech) o una versión simplificada |
 | Calibraciones, pesos de red (`red_casillas.pt`, `red_muneca.pt`), datos y resultados | `calibration/`, `src/*/`, `results/` | Propios del equipo | Sí |
 
@@ -36,8 +36,8 @@ La tabla indica la licencia declarada por cada proyecto; no es asesoría legal. 
 - Datasets de fotos (`vision_yolo/dataset*`, `real_nueva/`), que contienen el entorno del laboratorio y a veces a personas.
 - CAD completo (`.step`, `.f3d`) y la carpeta `vendor/` (SDK y pyserial; se instalan con pip).
 
-## Implicaciones a decidir antes de publicar
+## Notas sobre licencias
 
 1. **GPL de python-chess y Stockfish.** Si distribuyes el proyecto como un todo, lo más simple es licenciar el código propio bajo GPL-3.0-or-later. Si prefieres una licencia permisiva (MIT/Apache-2.0), consulta si basta con declarar python-chess como dependencia externa.
 2. **Piezas Maestro (no comercial).** Mantén esos SVG bajo CC BY-NC-SA 4.0 con atribución, o sustitúyelos por piezas propias si quieres uso comercial.
-3. **Mallas de la pinza Robonine y del SO-101.** Confirma su licencia (ver tabla) antes de publicar `hardware/`. Si no puedes confirmarla, quita las mallas de esas piezas y deja solo los parámetros.
+3. **Mallas de la pinza Robonine y del SO-101.** Conservan la licencia de sus proyectos originales (ver la tabla).
