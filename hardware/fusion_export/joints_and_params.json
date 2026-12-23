@@ -1,0 +1,726 @@
+{
+ "document": "Robot_workspace_prueba_gripper",
+ "units_exported": "mm (joint origins), rad",
+ "joints": [
+  {
+   "name": "J_shoulder_pan",
+   "fusion_type": 1,
+   "origin_mm": [
+    -4.731507043060439e-15,
+    -8.881784197001252e-15,
+    64.80000000000001
+   ],
+   "occ_one": "Rotation_Pitch_SO101 v8:1",
+   "occ_two": "Base_SO101 v12:1",
+   "axis_fusion": [
+    -3.2869204384208807e-32,
+    -1.8503717077085778e-17,
+    -1.0
+   ],
+   "limits_rad": [
+    -1.9198600000002404,
+    1.9198600000002404
+   ]
+  },
+  {
+   "name": "J_shoulder_lift",
+   "fusion_type": 1,
+   "origin_mm": [
+    18.278000000000002,
+    30.39899999963658,
+    118.99999995835473
+   ],
+   "occ_one": "Upper_arm_SO101 v9:1",
+   "occ_two": "Rotation_Pitch_SO101 v8:1",
+   "axis_fusion": [
+    -0.9999999999500039,
+    -9.999238475237078e-06,
+    8.726204517842517e-08
+   ],
+   "limits_rad": [
+    -0.1941300000004421,
+    3.296530000000676
+   ]
+  },
+  {
+   "name": "J_elbow_flex",
+   "fusion_type": 1,
+   "origin_mm": [
+    18.279,
+    -81.59999999986465,
+    149.20000001550844
+   ],
+   "occ_one": "Under_arm_SO101 v12:1",
+   "occ_two": "Upper_arm_SO101 v9:1",
+   "axis_fusion": [
+    -0.9999999999500042,
+    -9.999238475284777e-06,
+    8.726203801344044e-08
+   ],
+   "limits_rad": [
+    -3.266669999999989,
+    0.11332999999969248
+   ]
+  },
+  {
+   "name": "J_wrist_flex",
+   "fusion_type": 1,
+   "origin_mm": [
+    18.27799999992135,
+    53.387999999920666,
+    150.9619999909883
+   ],
+   "occ_one": "Wrist_Roll_Pitch_SO100 v15:1",
+   "occ_two": "Under_arm_SO101 v12:1",
+   "axis_fusion": [
+    -0.9999619259138799,
+    6.681443757582117e-05,
+    0.008725953153449251
+   ],
+   "limits_rad": [
+    -1.633970000000155,
+    1.6821499999994514
+   ]
+  },
+  {
+   "name": "J_wrist_roll_Robonine",
+   "fusion_type": 1,
+   "origin_mm": [
+    -7.06,
+    111.46000000000001,
+    151.69
+   ],
+   "occ_one": "Wrist_Roll_Pitch_SO100 v15:1",
+   "occ_two": "RB9.01.062.000 Gripper:2",
+   "axis_fusion": [
+    -2.3581397251559895e-18,
+    0.9999499987500625,
+    -0.009999999987499699
+   ],
+   "limits_rad": [
+    -2.7471482426390748,
+    2.8379053637427796
+   ]
+  },
+  {
+   "name": "J_engranaje",
+   "fusion_type": 1,
+   "origin_mm": [
+    -7.06,
+    167.00778120262612,
+    151.13449441269432
+   ],
+   "occ_one": "RB9.01.062.010 Main frame_125 follower:1",
+   "occ_two": "RB9.01.062.040 Gear for gripper_ISO - Spur gear 0.8M 18T 20PA 5FW ---S18B10H8L6.0S1:1",
+   "axis_fusion": [
+    2.66981963870145e-17,
+    -0.9999499987500625,
+    0.00999999998749995
+   ],
+   "limits_rad": [
+    0.0,
+    5.555383009097951
+   ]
+  },
+  {
+   "name": "J_dedo_1",
+   "fusion_type": 2,
+   "origin_mm": [
+    -52.28793081065703,
+    245.36605437703054,
+    156.62589069991557
+   ],
+   "occ_one": "RB9.01.062.010 Main frame_125 follower:1",
+   "occ_two": "Dedo_robusto_1:1",
+   "axis_fusion": [
+    -1.0000000000000007,
+    -8.690029493976464e-19,
+    1.2519561667956539e-17
+   ],
+   "limits_mm": [
+    0.0,
+    40.0
+   ]
+  },
+  {
+   "name": "J_dedo_2",
+   "fusion_type": 2,
+   "origin_mm": [
+    38.167930810657026,
+    245.24056028836122,
+    144.07710930343075
+   ],
+   "occ_one": "RB9.01.062.010 Main frame_125 follower:1",
+   "occ_two": "Dedo_robusto_2:1",
+   "axis_fusion": [
+    -1.0000000000000007,
+    -8.690029493976464e-19,
+    1.2519561667956539e-17
+   ],
+   "limits_mm": [
+    -40.0,
+    0.0
+   ]
+  }
+ ],
+ "parameters": [
+  {
+   "name": "sq",
+   "expression": "30 mm",
+   "value_cm_or_rad": 3.0,
+   "comment": "Tamano de casilla del tablero real (25x25 cm, casillas de ~3 cm). Zona de juego = 8*sq x 8*sq = 240 x 240 mm"
+  },
+  {
+   "name": "base_offset",
+   "expression": "90 mm",
+   "value_cm_or_rad": 9.0,
+   "comment": "Distancia del eje de la base al BORDE CERCANO del tablero (1a fila a base_offset + sq/2)"
+  },
+  {
+   "name": "marker_size",
+   "expression": "25 mm",
+   "value_cm_or_rad": 2.5,
+   "comment": "Lado del cuadrado reservado por marcador ArUco (solo ubicacion/tamano, sin imagen)"
+  },
+  {
+   "name": "marker_margin",
+   "expression": "10 mm",
+   "value_cm_or_rad": 1.0,
+   "comment": "Distancia fija del marcador al borde del tablero (en X e Y)"
+  },
+  {
+   "name": "marker_t",
+   "expression": "0.5 mm",
+   "value_cm_or_rad": 0.05,
+   "comment": "Espesor de la lamina que representa cada marcador"
+  },
+  {
+   "name": "plate_margin",
+   "expression": "15 mm",
+   "value_cm_or_rad": 1.5,
+   "comment": "Margen de la placa mas alla de los elementos (zona libre para abrazaderas)"
+  },
+  {
+   "name": "plate_t",
+   "expression": "18 mm",
+   "value_cm_or_rad": 1.8,
+   "comment": "Espesor del tablon de madera (18 mm), debajo de z=0"
+  },
+  {
+   "name": "board_t",
+   "expression": "10 mm",
+   "value_cm_or_rad": 1.0,
+   "comment": "Espesor del tablero de ajedrez real (~1 cm)"
+  },
+  {
+   "name": "dark_t",
+   "expression": "0.6 mm",
+   "value_cm_or_rad": 0.06,
+   "comment": "Relieve de las casillas oscuras"
+  },
+  {
+   "name": "disc_cols",
+   "expression": "3",
+   "value_cm_or_rad": 3.0,
+   "comment": "Casillas (de lado sq) de cada zona de descarte a lo largo de X"
+  },
+  {
+   "name": "disc_rows",
+   "expression": "5",
+   "value_cm_or_rad": 5.0,
+   "comment": "Casillas de cada zona de descarte a lo largo de Y (3x5 = 15 piezas)"
+  },
+  {
+   "name": "base_half_w",
+   "expression": "55.5 mm",
+   "value_cm_or_rad": 5.550000000000001,
+   "comment": "Semiancho de la huella de la base SO-101 (medido en el modelo)"
+  },
+  {
+   "name": "base_back",
+   "expression": "61.2 mm",
+   "value_cm_or_rad": 6.120000000000001,
+   "comment": "Huella de la base por detras del eje (medido en el modelo)"
+  },
+  {
+   "name": "base_front",
+   "expression": "25.8 mm",
+   "value_cm_or_rad": 2.58,
+   "comment": "Huella de la base por delante del eje (medido en el modelo)"
+  },
+  {
+   "name": "hole_d",
+   "expression": "6.5 mm",
+   "value_cm_or_rad": 0.65,
+   "comment": "Diametro de los orificios de esquina de la placa (tornillo/abrazadera)"
+  },
+  {
+   "name": "cam_h",
+   "expression": "350 mm",
+   "value_cm_or_rad": 35.0,
+   "comment": "Altura del lente de la camara fija sobre la cara superior del tablero"
+  },
+  {
+   "name": "cam_body",
+   "expression": "32 mm",
+   "value_cm_or_rad": 3.2,
+   "comment": "Lado del modulo de camara UVC (32x32 mm, Optional/ del repo oficial)"
+  },
+  {
+   "name": "cam_body_h",
+   "expression": "12 mm",
+   "value_cm_or_rad": 1.2000000000000002,
+   "comment": "Alto de referencia del modulo de camara"
+  },
+  {
+   "name": "plate_xmax",
+   "expression": "plate_W / 2",
+   "value_cm_or_rad": 30.0,
+   "comment": "Semiancho de la placa (+-X)"
+  },
+  {
+   "name": "plate_ymin",
+   "expression": "base_back + plate_margin + plate_slack / 2",
+   "value_cm_or_rad": 9.559999999999999,
+   "comment": "Magnitud del borde trasero de la placa (y = -plate_ymin)"
+  },
+  {
+   "name": "plate_ymax",
+   "expression": "plate_ymax_min + plate_slack / 2",
+   "value_cm_or_rad": 40.44,
+   "comment": "Borde delantero de la placa (y = +plate_ymax)"
+  },
+  {
+   "name": "T_base_to_board_x",
+   "expression": "-4 * sq",
+   "value_cm_or_rad": -12.0,
+   "comment": "Transformacion base->tablero (esquina a1): X. Solo traslacion, sin rotacion"
+  },
+  {
+   "name": "T_base_to_board_y",
+   "expression": "base_offset",
+   "value_cm_or_rad": 9.0,
+   "comment": "Transformacion base->tablero (esquina a1): Y"
+  },
+  {
+   "name": "T_base_to_board_z",
+   "expression": "0 mm",
+   "value_cm_or_rad": 0.0,
+   "comment": "Transformacion base->tablero (esquina a1): Z (base y tablero comparten el plano z=0; tablero sube board_t)"
+  },
+  {
+   "name": "reach90_min",
+   "expression": "55 mm",
+   "value_cm_or_rad": 5.5,
+   "comment": "Alcance minimo punta, pinza vertical 90 grados (cinematica URDF, rodillo 90)"
+  },
+  {
+   "name": "reach90_max",
+   "expression": "273.5 mm",
+   "value_cm_or_rad": 27.35,
+   "comment": "Alcance maximo punta, pinza vertical 90 grados"
+  },
+  {
+   "name": "reach45_min",
+   "expression": "169.5 mm",
+   "value_cm_or_rad": 16.95,
+   "comment": "Alcance minimo punta, pinza a 45 grados"
+  },
+  {
+   "name": "reach45_max",
+   "expression": "393.5 mm",
+   "value_cm_or_rad": 39.35,
+   "comment": "Alcance maximo punta, pinza a 45 grados"
+  },
+  {
+   "name": "reach_min_practical",
+   "expression": "80 mm",
+   "value_cm_or_rad": 8.0,
+   "comment": "Minimo practico aproximado con colisiones (casco convexo) a 90 grados; VERIFICAR en el robot real"
+  },
+  {
+   "name": "cam_post_x",
+   "expression": "4 * sq + 60 mm",
+   "value_cm_or_rad": 18.0,
+   "comment": "Posicion X del eje del poste (fuera del tablero, de los marcadores y de los descartes)"
+  },
+  {
+   "name": "cam_post_y",
+   "expression": "base_offset + 4 * sq",
+   "value_cm_or_rad": 21.0,
+   "comment": "Posicion Y del poste (a la altura del centro del tablero)"
+  },
+  {
+   "name": "base_d",
+   "expression": "90 mm",
+   "value_cm_or_rad": 9.0,
+   "comment": "Base: diametro del disco"
+  },
+  {
+   "name": "base_t",
+   "expression": "6 mm",
+   "value_cm_or_rad": 0.6000000000000001,
+   "comment": "Base: espesor del disco"
+  },
+  {
+   "name": "base_hole_d",
+   "expression": "5.5 mm",
+   "value_cm_or_rad": 0.55,
+   "comment": "Diametro de los taladros M5 de la base (y de la placa)"
+  },
+  {
+   "name": "base_hole_dx",
+   "expression": "25 mm",
+   "value_cm_or_rad": 2.5,
+   "comment": "Taladros de la base: +-X desde el eje del poste"
+  },
+  {
+   "name": "base_hole_dy",
+   "expression": "25 mm",
+   "value_cm_or_rad": 2.5,
+   "comment": "Taladros de la base: +-Y desde el eje del poste"
+  },
+  {
+   "name": "hold_wall",
+   "expression": "3 mm",
+   "value_cm_or_rad": 0.30000000000000004,
+   "comment": "Pared del soporte impreso de la camara"
+  },
+  {
+   "name": "hold_ear",
+   "expression": "9 mm",
+   "value_cm_or_rad": 0.9,
+   "comment": "Orejas del soporte impreso (taladros de fijacion al brazo)"
+  },
+  {
+   "name": "hold_roof",
+   "expression": "5 mm",
+   "value_cm_or_rad": 0.5,
+   "comment": "Techo del soporte impreso sobre el modulo de camara"
+  },
+  {
+   "name": "cam_arm_z",
+   "expression": "sleeve_bot + 5 mm",
+   "value_cm_or_rad": 38.51,
+   "comment": "Cota Z de la cara inferior del tubo del brazo"
+  },
+  {
+   "name": "arm_x0",
+   "expression": "x_pin - 24 mm",
+   "value_cm_or_rad": 1.25,
+   "comment": "Extremo del tubo del brazo (X): 24 mm antes del perno"
+  },
+  {
+   "name": "plug_len",
+   "expression": "30 mm",
+   "value_cm_or_rad": 3.0,
+   "comment": "Longitud de las espigas y de los macizados interiores de los tramos"
+  },
+  {
+   "name": "ptol",
+   "expression": "0.2 mm",
+   "value_cm_or_rad": 0.020000000000000004,
+   "comment": "Holgura por lado de los ajustes impresos (espiga/alojamiento)"
+  },
+  {
+   "name": "seg_len",
+   "expression": "200 mm",
+   "value_cm_or_rad": 20.0,
+   "comment": "Longitud del tramo vertical inferior (A) sin espiga. Con la espiga mide seg_len + plug_len: ajustalo a la altura util de tu impresora"
+  },
+  {
+   "name": "seg_split",
+   "expression": "base_t + seg_len",
+   "value_cm_or_rad": 20.6,
+   "comment": "Cota Z de la union A-B"
+  },
+  {
+   "name": "bolt_d",
+   "expression": "4 mm",
+   "value_cm_or_rad": 0.4,
+   "comment": "Tornillos M4 de union"
+  },
+  {
+   "name": "bolt_hole_d",
+   "expression": "4.5 mm",
+   "value_cm_or_rad": 0.45,
+   "comment": "Taladro pasante M4"
+  },
+  {
+   "name": "bolt_head_d",
+   "expression": "7 mm",
+   "value_cm_or_rad": 0.7000000000000001,
+   "comment": "Cabeza del tornillo M4"
+  },
+  {
+   "name": "bolt_head_h",
+   "expression": "4 mm",
+   "value_cm_or_rad": 0.4,
+   "comment": "Alto de la cabeza M4"
+  },
+  {
+   "name": "nut_d",
+   "expression": "8 mm",
+   "value_cm_or_rad": 0.8,
+   "comment": "Diametro de la tuerca M4"
+  },
+  {
+   "name": "nut_h",
+   "expression": "3.2 mm",
+   "value_cm_or_rad": 0.32000000000000006,
+   "comment": "Alto de la tuerca M4"
+  },
+  {
+   "name": "tube_w",
+   "expression": "36 mm",
+   "value_cm_or_rad": 3.6,
+   "comment": "Tubo: dimension en el plano de la curva (radial). Menos de ~30 mm vuelve el soporte flexible"
+  },
+  {
+   "name": "tube_t",
+   "expression": "20 mm",
+   "value_cm_or_rad": 2.0,
+   "comment": "Tubo: espesor perpendicular al plano de la curva (Y)"
+  },
+  {
+   "name": "tube_wall",
+   "expression": "2.4 mm",
+   "value_cm_or_rad": 0.24,
+   "comment": "Pared del tubo (hueco; ~6 perimetros de 0.4 mm)"
+  },
+  {
+   "name": "bend_r",
+   "expression": "70 mm",
+   "value_cm_or_rad": 7.0,
+   "comment": "Radio de la curva (eje del tubo)"
+  },
+  {
+   "name": "collar_h",
+   "expression": "40 mm",
+   "value_cm_or_rad": 4.0,
+   "comment": "Altura del collar de la base que aloja el tubo"
+  },
+  {
+   "name": "collar_add",
+   "expression": "14 mm",
+   "value_cm_or_rad": 1.4000000000000001,
+   "comment": "Cuanto sobresale el collar del tubo (total en cada dimension)"
+  },
+  {
+   "name": "x_split",
+   "expression": "90 mm",
+   "value_cm_or_rad": 9.0,
+   "comment": "Cota X de la union B-C (debe ser <= cam_post_x - bend_r - plug_len)"
+  },
+  {
+   "name": "fill_len",
+   "expression": "40 mm",
+   "value_cm_or_rad": 4.0,
+   "comment": "Longitud del macizado del extremo del brazo (alojado en el manguito del adaptador GoPro)"
+  },
+  {
+   "name": "neck_zc",
+   "expression": "cam_arm_z + tube_w / 2",
+   "value_cm_or_rad": 40.309999999999995,
+   "comment": "Cota Z del eje del tramo horizontal del tubo"
+  },
+  {
+   "name": "rob_front_x",
+   "expression": "27.78 mm",
+   "value_cm_or_rad": 2.7780000000000005,
+   "comment": "Agujeros delanteros de la base del brazo: +-X desde el eje del hombro"
+  },
+  {
+   "name": "rob_front_y",
+   "expression": "17.04 mm",
+   "value_cm_or_rad": 1.704,
+   "comment": "Agujeros delanteros: Y (hacia el tablero)"
+  },
+  {
+   "name": "rob_rear_x",
+   "expression": "31.75 mm",
+   "value_cm_or_rad": 3.1750000000000003,
+   "comment": "Agujeros traseros: +-X"
+  },
+  {
+   "name": "rob_rear_y",
+   "expression": "-52.74 mm",
+   "value_cm_or_rad": -5.274000000000001,
+   "comment": "Agujeros traseros: Y (detras del eje)"
+  },
+  {
+   "name": "rob_hole_d",
+   "expression": "3.0 mm",
+   "value_cm_or_rad": 0.30000000000000004,
+   "comment": "Taladro piloto para tornillo de madera 4 mm en el tablon (en obra: broca de 3 mm, 15 mm de profundidad)"
+  },
+  {
+   "name": "rob_top_z",
+   "expression": "17.5 mm",
+   "value_cm_or_rad": 1.75,
+   "comment": "Cota Z de la cara superior de la base del brazo (donde apoya la arandela)"
+  },
+  {
+   "name": "cam_W",
+   "expression": "59.3 mm",
+   "value_cm_or_rad": 5.93,
+   "comment": "CAMARA (PROVISIONAL): ancho, a lo largo del eje del perno (Y)"
+  },
+  {
+   "name": "cam_Hh",
+   "expression": "41.1 mm",
+   "value_cm_or_rad": 4.11,
+   "comment": "CAMARA (PROVISIONAL): alto, de la base (uñas) a la parte superior (X con el lente hacia abajo)"
+  },
+  {
+   "name": "cam_D",
+   "expression": "24.6 mm",
+   "value_cm_or_rad": 2.4600000000000004,
+   "comment": "CAMARA (PROVISIONAL): fondo, a lo largo del eje optico (Z)"
+  },
+  {
+   "name": "cam_lens_x",
+   "expression": "28 mm",
+   "value_cm_or_rad": 2.8000000000000003,
+   "comment": "CAMARA (PROVISIONAL): distancia del centro del lente a la cara de la base (uñas)"
+  },
+  {
+   "name": "cam_lens_d",
+   "expression": "18 mm",
+   "value_cm_or_rad": 1.8,
+   "comment": "CAMARA (PROVISIONAL): diametro del lente"
+  },
+  {
+   "name": "cam_lens_h",
+   "expression": "4 mm",
+   "value_cm_or_rad": 0.4,
+   "comment": "CAMARA (PROVISIONAL): cuanto sobresale el lente"
+  },
+  {
+   "name": "cam_pin_off",
+   "expression": "8.5 mm",
+   "value_cm_or_rad": 0.8500000000000001,
+   "comment": "CAMARA (PROVISIONAL): distancia del eje del perno a la cara de la base"
+  },
+  {
+   "name": "prong_t",
+   "expression": "3 mm",
+   "value_cm_or_rad": 0.30000000000000004,
+   "comment": "Grosor de cada uña GoPro"
+  },
+  {
+   "name": "prong_gap",
+   "expression": "3.2 mm",
+   "value_cm_or_rad": 0.32000000000000006,
+   "comment": "Hueco entre uñas (entra una uña de la camara de 3 mm con holgura)"
+  },
+  {
+   "name": "prong_d",
+   "expression": "15 mm",
+   "value_cm_or_rad": 1.5,
+   "comment": "Diametro del extremo redondeado de las uñas"
+  },
+  {
+   "name": "pin_d",
+   "expression": "5.1 mm",
+   "value_cm_or_rad": 0.51,
+   "comment": "Agujero del perno (M5)"
+  },
+  {
+   "name": "stack_w",
+   "expression": "3 * prong_t + 2 * prong_gap",
+   "value_cm_or_rad": 1.5400000000000003,
+   "comment": "Ancho del conjunto de 3 uñas del adaptador"
+  },
+  {
+   "name": "x_pin",
+   "expression": "cam_lens_x + cam_pin_off",
+   "value_cm_or_rad": 3.6500000000000004,
+   "comment": "X del eje del perno (el lente queda en x = 0, centro del tablero)"
+  },
+  {
+   "name": "z_pin",
+   "expression": "cam_h + cam_lens_h + cam_D / 2",
+   "value_cm_or_rad": 36.629999999999995,
+   "comment": "Z del eje del perno (a media altura de la camara)"
+  },
+  {
+   "name": "sleeve_bot",
+   "expression": "cam_h + cam_lens_h + cam_D + 1.5 mm",
+   "value_cm_or_rad": 38.01,
+   "comment": "Cota Z de la cara inferior del manguito (1.5 mm sobre la parte trasera de la camara)"
+  },
+  {
+   "name": "leg_d",
+   "expression": "14 mm",
+   "value_cm_or_rad": 1.4000000000000001,
+   "comment": "Diametro de las patas de las esquinas (centradas en los orificios hole_d, a 7.5 mm del borde)"
+  },
+  {
+   "name": "leg_h",
+   "expression": "22 mm",
+   "value_cm_or_rad": 2.2,
+   "comment": "Altura de las patas bajo la placa (los tornillos del brazo asoman 17 mm: leg_h >= 20)"
+  },
+  {
+   "name": "board_border",
+   "expression": "5 mm",
+   "value_cm_or_rad": 0.5,
+   "comment": "Borde del tablero fisico (25 cm) alrededor de las 8x8 casillas de juego"
+  },
+  {
+   "name": "rob_screw_l",
+   "expression": "30 mm",
+   "value_cm_or_rad": 3.0,
+   "comment": "Longitud de los tornillos para madera 4 x 30 de la base del brazo (entran 12 mm en el tablon de 18 mm; no atraviesan)"
+  },
+  {
+   "name": "leg_inset",
+   "expression": "15 mm",
+   "value_cm_or_rad": 1.5,
+   "comment": "Distancia del centro de los orificios de esquina/patas al borde de la tabla (madera: no menos de 15 mm)"
+  },
+  {
+   "name": "plate_W",
+   "expression": "600 mm",
+   "value_cm_or_rad": 60.0,
+   "comment": "Ancho comercial del tablon a comprar (corte 60 x 50 cm)"
+  },
+  {
+   "name": "plate_L",
+   "expression": "500 mm",
+   "value_cm_or_rad": 50.0,
+   "comment": "Largo comercial del tablon a comprar (corte 60 x 50 cm)"
+  },
+  {
+   "name": "plate_ymax_min",
+   "expression": "base_offset + 8 * sq + board_border + marker_margin + marker_size + plate_margin",
+   "value_cm_or_rad": 38.5,
+   "comment": "Borde delantero minimo necesario de la tabla (y = +)"
+  },
+  {
+   "name": "plate_slack",
+   "expression": "plate_L - ( plate_ymax_min + base_back + plate_margin )",
+   "value_cm_or_rad": 3.8799999999999955,
+   "comment": "Holgura sobrante de la tabla en Y, repartida mitad delante y mitad detras"
+  },
+  {
+   "name": "disc_x0",
+   "expression": "140 mm",
+   "value_cm_or_rad": 14.0,
+   "comment": "Borde interior (hacia el tablero) de las zonas de descarte, +-X desde el eje central. Zonas simetricas respecto a x = 0"
+  },
+  {
+   "name": "disc_y0",
+   "expression": "150 mm",
+   "value_cm_or_rad": 15.0,
+   "comment": "Borde cercano (al robot) de las zonas de descarte en Y. Alcanzables por el robot con pinza >= 57 grados y por el humano"
+  },
+  {
+   "name": "rob_pilot_depth",
+   "expression": "15 mm",
+   "value_cm_or_rad": 1.5,
+   "comment": "Profundidad del taladro piloto ciego para los tornillos de madera del brazo (los tornillos entran 12 mm; el tablon mide 18 mm y la cara inferior queda lisa)"
+  }
+ ]
+}

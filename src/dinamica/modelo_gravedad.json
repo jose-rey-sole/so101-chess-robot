@@ -1,0 +1,16 @@
+{
+ "adoptado": "gravedad del CAD + desfase comun (torque_medido = torque_cad + desfase_Nm)",
+ "desfase_Nm": 0.043969621667058895,
+ "a_deg_por_Nm": {
+  "hombro": 1.5305507329687755,
+  "codo": 1.5549270195282174,
+  "muneca": 1.3492498835139128
+ },
+ "rms_postura_no_vista": {
+  "CAD sin tocar": 0.050513701339548654,
+  "CAD + un desfase comun": 0.027452477601536223,
+  "CAD + desfase por junta": 0.029491158642894835,
+  "CAD x escala por junta": 0.031904596133313985,
+  "masas y centros corregidos": 0.03169647468946289
+ }
+}

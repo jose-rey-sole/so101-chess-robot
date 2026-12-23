@@ -1,0 +1,14 @@
+piezas apartadas 1/4 ( 58 fotos), expectativa normal        : red 1.2 mm (9 de cada 10 < 2.8, peor 4.0) | sin vision 1.0 (p90 1.4)
+piezas apartadas 1/4 ( 58 fotos), expectativa mal hasta 6 mm: red 1.1 mm (9 de cada 10 < 2.7, peor 4.6) | sin vision 4.5 (p90 6.9)
+piezas apartadas 2/4 ( 54 fotos), expectativa normal        : red 1.2 mm (9 de cada 10 < 2.0, peor 3.5) | sin vision 1.0 (p90 1.7)
+piezas apartadas 2/4 ( 54 fotos), expectativa mal hasta 6 mm: red 1.3 mm (9 de cada 10 < 2.1, peor 3.5) | sin vision 5.4 (p90 7.2)
+piezas apartadas 3/4 ( 54 fotos), expectativa normal        : red 1.2 mm (9 de cada 10 < 1.9, peor 2.4) | sin vision 1.1 (p90 1.4)
+piezas apartadas 3/4 ( 54 fotos), expectativa mal hasta 6 mm: red 1.2 mm (9 de cada 10 < 1.9, peor 2.3) | sin vision 4.8 (p90 7.0)
+piezas apartadas 4/4 ( 48 fotos), expectativa normal        : red 1.3 mm (9 de cada 10 < 2.6, peor 5.9) | sin vision 1.1 (p90 1.9)
+piezas apartadas 4/4 ( 48 fotos), expectativa mal hasta 6 mm: red 1.3 mm (9 de cada 10 < 2.7, peor 5.4) | sin vision 4.7 (p90 6.9)
+montaje 1 entero     (112 fotos), expectativa normal        : red 1.5 mm (9 de cada 10 < 3.3, peor 8.0) | sin vision 0.8 (p90 1.6)
+montaje 1 entero     (112 fotos), expectativa mal hasta 6 mm: red 1.4 mm (9 de cada 10 < 3.9, peor 11.2) | sin vision 5.0 (p90 7.1)
+montaje 2 entero     (102 fotos), expectativa normal        : red 1.4 mm (9 de cada 10 < 2.5, peor 8.1) | sin vision 1.2 (p90 1.6)
+montaje 2 entero     (102 fotos), expectativa mal hasta 6 mm: red 1.3 mm (9 de cada 10 < 2.6, peor 8.2) | sin vision 4.7 (p90 6.9)
+TOTAL piezas nunca vistas, expectativa normal        : red mediana 1.24 mm, p90 2.44 | sin vision mediana 1.03, p90 1.62
+TOTAL piezas nunca vistas, expectativa mal hasta 6 mm: red mediana 1.24 mm, p90 2.41 | sin vision mediana 4.83, p90 7.05

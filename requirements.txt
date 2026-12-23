@@ -1,0 +1,42 @@
+# Requisitos del nucleo. Versiones verificadas con Python 3.10 (Ubuntu 22.04).
+#   python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+#
+# Stockfish NO es un paquete pip: sudo apt install stockfish   (el codigo lo busca en /usr/games/stockfish)
+
+mujoco==3.17.0
+numpy==2.2.6
+scipy==1.15.3
+PyYAML==6.0.3
+opencv-contrib-python==4.12.0.88
+chess==1.11.2                 # python-chess; en PyPI "python-chess" 1.999 solo redirige a "chess"
+pyserial==3.5                 # bus serie de los servos
+feetech-servo-sdk==1.0.0      # modulo scservo_sdk (servos Feetech STS3215)
+
+# --- pruebas (cd src && ./py.sh -m pytest -q tests)
+pytest==8.4.2
+
+# --- regenerar el modelo MJCF desde hardware/fusion_export (src/tools/build_model.py)
+trimesh==5.2.2
+shapely==2.1.2
+fast-simplification==0.2.0
+
+# --- herramientas sueltas (croquis, visor de marcadores)
+pillow
+glfw==2.11.0
+
+# ======================================================================================
+# OPCIONALES: instalalos solo si usas esa parte. Descomenta la linea que necesites.
+# ======================================================================================
+# Robot real con la pila de LeRobot (control/lerobot_*.py, calibracion de servos):
+#   lerobot[feetech]            # se uso la version 0.4.4 con Python 3.10
+# Percepcion con redes (src/vision_red, src/vision_yolo). PyTorch con CUDA 12.8 en la maquina de desarrollo:
+#   torch==2.11.0
+#   torchvision==0.26.0
+#   ultralytics==8.4.219        # YOLO11. Licencia AGPL-3.0, ver THIRD_PARTY_NOTICES.md
+# Identificacion dinamica y controladores del curso (src/dinamica, src/aprendizaje/gemelo):
+#   pin==4.1.0                  # Pinocchio
+# Aprendizaje de trayectorias (src/aprendizaje/aprender.py):
+#   optuna==5.1.0
+# Hoja de calibracion en PDF (src/calibrado/hoja.py):
+#   reportlab
+# Experimento de RL en Isaac Lab (src/rl): ver src/rl/LEEME.md (no se instala con pip normal)

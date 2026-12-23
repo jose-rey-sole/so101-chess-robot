@@ -1,0 +1,230 @@
+/* Estilo «planilla de club» (propuesta 1). Se carga DESPUES de control/visor/web/style.css. */
+:root{--papel:#EFE1C7;--tinta:#22302A;--tinta2:#66716A;--raya:#CDBFA6;--verde:#2F5D46;--rojo:#9B2C2C;
+      --casilla-clara:#B9DC9B;--casilla-oscura:#E5852F}
+html,body{background:var(--papel)}
+body{font-family:Ubuntu,system-ui,sans-serif;color:var(--tinta)}
+#app{background:var(--papel)}
+.mono,.kv b{font-family:Ubuntu,sans-serif;font-variant-numeric:tabular-nums}
+.muted,small,.small,.ex{color:var(--tinta2)}
+nav{background:var(--papel);border-bottom:2px solid var(--tinta)}
+nav a,.tab i{color:var(--tinta2)}
+.logo{color:var(--tinta)!important}.logo b{display:none}.logo span{font:700 22px "DejaVu Serif",serif}
+.tab.on{background:none;color:var(--tinta);border-bottom-color:var(--tinta)}.tab.on i{color:var(--tinta)}
+#conn{color:var(--tinta2)}#conn:before{background:var(--verde)}
+#badge{border:0;color:var(--tinta2);font-weight:500;padding:0}
+/* sin tarjetas: secciones separadas por una raya */
+.panel{background:none;border:0;border-top:2px solid var(--tinta);border-radius:0;padding:12px 2px}
+.lbl{text-transform:none;letter-spacing:0;font:700 17px "DejaVu Serif",serif;color:var(--tinta)}
+.pl{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:0 4px;font-family:"DejaVu Serif",serif}
+.pl.turno{border-bottom-color:var(--tinta)}
+.pl .tag{text-transform:none;letter-spacing:0;font:400 16px Ubuntu,sans-serif;color:var(--tinta2)}
+.pl .dot{border:2px solid var(--tinta)}
+#board{border-radius:0;outline:3px solid var(--tinta)}
+#estado h2{font:700 30px "DejaVu Serif",serif}
+#estado li{color:var(--tinta2)}#estado li.done{color:var(--verde)}#estado li.now{color:var(--tinta);font-weight:700}
+.aviso{background:none;border:0;border-left:5px solid var(--rojo);border-radius:0;color:var(--rojo)}
+#jug th,table.t th{text-transform:none;letter-spacing:0;font-size:15px;color:var(--tinta2);font-weight:500}
+#jug td,table.t td{border-bottom:1px solid var(--raya)}
+#jug tr.last td{color:var(--tinta);font-weight:700}
+.kv{border-bottom-color:var(--raya)}
+input[type=range]{accent-color:var(--verde)}
+input[type=text]{background:#FFFDF8;color:var(--tinta);border:0;border-bottom:2px solid var(--tinta);border-radius:0}
+select{background:#FFFDF8!important;color:var(--tinta)!important;border-color:var(--tinta)!important;border-radius:0!important}
+.btn{background:none;color:var(--tinta);border:2px solid var(--tinta);border-radius:3px}
+.btn.primary{background:var(--verde);border-color:var(--verde);color:#fff}
+.btn.warn{background:none;border-color:var(--tinta);color:var(--tinta)}
+.btn.danger{background:none;border-color:var(--rojo);color:var(--rojo)}
+.dlg{background:var(--papel);border:2px solid var(--tinta);border-radius:3px}.dlg p{color:var(--tinta2)}
+.cams img.vivo,.cams svg,#twin img,#twin svg{border-radius:0!important;background:#E6D6BA}
+
+/* fondo crema madera: veta muy tenue */
+#app{background:repeating-linear-gradient(91deg,rgba(139,101,60,.035) 0 2px,transparent 2px 11px,rgba(139,101,60,.022) 11px 14px,transparent 14px 29px),var(--papel)}
+nav{background:transparent}
+/* progreso del brazo: barra fina, con color vivo */
+.barra{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:10px}
+.barra span{display:block;text-align:center;font-size:14px;color:var(--tinta2)}
+.barra span:before{content:"";display:block;height:11px;border-radius:6px;margin-bottom:6px;background:var(--raya)}
+.barra .hecho{color:#1F8A4C}.barra .hecho:before{background:#1F8A4C}
+.barra .ahora{color:#C8102E;font-weight:700}.barra .ahora:before{background:#C8102E;animation:latido 1.1s ease-in-out infinite}
+@keyframes latido{50%{opacity:.55}}
+/* camaras un poco mas grandes; el gemelo sigue siendo lo mas grande */
+.c1{width:740px}.c2{width:700px}
+/* pasos del estado: un poco mas visibles */
+#estado ol{gap:5px;font-size:18px}
+#estado li{gap:11px;min-height:34px;padding:0 10px;border-radius:4px}
+#estado li:before{width:20px;height:20px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;box-sizing:border-box;font-size:13px;font-weight:700}
+#estado li:before,#estado li.todo:before{content:"";border:2px solid var(--raya)}
+#estado li.done{color:#2A7A49;font-weight:400}#estado li.done:before{content:"\2713";border:0;background:#1F8A4C;color:#fff}
+#estado li.now{color:var(--tinta);font-weight:600;font-size:19px;background:rgba(200,16,46,.07);box-shadow:inset 3px 0 0 #C8102E}
+#estado li.now:before{content:"";border:0;background:#C8102E}
+/* avatares: recuadro igual para el robot y las personas */
+.avatar{width:64px;height:64px;flex:none;box-sizing:border-box;border:2px solid var(--tinta);border-radius:4px;background:#FFFDF8;display:flex;align-items:center;justify-content:center}
+.avatar img{width:56px;height:58px;object-fit:contain}
+.avatar.persona{font:700 36px "DejaVu Serif",serif}
+.avatar.persona.blancas{background:#FFFDF8;color:var(--tinta)}.avatar.persona.negras{background:var(--tinta);color:#FFFDF8}
+.pl{height:66px;font-size:27px;padding-bottom:2px}.pl .tag{font-size:17px}
+/* cereza sobre fondo gris */
+#pl-robot .avatar:not(.persona){background:#6E6E6E;border-color:#6E6E6E}
+/* flecha de la jugada del robot: plana y semitransparente */
+.flecha{pointer-events:none;opacity:.72}
+/* capturadas: en la barra del jugador, debajo del nombre (sin bandejas) */
+.pl{height:96px;gap:14px}
+.pl .avatar{width:76px;height:76px}.pl .avatar img{width:66px;height:70px}.pl .avatar.persona{font-size:42px}
+.pl .info{display:flex;flex-direction:column;gap:2px;justify-content:center}
+.pl .linea{display:flex;align-items:baseline;gap:12px;line-height:1.2}
+.capturadas{display:flex;align-items:center;gap:10px;height:34px}
+.capturadas svg{display:block}.capturadas .ventaja{font:500 19px Ubuntu,sans-serif;color:var(--tinta2)}
+#board{width:740px;height:740px;flex:none}
+/* botones de la partida: grandes y apilados, con color suave */
+#botones{display:grid;grid-template-columns:1fr;gap:10px}
+#botones .btn,#botones .btn.primary,#botones .btn.danger{width:100%;height:52px;font-size:18px;font-weight:600;border:1px solid var(--raya);background:#E6D5B5;color:var(--tinta)}
+#botones .btn.danger{background:transparent;color:var(--rojo)}
+/* pestaña Técnico */
+#v-tecnico .grid2{gap:40px}#v-tecnico .lbl{display:block;font-size:20px}
+#v-tecnico .kv{font-size:19px;padding:9px 0}
+#v-tecnico .spark{display:block;width:100%;height:150px;margin:8px 0 18px;background:#FFF9EC;border:1px solid var(--raya);border-radius:4px;box-sizing:border-box}
+#v-tecnico .spark polyline{stroke-width:2.5;vector-effect:non-scaling-stroke}
+#v-tecnico pre{font:17px/1.55 Ubuntu,sans-serif!important}
+#v-tecnico .ex{font-size:14px}
+.kv{border-bottom:1px solid #A8936F!important}
+table.t td,table.t th{border-bottom:1px solid #A8936F}
+#v-tecnico .kv{padding:6px 0;font-size:18px}
+#v-tecnico .cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 14px}
+#v-tecnico .cifras div{background:#FFF9EC;border:1px solid #A8936F;border-radius:4px;padding:8px 6px;text-align:center;font-size:15px;color:var(--tinta2)}
+#v-tecnico .cifras b{display:block;font:700 34px "DejaVu Serif",serif;color:var(--tinta)}
+.kv{border-bottom:1px solid #BBA682!important}
+#v-tecnico h3{font:700 20px "DejaVu Serif",serif;margin:30px 0 12px;padding-top:16px;border-top:2px solid var(--tinta)}
+#v-tecnico .cifras{margin:14px 0 0}
+#v-tecnico .zona{display:grid;grid-template-columns:340px 1fr;gap:34px;align-items:center}
+#v-tecnico .zona svg{display:block;width:340px;height:auto}
+#v-tecnico table.rev{width:100%;border-collapse:collapse;font-size:18px;font-variant-numeric:tabular-nums}
+#v-tecnico table.rev th{font-size:15px;font-weight:500;color:var(--tinta2);text-align:right;padding:0 0 8px 8px}
+#v-tecnico table.rev td{text-align:right;padding:11px 0 11px 8px;border-top:1px solid #BBA682}
+#v-tecnico table.rev th:first-child,#v-tecnico table.rev td:first-child{text-align:left;padding-left:0}
+#v-tecnico .nota{font-size:16px;color:var(--tinta2);margin:12px 0 0}
+#v-tecnico .pid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px}
+#v-tecnico .pid div{text-align:center;font-size:14px;color:var(--tinta2);border:1px solid #BBA682;border-radius:4px;padding:7px 2px}
+#v-tecnico .pid b{display:block;font-size:16px;color:var(--tinta);font-weight:500}
+/* pestaña Motores */
+#v-motores.view.on{display:flex;flex-direction:column}
+#v-motores .cab{display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;border-top:2px solid var(--tinta)}
+#v-motores .lbl{font-size:22px}
+#v-motores .leyenda{display:flex;gap:28px;font-size:17px;color:var(--tinta2)}
+#v-motores .leyenda i{display:inline-block;width:34px;vertical-align:middle;margin-right:8px;border-top:3px solid #C8102E}
+#v-motores .leyenda i.obj{border-top:3px dashed var(--tinta)}
+#v-motores .motores{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:18px}
+#v-motores .motor{background:#FFF9EC;border:1px solid #BBA682;border-radius:4px;padding:18px 22px}
+#v-motores .titulo{display:flex;justify-content:space-between;align-items:baseline}
+#v-motores h4{font:700 24px "DejaVu Serif",serif;margin:0}
+#v-motores .temp{font-size:15px;color:var(--tinta2)}
+#v-motores .temp:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--c,#BBA682)}
+#v-motores .datos{display:grid;grid-template-columns:1.25fr 1.25fr 1fr;margin:12px 0 10px;font-size:15px;color:var(--tinta2)}
+#v-motores .datos b{display:block;font:700 34px "DejaVu Serif",serif;color:var(--tinta);font-variant-numeric:tabular-nums}
+#v-motores .datos .pos b{color:#C8102E}
+#v-motores .datos .err b{font:500 24px Ubuntu,sans-serif;line-height:40px}
+#v-motores svg{display:block;width:100%;height:200px;border:1px solid #E6D6BA;border-radius:3px}
+#v-motores .ex{font-size:15px;margin-top:18px}
+/* pestaña Historial */
+#v-historial.view.on{display:grid;grid-template-columns:1fr 440px;gap:40px;align-items:start}
+#v-historial .caja{border-top:2px solid var(--tinta);padding-top:14px}
+#v-historial .lbl{display:block;font-size:22px;margin-bottom:14px}
+#v-historial table{width:100%;border-collapse:collapse;background:#FFF9EC;border:1px solid #BBA682;font-size:20px;font-variant-numeric:tabular-nums}
+#v-historial th{font-size:15px;font-weight:500;color:var(--tinta2);text-align:left;padding:12px 16px;border-bottom:2px solid #BBA682}
+#v-historial td{padding:0 16px;height:60px;border-bottom:1px solid #E0CFAE}
+#v-historial td.n{color:var(--tinta2);width:50px}
+#v-historial .jug{display:flex;align-items:center;gap:10px;font-weight:600;font-size:22px}
+#v-historial .jug img{width:40px;height:40px}
+#v-historial .num,#v-historial th.num{text-align:right}
+#v-historial .ok{color:#1F8A4C;font-weight:700;text-align:center}
+#v-historial .cifra{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-bottom:1px solid #BBA682;font-size:18px;color:var(--tinta2)}
+#v-historial .cifra b{font:700 40px "DejaVu Serif",serif;color:var(--tinta)}
+#v-historial .btn{display:block;text-align:center;margin-top:24px;padding:15px;font-size:18px;text-decoration:none;background:#E6D5B5;border:1px solid #BBA682;color:var(--tinta)}
+/* pantalla de inicio */
+#v-nueva .nueva.panel{width:760px;margin:34px auto 0;border:1px solid #BBA682;border-radius:6px;background:#FFF9EC;padding:30px 54px 38px}
+#v-nueva .portada{display:flex;align-items:center;gap:24px;padding-bottom:22px;border-bottom:2px solid var(--tinta)}
+#v-nueva .portada .marco{width:112px;height:112px;flex:none;border-radius:6px;background:#6E6E6E;display:flex;align-items:center;justify-content:center}
+#v-nueva .portada img{width:96px;height:102px;object-fit:contain}
+#v-nueva h1{font:700 40px "DejaVu Serif",serif;margin:0;line-height:1.2}
+#v-nueva .portada p{margin:8px 0 0;font-size:19px;color:var(--tinta2)}
+#v-nueva .lbl{display:block;margin:24px 0 10px;font-size:19px}
+#v-nueva .modos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#v-nueva .modo{border:1px solid #BBA682;border-radius:4px;padding:14px;text-align:center;font-size:20px;font-weight:600}
+#v-nueva .modo small{display:block;font-size:15px;font-weight:400;color:var(--tinta2);margin-top:4px}
+#v-nueva .modo.on{border:3px solid var(--verde);padding:12px;background:#E7EEDC}
+#v-nueva input[type=text]{width:100%;box-sizing:border-box;font-size:22px;padding:12px 16px;border:1px solid #BBA682;border-radius:4px!important;background:#fff}
+#v-nueva .elo{display:flex;align-items:center;gap:22px}
+#v-nueva .elo input{flex:1}
+#v-nueva .elo b{font:700 38px "DejaVu Serif",serif}
+#v-nueva .escala{display:flex;justify-content:space-between;margin-right:120px;font-size:15px;color:var(--tinta2)}
+#v-nueva .colores{display:flex;gap:12px;align-items:center;margin-top:24px;font-size:18px;color:var(--tinta2)}
+#v-nueva .colores img{width:40px;height:40px}
+#v-nueva .btn.primary{width:100%;margin-top:24px;height:62px;font-size:22px}
+#v-nueva h1{font-size:34px;white-space:nowrap}
+#v-nueva .nueva.panel{height:auto;align-self:flex-start}
+#v-nueva.view.on{display:flex;justify-content:center;align-items:flex-start}
+/* ventanas de aviso */
+#modal{background:rgba(34,48,42,.55)!important}
+#modal .dlg{width:620px;box-sizing:border-box;background:#FFF9EC;border:2px solid var(--tinta);border-radius:6px;padding:36px 44px;text-align:center}
+#modal .dlg h2{font:700 34px "DejaVu Serif",serif;margin:0 0 14px}
+#modal .dlg p{font-size:20px;line-height:1.45;margin:0;color:var(--tinta2)}
+#modal .acts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+#modal .acts .btn{height:56px;font-size:19px;font-weight:600;border:1px solid #BBA682;border-radius:4px;background:#E6D5B5;color:var(--tinta)}
+#modal .acts .btn.danger{background:transparent;border-color:var(--rojo);color:var(--rojo)}
+#modal .acts .btn.primary{background:var(--verde);border-color:var(--verde);color:#fff}
+#modal .cara{width:128px;height:128px;margin:0 auto 20px;border-radius:6px;background:#6E6E6E;display:flex;align-items:center;justify-content:center}
+#modal .cara img{width:110px;height:116px;object-fit:contain}
+#modal .cara.persona{background:#FFFDF8;border:2px solid var(--tinta);font:700 70px "DejaVu Serif",serif;box-sizing:border-box}
+#modal .marcador{font:700 46px "DejaVu Serif",serif;margin:18px 0 0}
+#modal .marcador small{display:block;font:400 16px Ubuntu,sans-serif;color:var(--tinta2);margin-top:4px}
+/* coronacion */
+#modal .dlg.corona{width:720px}
+#modal .opciones{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+#modal .opcion{border:1px solid #BBA682;border-radius:6px;background:#E6D5B5;padding:16px 4px 14px;font-size:20px;font-weight:600;color:var(--tinta)}
+#modal .opcion img{display:block;width:112px;height:112px;margin:0 auto 8px}
+/* aviso al lado derecho: el tablero queda a la vista */
+#modal.lado{justify-content:flex-start;padding-left:830px;background:transparent!important}
+#modal.lado .dlg{width:640px;box-shadow:0 12px 50px rgba(34,48,42,.35)}
+#modal .grande{width:190px;height:190px;display:block;margin:6px auto 14px}
+#modal .acts.una{grid-template-columns:1fr}
+
+/* Conexión con el visor y ajustes de lectura */
+:root{--raya:#BBA682;--cereza:#C8102E}
+nav .tab{font-size:16px}
+nav .logo{gap:0}
+#board svg{display:block;width:100%;height:100%}
+.c3{min-width:0}
+#botones .btn.full{grid-column:1}
+button.modo{color:var(--tinta);background:#FFFDF8;cursor:pointer}
+[hidden]{display:none!important}
+#v-nueva .portada h1{white-space:normal}
+#v-nueva .nueva.panel{gap:0}
+#v-nueva .nueva .muted:empty{display:none}
+#modal .acts{display:grid}
+#modal .lado-dos{grid-template-columns:1fr 1fr}
+#modal .lado-dos button:last-child{grid-column:1/-1}
+#modal.lado{padding-left:790px}
+#modal .cara:has(.persona){background:#FFFDF8;border:2px solid var(--tinta)}
+#modal .cara .avatar{border:0}
+#modal .cara .avatar.persona{font-size:70px}
+.pieza-icono{width:34px;height:34px;object-fit:contain;vertical-align:middle}
+.capturadas .grupo{display:flex;padding-right:4px}
+.capturadas .grupo .pieza-icono+.pieza-icono{margin-left:-20px}
+#v-historial .tabla-historial{max-height:800px;overflow:auto}
+#v-historial thead{position:sticky;top:0;background:#FFF9EC;z-index:1}
+#v-historial td.fallo{color:var(--rojo)}
+#v-tecnico .panel,#v-motores .panel,#v-historial .panel{background:#FFF9EC;border:1px solid var(--raya);padding:18px;border-radius:4px}
+#v-tecnico .zona>*{min-width:0}
+#v-tecnico .zona h3{margin-top:0}
+#v-motores .motor{min-width:0}
+#v-motores .grafica{width:100%;height:200px;background:#FFFDF8}
+#twin img.vivo{margin-top:0}
+#v-partida .avance-title{font:700 16px "DejaVu Serif",serif;margin-top:12px}
+#v-partida .jugada-datos{padding:12px 3px;font-size:17px}
+.nav-link{border:0;background:none;cursor:pointer;font:inherit}
+@media (prefers-reduced-motion:reduce){.barra .ahora:before{animation:none}}
+.aviso.invalida{background:var(--rojo);color:#fff;border:0;border-radius:8px;padding:14px 16px;font-size:20px;font-weight:700;line-height:1.35}
+#bsvg .flecha-jaque{opacity:.82;pointer-events:none}
+#bsvg .flecha-salida{opacity:.72;pointer-events:none}
+.leyenda-jaque{margin-top:12px;padding:10px 12px;border:2px solid #D50000;border-radius:8px;font-size:15px;line-height:1.4}
+.leyenda-jaque .rojo{color:#D50000;font-weight:700}
+.leyenda-jaque .verde{color:#00875A;font-weight:700}

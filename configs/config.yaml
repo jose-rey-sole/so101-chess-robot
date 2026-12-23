@@ -1,0 +1,79 @@
+# Configuracion unica para sim y robot real. Unidades: metros, radianes, segundos.
+model:
+  scene_xml: ../../hardware/model/scene_chess.xml     # robot + tablero + piezas
+  robot_xml: ../../hardware/model/so101_robonine.xml  # solo robot (IK/FK puro)
+
+arm_joints: [shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll]
+gripper_joint: gripper                    # bisagra del piñon: 0 = cerrado, 5.555 rad = abierto (80.8 mm entre pads)
+
+# --------------------------------------------------------------------------------------
+# Mapa  servo/LeRobot  <->  modelo (Fusion):   q_model = sign * deg2rad(deg_lerobot) + offset_rad
+# !!! SON SUPOSICIONES INICIALES: verifica con control/mirror_real_to_sim.py (torque OFF, mueve a mano) !!!
+#  * offset por defecto = centro del rango de Fusion (LeRobot fija 0 grados en el CENTRO del rango
+#    de movimiento durante la calibracion; el centro de Fusion coincide con brazo vertical/antebrazo horizontal).
+#  * sign: +1/-1 segun el sentido de giro real del servo vs. el eje MJCF. Se corrige mirando el gemelo.
+# --------------------------------------------------------------------------------------
+real_robot:
+  backend: lerobot                         # lerobot | none
+  port: /dev/ttyACM0
+  plays: black                             # lado del robot: white | black (black = tablero girado 180 deg; solo herramientas REALES)
+  robot_id: my_follower              # el mismo id con el que calibraste en LeRobot
+  use_degrees: true
+  joint_map:
+    shoulder_pan:  {sign: 1, offset_rad:  0.0000}   # calibracion LeRobot 2026-11-13: pose ready = raw 2048
+    shoulder_lift: {sign: 1, offset_rad:  1.5708}   # pi/2 (ready: lift +90 deg)
+    elbow_flex:    {sign: 1, offset_rad: -1.5708}   # -pi/2 (ready: elbow -90 deg)
+    wrist_flex:    {sign: 1, offset_rad:  0.0000}
+    wrist_roll:    {sign: 1, offset_rad:  0.0000}   # q=0 (camara arriba) = raw 2048; la costura del servo queda a 180 deg. SIGNO por verificar en el espejo
+  gripper:
+    lerobot_range: [0.0, 100.0]            # LeRobot normaliza el gripper a 0..100 (0 = cerrado)
+    model_range_rad: [0.0, 5.5554]         # cerrado..abierto del piñon
+  max_joint_speed_rad_s: 1.0               # tope de seguridad en el robot real (subir con cuidado)
+  max_step_rad: 0.05                       # tope por ciclo de control
+
+# --------------------------------------------------------------------------------------
+control:
+  rate_hz: 100                             # lazo de control (sim). En real: 30-60 Hz (limite del bus serie)
+  ik:
+    damping: 0.02                          # lambda del DLS
+    max_iters: 200
+    tol_pos_m: 0.0005
+    tol_ang_rad: 0.02      # ~1.1 deg (el CAD tiene 0.57 deg de inclinacion en el eje del roll)
+    w_pos: 1.0
+    w_approach: 0.4
+    w_roll: 0.15
+    posture_weight: 1.0e-3                 # sesgo hacia q_ref (evita saltos de rama)
+  closed_loop:
+    kp_pos: 8.0                            # 1/s : corrige error cartesiano
+    kp_ori: 6.0
+    max_cart_speed: 0.25                   # m/s
+    max_joint_speed: 1.5                   # rad/s
+    damping: 0.03
+    ee_feedback: fk                        # fk (encoders) | truth_noisy (sim: emula vision) | vision (hook externo)
+  grasp:
+    approach_height_m: 0.07                # altura sobre la pieza para aproximar
+    grasp_z_above_board_m: 0.0215          # centro del pad sobre el tablero (z=31.5 mm abs). El borde inferior del pad (15 mm bajo el centro) debe quedar SOBRE el disco base de la pieza (hasta z=14.8 mm); si no, los pads rozan el disco y expulsan la pieza
+    open_cmd_rad: 4.8                      # apertura antes de agarrar (~70 mm)
+    close_cmd_rad: 0.0
+    lift_height_m: 0.09
+
+# --------------------------------------------------------------------------------------
+# Geometria del tablero (parametros de usuario de Fusion: sq, T_base_to_board_*, board_t)
+board:
+  square_m: 0.028                           # tablero de PAPEL (2026-11-15): casillas rectangulares 33 (X) x 28 (Y) mm
+  square_x_m: 0.033
+  square_y_m: 0.028
+  a1_corner_xy_m: [-0.13200, 0.11300]          # esquina a1 respecto al eje de la base (mundo Fusion)
+  top_z_m: 0.0053                          # superficie nueva: +5 mm reportados por usuario (3-dic)
+  grasp_by_square:
+    d5:
+      pawn:                                  # Prueba real: reports/agarre_d5_zecgGC/validacion.json
+        xy_offset_mm: [-13.0, -11.6]
+        tcp_height_above_board_mm: 21.6
+        approach_tilt_deg: 9.6                 # Inclinación medida tras la elevación vertical
+  discard:                                  # parametros disc_* de Fusion: zonas simetricas respecto a x=0
+    inner_x_m: 0.140                        # borde interior (hacia el tablero), +-X
+    cols: 3
+    rows: 5
+    y0_m: 0.150                             # borde cercano al robot
+  marker_size_m: 0.025                      # marcadores ArUco (solo placa; sin patron en el CAD)

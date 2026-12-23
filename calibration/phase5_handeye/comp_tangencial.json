@@ -1,0 +1,24 @@
+{
+ "a8": {
+  "comp_tangencial_mm": [
+   -8.625000000000014,
+   10.025000000000034
+  ],
+  "center_mm": [
+   92.62500000000001,
+   98.17500000000001
+  ],
+  "nota": "medida con --closing tangential, tablero nuevo"
+ },
+ "a4": {
+  "comp_tangencial_mm": [
+   -6.2250000000000085,
+   2.1249999999999716
+  ],
+  "center_mm": [
+   92.62500000000001,
+   213.175
+  ],
+  "nota": "medida con --closing tangential, tablero nuevo"
+ }
+}

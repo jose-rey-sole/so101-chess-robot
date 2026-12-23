@@ -1,0 +1,13 @@
+{
+ "tcp_en_gripper_mm": [
+  0.22114245988116532,
+  111.87785579035608,
+  -1.928801944718991
+ ],
+ "cad": [
+  4.44089e-15,
+  117.644,
+  -1.1765
+ ],
+ "nota": "medido ajustando los dedos del CAD a su silueta en la camara de muneca, sesion de calibracion"
+}

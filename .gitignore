@@ -1,0 +1,68 @@
+# --- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- entornos virtuales
+.venv/
+venv/
+venv_*/
+env/
+
+# --- secretos y configuracion local (nunca subir)
+.env
+.env.*
+*.key
+*.pem
+secrets*
+credentials*
+*.local.yaml
+
+# --- datos de ejecucion: se generan al jugar o calibrar
+src/reports/
+src/control/reports/
+src/**/partidas/
+src/**/datos/
+src/**/exportado/
+src/calibrado/ref_*.npz
+src/calibrado/columnas.npz
+src/calibrado/quedo_arriba.json
+src/calibrado/estado_*.json
+src/vision_red/estado_vision.json
+*.log
+*.lock
+*.bak
+*.bak*
+*.antes_*
+
+# --- datasets, pesos pesados y binarios (no se versionan)
+src/vision_yolo/dataset/
+src/vision_yolo/dataset_real/
+src/vision_yolo/runs/
+src/vision_yolo/real_nueva/*
+!src/vision_yolo/real_nueva/00_vacio.jpg
+!src/vision_yolo/real_nueva/lattice_nueva.npy
+*.pt
+!src/vision_red/red_casillas.pt
+!src/vision_red/red_muneca.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.engine
+stockfish*
+!src/**/*stockfish*.py
+
+# --- CAD pesado
+*.f3d
+*.step
+*.stp
+
+# --- archivos comprimidos y temporales
+*.zip
+*.tar.gz
+*.tmp
+.DS_Store
+Thumbs.db

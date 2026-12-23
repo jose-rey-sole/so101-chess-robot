@@ -1,0 +1,331 @@
+<mujoco model="so101_chess_scene">
+  <include file="so101_robonine.xml"/>
+  <statistic center="0 0.2 0.1" extent="0.6"/>
+  <visual><global azimuth="150" elevation="-25" offwidth="1280" offheight="960"/><headlight ambient="0.45 0.45 0.45"/></visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.6 0.75 0.9" rgb2="0.1 0.1 0.15" width="256" height="256"/>
+    <mesh name="env_03_tablero_0_0" file="env_03_tablero_0_0.stl"/>
+    <mesh name="env_04_zonas_descarte_1_0" file="env_04_zonas_descarte_1_0.stl"/>
+    <mesh name="env_04_zonas_descarte_1_1" file="env_04_zonas_descarte_1_1.stl"/>
+    <mesh name="env_02_tablon_madera_351_0" file="env_02_tablon_madera_351_0.stl"/>
+    <mesh name="env_09_tornilleria_robot_352_0" file="env_09_tornilleria_robot_352_0.stl"/>
+    <mesh name="env_09_tornilleria_robot_352_1" file="env_09_tornilleria_robot_352_1.stl"/>
+    <mesh name="env_09_tornilleria_robot_352_2" file="env_09_tornilleria_robot_352_2.stl"/>
+    <mesh name="env_09_tornilleria_robot_352_3" file="env_09_tornilleria_robot_352_3.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_0" file="env_05_marcadores_aruco_353_0.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_1" file="env_05_marcadores_aruco_353_1.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_2" file="env_05_marcadores_aruco_353_2.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_3" file="env_05_marcadores_aruco_353_3.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_4" file="env_05_marcadores_aruco_353_4.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_5" file="env_05_marcadores_aruco_353_5.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_6" file="env_05_marcadores_aruco_353_6.stl"/>
+    <mesh name="env_05_marcadores_aruco_353_7" file="env_05_marcadores_aruco_353_7.stl"/>
+    <mesh name="piece_alfil" file="piece_alfil.stl"/>
+    <mesh name="piece_alfil_col0" file="piece_alfil_col0.stl"/>
+    <mesh name="piece_alfil_col1" file="piece_alfil_col1.stl"/>
+    <mesh name="piece_alfil_col2" file="piece_alfil_col2.stl"/>
+    <mesh name="piece_alfil_col3" file="piece_alfil_col3.stl"/>
+    <mesh name="piece_caballo" file="piece_caballo.stl"/>
+    <mesh name="piece_caballo_col0" file="piece_caballo_col0.stl"/>
+    <mesh name="piece_caballo_col1" file="piece_caballo_col1.stl"/>
+    <mesh name="piece_caballo_col2" file="piece_caballo_col2.stl"/>
+    <mesh name="piece_caballo_col3" file="piece_caballo_col3.stl"/>
+    <mesh name="piece_dama" file="piece_dama.stl"/>
+    <mesh name="piece_dama_col0" file="piece_dama_col0.stl"/>
+    <mesh name="piece_dama_col1" file="piece_dama_col1.stl"/>
+    <mesh name="piece_dama_col2" file="piece_dama_col2.stl"/>
+    <mesh name="piece_dama_col3" file="piece_dama_col3.stl"/>
+    <mesh name="piece_peon" file="piece_peon.stl"/>
+    <mesh name="piece_peon_col0" file="piece_peon_col0.stl"/>
+    <mesh name="piece_peon_col1" file="piece_peon_col1.stl"/>
+    <mesh name="piece_peon_col2" file="piece_peon_col2.stl"/>
+    <mesh name="piece_peon_col3" file="piece_peon_col3.stl"/>
+    <mesh name="piece_rey" file="piece_rey.stl"/>
+    <mesh name="piece_rey_col0" file="piece_rey_col0.stl"/>
+    <mesh name="piece_rey_col1" file="piece_rey_col1.stl"/>
+    <mesh name="piece_rey_col2" file="piece_rey_col2.stl"/>
+    <mesh name="piece_rey_col3" file="piece_rey_col3.stl"/>
+    <mesh name="piece_torre" file="piece_torre.stl"/>
+    <mesh name="piece_torre_col0" file="piece_torre_col0.stl"/>
+    <mesh name="piece_torre_col1" file="piece_torre_col1.stl"/>
+    <mesh name="piece_torre_col2" file="piece_torre_col2.stl"/>
+    <mesh name="piece_torre_col3" file="piece_torre_col3.stl"/>
+  </asset>
+  <worldbody>
+    <light pos="0 0.2 1.2" dir="0 0 -1" diffuse="0.8 0.8 0.8"/>
+    <geom name="floor" type="plane" pos="0 0 -0.0185" size="1.5 1.5 0.1" contype="1" conaffinity="2" rgba="0.35 0.35 0.38 1"/>
+    <geom name="env_03_tablero_0_0" type="mesh" mesh="env_03_tablero_0_0" rgba="0.85 0.85 0.8 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_04_zonas_descarte_1_0" type="mesh" mesh="env_04_zonas_descarte_1_0" rgba="0.3 0.5 0.8 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_04_zonas_descarte_1_1" type="mesh" mesh="env_04_zonas_descarte_1_1" rgba="0.3 0.5 0.8 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_02_tablon_madera_351_0" type="mesh" mesh="env_02_tablon_madera_351_0" rgba="0.78 0.62 0.42 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_09_tornilleria_robot_352_0" type="mesh" mesh="env_09_tornilleria_robot_352_0" rgba="0.7 0.7 0.7 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_09_tornilleria_robot_352_1" type="mesh" mesh="env_09_tornilleria_robot_352_1" rgba="0.7 0.7 0.7 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_09_tornilleria_robot_352_2" type="mesh" mesh="env_09_tornilleria_robot_352_2" rgba="0.7 0.7 0.7 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_09_tornilleria_robot_352_3" type="mesh" mesh="env_09_tornilleria_robot_352_3" rgba="0.7 0.7 0.7 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_0" type="mesh" mesh="env_05_marcadores_aruco_353_0" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_1" type="mesh" mesh="env_05_marcadores_aruco_353_1" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_2" type="mesh" mesh="env_05_marcadores_aruco_353_2" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_3" type="mesh" mesh="env_05_marcadores_aruco_353_3" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_4" type="mesh" mesh="env_05_marcadores_aruco_353_4" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_5" type="mesh" mesh="env_05_marcadores_aruco_353_5" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_6" type="mesh" mesh="env_05_marcadores_aruco_353_6" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <geom name="env_05_marcadores_aruco_353_7" type="mesh" mesh="env_05_marcadores_aruco_353_7" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="2" friction="0.9 0.01 0.001"/>
+    <camera name="overhead" pos="0 0.21 0.36" xyaxes="1 0 0 0 1 0" fovy="55" resolution="640 480"/>
+    <body name="piece_h8_rook" pos="0.105 0.315 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_torre" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_torre_col0" mass="0.00097671" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col1" mass="0.0028111" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col2" mass="0.00032561" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col3" mass="0.0029948" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_g8_knight" pos="0.075 0.315 0.01" quat="-0.707107 0 0 0.707107">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_caballo" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_caballo_col0" mass="0.00097297" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col1" mass="0.0030169" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col2" mass="0.00031695" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col3" mass="0.0019476" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_f8_bishop" pos="0.045 0.315 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_alfil" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_alfil_col0" mass="0.00087739" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col1" mass="0.0026799" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col2" mass="0.00030869" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col3" mass="0.0017661" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_e8_queen" pos="0.015 0.315 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_dama" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_dama_col0" mass="0.00081434" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_dama_col1" mass="0.0024873" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_dama_col2" mass="0.00030769" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_dama_col3" mass="0.0034148" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_d8_king" pos="-0.015 0.315 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_rey" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_rey_col0" mass="0.0007388" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_rey_col1" mass="0.0022566" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_rey_col2" mass="0.00027914" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_rey_col3" mass="0.0038469" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_c8_bishop" pos="-0.045 0.315 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_alfil" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_alfil_col0" mass="0.00087739" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col1" mass="0.0026799" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col2" mass="0.00030869" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col3" mass="0.0017661" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_b8_knight" pos="-0.075 0.315 0.0106" quat="-0.707107 0 0 0.707107">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_caballo" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_caballo_col0" mass="0.00097297" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col1" mass="0.0030169" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col2" mass="0.00031695" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col3" mass="0.0019476" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_a8_rook" pos="-0.105 0.315 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_torre" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_torre_col0" mass="0.00097671" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col1" mass="0.0028111" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col2" mass="0.00032561" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col3" mass="0.0029948" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_h1_rook" pos="0.105 0.105 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_torre" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_torre_col0" mass="0.00097671" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col1" mass="0.0028111" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col2" mass="0.00032561" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col3" mass="0.0029948" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_g1_knight" pos="0.075 0.105 0.0106" quat="0.707107 0 0 0.707107">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_caballo" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_caballo_col0" mass="0.00097297" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col1" mass="0.0030169" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col2" mass="0.00031695" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col3" mass="0.0019476" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_f1_bishop" pos="0.045 0.105 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_alfil" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_alfil_col0" mass="0.00087739" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col1" mass="0.0026799" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col2" mass="0.00030869" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col3" mass="0.0017661" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_e1_queen" pos="0.015 0.105 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_dama" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_dama_col0" mass="0.00081434" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_dama_col1" mass="0.0024873" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_dama_col2" mass="0.00030769" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_dama_col3" mass="0.0034148" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_d1_king" pos="-0.015 0.105 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_rey" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_rey_col0" mass="0.0007388" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_rey_col1" mass="0.0022566" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_rey_col2" mass="0.00027914" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_rey_col3" mass="0.0038469" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_c1_bishop" pos="-0.045 0.105 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_alfil" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_alfil_col0" mass="0.00087739" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col1" mass="0.0026799" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col2" mass="0.00030869" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_alfil_col3" mass="0.0017661" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_b1_knight" pos="-0.075 0.105 0.01" quat="0.707107 0 0 0.707107">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_caballo" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_caballo_col0" mass="0.00097297" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col1" mass="0.0030169" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col2" mass="0.00031695" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_caballo_col3" mass="0.0019476" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_a1_rook" pos="-0.105 0.105 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_torre" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_torre_col0" mass="0.00097671" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col1" mass="0.0028111" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col2" mass="0.00032561" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_torre_col3" mass="0.0029948" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_h7_pawn" pos="0.105 0.285 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_g7_pawn" pos="0.075 0.285 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_f7_pawn" pos="0.045 0.285 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_e7_pawn" pos="0.015 0.285 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_d7_pawn" pos="-0.015 0.285 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_c7_pawn" pos="-0.045 0.285 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_b7_pawn" pos="-0.075 0.285 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_a7_pawn" pos="-0.105 0.285 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.18 0.18 0.2 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.18 0.18 0.2 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_h2_pawn" pos="0.105 0.135 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_g2_pawn" pos="0.075 0.135 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_f2_pawn" pos="0.045 0.135 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_e2_pawn" pos="0.015 0.135 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_d2_pawn" pos="-0.015 0.135 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_c2_pawn" pos="-0.045 0.135 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_b2_pawn" pos="-0.075 0.135 0.0106" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+    <body name="piece_a2_pawn" pos="-0.105 0.135 0.01" quat="1 0 0 0">
+      <freejoint/>
+      <geom type="mesh" mesh="piece_peon" rgba="0.95 0.93 0.85 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="piece_peon_col0" mass="0.00093998" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col1" mass="0.0028711" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col2" mass="0.00032298" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+      <geom type="mesh" mesh="piece_peon_col3" mass="0.00064772" rgba="0.95 0.93 0.85 1" group="3" contype="1" conaffinity="3" friction="0.8 0.05 0.01" condim="6" solref="0.004 1"/>
+    </body>
+  </worldbody>
+</mujoco>

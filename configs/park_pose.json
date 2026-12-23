@@ -1,0 +1,17 @@
+{
+ "nota": "Pose de reposo retraida elegida por el usuario (2026-11-14): el shoulder_lift trabaja poco y no se calienta. Raw medido con torque ON justo antes de apagarlo. Codo bajado a 3080 (limite calibrado 3101) para que el ruido del encoder no dispare la guarda.",
+ "raw": {
+  "shoulder_pan": 2043,
+  "shoulder_lift": 926,
+  "elbow_flex": 3080,
+  "wrist_flex": 2221,
+  "wrist_roll": 2059
+ },
+ "grados_desde_ready": {
+  "shoulder_pan": -0.4,
+  "shoulder_lift": -98.6,
+  "elbow_flex": 90.7,
+  "wrist_flex": 15.2,
+  "wrist_roll": 1.0
+ }
+}

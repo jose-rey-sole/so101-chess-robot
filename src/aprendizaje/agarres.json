@@ -1,0 +1,442 @@
+[
+ {
+  "jugada": "g8->f6",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.6987315490930053,
+  "alto": 0.057589430152265704,
+  "fuente": "mapa+red",
+  "corr": 5.261263596435756
+ },
+ {
+  "jugada": "c7->c5",
+  "pieza": "pawn",
+  "gap": 14.7,
+  "con": "con",
+  "lado": 1.1199298247896556,
+  "alto": 0.12931554774071197,
+  "fuente": "mapa",
+  "corr": 1.9562961130175192
+ },
+ {
+  "jugada": "a7->a6",
+  "pieza": "pawn",
+  "gap": 14.7,
+  "con": "con",
+  "lado": 0.33738224194281646,
+  "alto": -0.246592716864846,
+  "fuente": "mapa",
+  "corr": 2.0036683365898726
+ },
+ {
+  "jugada": "g7->g6",
+  "pieza": "pawn",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.2822503927915102,
+  "alto": 0.4117645991318455,
+  "fuente": "mapa",
+  "corr": 1.9472545535862222
+ },
+ {
+  "jugada": "h7->h6",
+  "pieza": "pawn",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.4533277054465666,
+  "alto": 0.19141272805925322,
+  "fuente": "mapa",
+  "corr": 1.963106533540987
+ },
+ {
+  "jugada": "b8->c6",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.23417723786445618,
+  "alto": -0.267346715801801,
+  "fuente": "mapa",
+  "corr": 2.1456158323554266
+ },
+ {
+  "jugada": "e7->e5",
+  "pieza": "pawn",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.45273220399510583,
+  "alto": -0.24048789019066594,
+  "fuente": "mapa",
+  "corr": 1.9372142317282834
+ },
+ {
+  "jugada": "d7->d5",
+  "pieza": "pawn",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.7372363849815138,
+  "alto": 0.44751650350654604,
+  "fuente": "camara+mapa",
+  "corr": 2.0898481498482675
+ },
+ {
+  "jugada": "e4->D:L:0",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.8630043914970684,
+  "alto": 0.05547122359038852,
+  "fuente": "camara+mapa",
+  "corr": 1.7378199153468448
+ },
+ {
+  "jugada": "d5->e4",
+  "pieza": "pawn",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.696736944040846,
+  "alto": -0.2479302511805322,
+  "fuente": "camara+mapa",
+  "corr": 2.0543015756552894
+ },
+ {
+  "jugada": "c8->f5",
+  "pieza": "bishop",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.4681299432664671,
+  "alto": -0.24883143314481496,
+  "fuente": "camara+mapa",
+  "corr": 2.208107554501589
+ },
+ {
+  "jugada": "f8->g7",
+  "pieza": "bishop",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.21015323824990792,
+  "alto": 0.05155569196338433,
+  "fuente": "camara+mapa",
+  "corr": 2.7264762278422667
+ },
+ {
+  "jugada": "f6->d5",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.21719728620010298,
+  "alto": -0.025927913254103443,
+  "fuente": "camara+mapa",
+  "corr": 2.0427748337638003
+ },
+ {
+  "jugada": "d5->f4",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.2728832612193294,
+  "alto": 0.1091979031805092,
+  "fuente": "camara+mapa",
+  "corr": 2.1151140146841594
+ },
+ {
+  "jugada": "e8->g8",
+  "pieza": "king",
+  "gap": 15.2,
+  "con": "con",
+  "lado": 0.543222838626628,
+  "alto": 0.06325590728217538,
+  "fuente": "mapa",
+  "corr": 2.127467475748131
+ },
+ {
+  "jugada": "h8->f8",
+  "pieza": "rook",
+  "gap": 15.4,
+  "con": "con",
+  "lado": 0.4336615183323451,
+  "alto": 0.14775469939714408,
+  "fuente": "mapa",
+  "corr": 2.1687522365492
+ },
+ {
+  "jugada": "d8->d7",
+  "pieza": "queen",
+  "gap": 15.4,
+  "con": "con",
+  "lado": 0.7198151935160187,
+  "alto": 0.21033291986938385,
+  "fuente": "mapa",
+  "corr": 2.126885861731507
+ },
+ {
+  "jugada": "b7->b6",
+  "pieza": "pawn",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.6422512017959434,
+  "alto": -0.2728008802856239,
+  "fuente": "mapa",
+  "corr": 1.9765445960182821
+ },
+ {
+  "jugada": "f4->h5",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.28501167388456977,
+  "alto": 0.8280738378418008,
+  "fuente": "camara+mapa",
+  "corr": 2.0006808005906764
+ },
+ {
+  "jugada": "c6->d4",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.7030365877848602,
+  "alto": 0.3776926930113904,
+  "fuente": "camara+mapa",
+  "corr": 2.0808756497034135
+ },
+ {
+  "jugada": "b6->b5",
+  "pieza": "pawn",
+  "gap": 13.1,
+  "con": "VACIA",
+  "lado": 2.709518458708712,
+  "alto": 2.7457199886548267,
+  "fuente": "mapa",
+  "corr": 1.8223285811775538
+ },
+ {
+  "jugada": "c4->D:L:1",
+  "pieza": "bishop",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.1480945692092566,
+  "alto": 0.6812345719231215,
+  "fuente": "mapa",
+  "corr": 1.525269860528899
+ },
+ {
+  "jugada": "b5->c4",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.1332682549443758,
+  "alto": -0.6404433316665109,
+  "fuente": "camara+mapa",
+  "corr": 2.196873536369216
+ },
+ {
+  "jugada": "c2->D:L:2",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.962735458743523,
+  "alto": 1.197399321695587,
+  "fuente": "mapa",
+  "corr": 1.371668927446306
+ },
+ {
+  "jugada": "d4->c2",
+  "pieza": "knight",
+  "gap": 14.3,
+  "con": "con",
+  "lado": 1.2341409475664398,
+  "alto": -0.15292557926203104,
+  "fuente": "mapa",
+  "corr": 1.4828210186020536
+ },
+ {
+  "jugada": "e3->D:L:3",
+  "pieza": "queen",
+  "gap": 15.1,
+  "con": "con",
+  "lado": 1.3261254363562156,
+  "alto": 0.9524585335708835,
+  "fuente": "mapa",
+  "corr": 1.3305789093156777
+ },
+ {
+  "jugada": "c2->e3",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.1784972540357548,
+  "alto": 0.2328548824039408,
+  "fuente": "mapa",
+  "corr": 1.371668927446306
+ },
+ {
+  "jugada": "b4->D:L:4",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.3974366783792982,
+  "alto": -0.1876668210024971,
+  "fuente": "camara",
+  "corr": 2.7477575645293144
+ },
+ {
+  "jugada": "c5->b4",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.2674002760149704,
+  "alto": -0.36694827873946095,
+  "fuente": "mapa",
+  "corr": 1.6478992428225092
+ },
+ {
+  "jugada": "b4->b3",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.139535913164019,
+  "alto": 0.250646331698913,
+  "fuente": "mapa",
+  "corr": 1.5755831702673755
+ },
+ {
+  "jugada": "a8->d8",
+  "pieza": "rook",
+  "gap": 15.1,
+  "con": "con",
+  "lado": 0.3110511923990893,
+  "alto": 0.427090488250434,
+  "fuente": "mapa",
+  "corr": 2.1647553032174134
+ },
+ {
+  "jugada": "f7->f6",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 0.7984147728230856,
+  "alto": 0.43582198150960566,
+  "fuente": "camara+mapa",
+  "corr": 2.726633348075291
+ },
+ {
+  "jugada": "a2->D:L:5",
+  "pieza": "rook",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.4169180801299607,
+  "alto": 0.4742914592390242,
+  "fuente": "camara+mapa",
+  "corr": 1.4180790279967597
+ },
+ {
+  "jugada": "b3->a2",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.397193431348579,
+  "alto": 0.4261525105582971,
+  "fuente": "camara+mapa",
+  "corr": 2.24306910961548
+ },
+ {
+  "jugada": "a2->a1",
+  "pieza": "pawn",
+  "gap": 16.7,
+  "con": "con",
+  "lado": 1.1588642180241235,
+  "alto": -3.3450620229700427,
+  "fuente": "mapa",
+  "corr": 1.524358347065465
+ },
+ {
+  "jugada": "a4->D:L:6",
+  "pieza": "pawn",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 1.4890240814774207,
+  "alto": -1.4919652663893725,
+  "fuente": "mapa",
+  "corr": 1.6330342036172638
+ },
+ {
+  "jugada": "d7->a4",
+  "pieza": "queen",
+  "gap": 15.4,
+  "con": "con",
+  "lado": 0.13964413259304376,
+  "alto": -0.16751641953075358,
+  "fuente": "camara+mapa",
+  "corr": 2.8946384430201113
+ },
+ {
+  "jugada": "a1->D:L:7",
+  "pieza": "bishop",
+  "gap": 15.1,
+  "con": "con",
+  "lado": 0.7259849104255341,
+  "alto": 0.12563417730264317,
+  "fuente": "mapa+red",
+  "corr": 5.999999999999999
+ },
+ {
+  "jugada": "a4->a1",
+  "pieza": "queen",
+  "gap": 15.1,
+  "con": "con",
+  "lado": 1.2080114160892734,
+  "alto": 0.9075908699657362,
+  "fuente": "camara+mapa",
+  "corr": 3.1476749656711642
+ },
+ {
+  "jugada": "c1->D:L:8",
+  "pieza": "knight",
+  "gap": 14.6,
+  "con": "con",
+  "lado": 2.407642698617369,
+  "alto": -0.034097743551493725,
+  "fuente": "mapa",
+  "corr": 1.3511576194740207
+ },
+ {
+  "jugada": "a1->c1",
+  "pieza": "queen",
+  "gap": 13.4,
+  "con": "con",
+  "lado": 0.14795872095060114,
+  "alto": 0.03815315712147645,
+  "fuente": "mapa+red",
+  "corr": 5.083765336282298
+ },
+ {
+  "jugada": "f5->g4",
+  "pieza": "bishop",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.42174491626251837,
+  "alto": 0.35163148673856964,
+  "fuente": "camara+mapa",
+  "corr": 2.4523318737713606
+ },
+ {
+  "jugada": "d8->d3",
+  "pieza": "rook",
+  "gap": 15.1,
+  "con": "con",
+  "lado": 0.36909524480802836,
+  "alto": 0.10914309212906367,
+  "fuente": "mapa",
+  "corr": 2.126885861731507
+ },
+ {
+  "jugada": "g4->f5",
+  "pieza": "bishop",
+  "gap": 14.8,
+  "con": "con",
+  "lado": 0.5624436181545157,
+  "alto": 0.8956600282259168,
+  "fuente": "mapa+red",
+  "corr": 5.6882571325599995
+ }
+]

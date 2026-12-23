@@ -1,0 +1,232 @@
+{
+ "ganancias": {
+  "pdg|puro": {
+   "kp": 1929.4282873706736,
+   "kd": 24.947709124246067
+  },
+  "pdg|hibrido": {
+   "kp": 1042.2750517168597,
+   "kd": 6.398866600799922
+  },
+  "tc|puro": {
+   "kp": 790.0235037213711,
+   "zeta": 1.220261731037343,
+   "ki": 1641.6856763798792
+  },
+  "tc|hibrido": {
+   "kp": 564.0850641710574,
+   "zeta": 0.8287035010650118,
+   "ki": 2204.068795961251
+  },
+  "slotine|puro": {
+   "lam": 17.45664935780586,
+   "kd": 21.636104054122853,
+   "gamma": 2.786251810451925
+  },
+  "slotine|hibrido": {
+   "lam": 12.973674540671203,
+   "kd": 7.880865335674484,
+   "gamma": 3.0
+  },
+  "smc_sgn|puro": {
+   "lam": 16.017501308177174,
+   "kd": 29.459552780204476,
+   "rho": 0.02138764875360979
+  },
+  "smc_sgn|hibrido": {
+   "lam": 16.09392792614278,
+   "kd": 4.6728925324788,
+   "rho": 0.010274964298282181
+  },
+  "smc_sat|puro": {
+   "lam": 16.91170997559866,
+   "kd": 23.142844753256945,
+   "rho": 0.3847610690607339,
+   "phi": 0.7055665979922324
+  },
+  "smc_sat|hibrido": {
+   "lam": 13.630796854216184,
+   "kd": 3.1010325687468505,
+   "rho": 0.12056579990659665,
+   "phi": 1.5606531760613611
+  },
+  "rid|puro": {
+   "kp": 854.398039458703,
+   "zeta": 1.0844925618973553,
+   "rho": 10.299030985717616,
+   "phi": 0.3020850730998693
+  },
+  "rid|hibrido": {
+   "kp": 804.6461497949989,
+   "zeta": 0.6247273883465848,
+   "rho": 8.700897509658141,
+   "phi": 1.0
+  },
+  "imp|puro": {
+   "kx": 783.6184194016688,
+   "zeta": 0.5420230739029931,
+   "kn": 18.528539014904382
+  },
+  "imp|hibrido": {
+   "kx": 384.6569291237058,
+   "zeta": 0.8209219084698294,
+   "kn": 205.38707938321576
+  }
+ },
+ "resultados": {
+  "SIN carga|Cinematica inversa sola": {
+   "llegada_media": 7.35703604865039,
+   "llegada_max": 12.081967686271176,
+   "mov_p95": 11.656321691702416,
+   "mov_max": 15.429740537457752,
+   "inestables": 0
+  },
+  "SIN carga|ANTERIOR din. inversa precalculada+PID": {
+   "llegada_media": 0.5047163441306207,
+   "llegada_max": 2.880168741585806,
+   "mov_p95": 1.8263536721928113,
+   "mov_max": 4.4645633013433965,
+   "inestables": 0
+  },
+  "SIN carga|ANTERIOR suave A (en el robot)": {
+   "llegada_media": 0.5882441460947648,
+   "llegada_max": 2.6863822432522593,
+   "mov_p95": 1.8157592989152955,
+   "mov_max": 4.305239578965662,
+   "inestables": 0
+  },
+  "SIN carga|ANTERIOR adaptativo reducido": {
+   "llegada_media": 0.5461488286594631,
+   "llegada_max": 2.547864640674649,
+   "mov_p95": 1.6741504043074902,
+   "mov_max": 3.8612538366868274,
+   "inestables": 0
+  },
+  "SIN carga|PD + gravedad (t.0)": {
+   "llegada_media": 1.0617011082948227,
+   "llegada_max": 2.8161397177112986,
+   "mov_p95": 3.8080148660002444,
+   "mov_max": 6.58959062618118,
+   "inestables": 0
+  },
+  "SIN carga|Torque calculado + PID (t.0)": {
+   "llegada_media": 0.6270742124750316,
+   "llegada_max": 2.4454991320007813,
+   "mov_p95": 2.241586397774411,
+   "mov_max": 4.315564924326239,
+   "inestables": 0
+  },
+  "SIN carga|Adaptativo Slotine-Li, 70 par. (d.23)": {
+   "llegada_media": 0.9024366787470254,
+   "llegada_max": 2.8457335992299075,
+   "mov_p95": 1.9189752529751314,
+   "mov_max": 3.873600900087099,
+   "inestables": 0
+  },
+  "SIN carga|Modos deslizantes con signo (d.27)": {
+   "llegada_media": 1.0210851565516166,
+   "llegada_max": 62.037589194479644,
+   "mov_p95": 2.1343711528579217,
+   "mov_max": 63.52625689025417,
+   "inestables": 1
+  },
+  "SIN carga|Modos deslizantes suavizado": {
+   "llegada_media": 0.6801026680270423,
+   "llegada_max": 2.8359264142857863,
+   "mov_p95": 2.1160942274400334,
+   "mov_max": 5.0597661111935475,
+   "inestables": 0
+  },
+  "SIN carga|Dinamica inversa robusta (d.28)": {
+   "llegada_media": 0.667893300348416,
+   "llegada_max": 2.8467034782831178,
+   "mov_p95": 2.2955710502003015,
+   "mov_max": 4.6326027726387435,
+   "inestables": 0
+  },
+  "SIN carga|Impedancia, Md = Mx (t.3)": {
+   "llegada_media": 1.7198678821541151,
+   "llegada_max": 69.28075491327373,
+   "mov_p95": 2.215042356828403,
+   "mov_max": 70.85180692627397,
+   "inestables": 3
+  },
+  "CON 106 a 173 g desconocidos|Cinematica inversa sola": {
+   "llegada_media": 10.876461978747479,
+   "llegada_max": 17.2350665000855,
+   "mov_p95": 15.294106683314912,
+   "mov_max": 22.784981796601517,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|ANTERIOR din. inversa precalculada+PID": {
+   "llegada_media": 0.5262743633163487,
+   "llegada_max": 2.6753449791873996,
+   "mov_p95": 1.8094833772191163,
+   "mov_max": 5.25274709336885,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|ANTERIOR suave A (en el robot)": {
+   "llegada_media": 0.6000963918000402,
+   "llegada_max": 2.4450349749405076,
+   "mov_p95": 1.8023564436940516,
+   "mov_max": 5.1667060645512,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|ANTERIOR adaptativo reducido": {
+   "llegada_media": 0.5516479559006054,
+   "llegada_max": 2.6399739843842935,
+   "mov_p95": 1.8131277453144745,
+   "mov_max": 3.7663186097972097,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|PD + gravedad (t.0)": {
+   "llegada_media": 1.6060524508250111,
+   "llegada_max": 3.9431874936280984,
+   "mov_p95": 4.399148583331849,
+   "mov_max": 7.114687675874415,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|Torque calculado + PID (t.0)": {
+   "llegada_media": 0.5899451865965707,
+   "llegada_max": 2.4400859461773785,
+   "mov_p95": 2.3460936995550847,
+   "mov_max": 4.676262406974581,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|Adaptativo Slotine-Li, 70 par. (d.23)": {
+   "llegada_media": 1.2570331803964392,
+   "llegada_max": 16.39619627966146,
+   "mov_p95": 2.8677997244381057,
+   "mov_max": 67.87084616621823,
+   "inestables": 1
+  },
+  "CON 106 a 173 g desconocidos|Modos deslizantes con signo (d.27)": {
+   "llegada_media": 2.639599467047913,
+   "llegada_max": 62.19745071230644,
+   "mov_p95": 4.14597151817861,
+   "mov_max": 63.62289319352991,
+   "inestables": 1
+  },
+  "CON 106 a 173 g desconocidos|Modos deslizantes suavizado": {
+   "llegada_media": 2.549130129821959,
+   "llegada_max": 5.375554795660193,
+   "mov_p95": 4.280270269771973,
+   "mov_max": 6.861519381402581,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|Dinamica inversa robusta (d.28)": {
+   "llegada_media": 2.1463751641687123,
+   "llegada_max": 4.234828024606914,
+   "mov_p95": 3.7591235550539586,
+   "mov_max": 5.813683813304066,
+   "inestables": 0
+  },
+  "CON 106 a 173 g desconocidos|Impedancia, Md = Mx (t.3)": {
+   "llegada_media": 2.8146391170226854,
+   "llegada_max": 69.0205723449667,
+   "mov_p95": 3.742857080188594,
+   "mov_max": 70.90067015979331,
+   "inestables": 3
+  }
+ }
+}

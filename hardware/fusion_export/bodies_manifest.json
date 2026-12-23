@@ -1,0 +1,10100 @@
+[
+{
+"file": "bodies/E03_Tablero/0_0.stl",
+"link": "E03_Tablero",
+"kind": "env",
+"component": "03_Tablero",
+"path": "03_Tablero:1",
+"vol_cm3": 642.2799999999997,
+"servo_group": null,
+"color_rgb": [
+238,
+223,
+188
+],
+"fusion_occ_index": 0,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-125.0,
+85.0,
+0.0
+],
+[
+125.0,
+335.0,
+10.600000000000001
+]
+],
+"com_mm": [
+5.664163304309202e-14,
+210.00000000000003,
+5.1425920159432
+]
+},
+{
+"file": "bodies/E04_Zonas_Descarte/1_0.stl",
+"link": "E04_Zonas_Descarte",
+"kind": "env",
+"component": "04_Zonas_Descarte",
+"path": "04_Zonas_Descarte:1",
+"vol_cm3": 8.100000000000001,
+"servo_group": null,
+"color_rgb": [
+70,
+110,
+160
+],
+"fusion_occ_index": 1,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+140.0,
+150.0,
+0.0
+],
+[
+230.0,
+300.0,
+0.6
+]
+],
+"com_mm": [
+185.0,
+225.00000000000003,
+0.3
+]
+},
+{
+"file": "bodies/E04_Zonas_Descarte/1_1.stl",
+"link": "E04_Zonas_Descarte",
+"kind": "env",
+"component": "04_Zonas_Descarte",
+"path": "04_Zonas_Descarte:1",
+"vol_cm3": 8.100000000000001,
+"servo_group": null,
+"color_rgb": [
+200,
+150,
+70
+],
+"fusion_occ_index": 1,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-230.0,
+150.0,
+0.0
+],
+[
+-140.0,
+300.0,
+0.6
+]
+],
+"com_mm": [
+-185.0,
+225.00000000000003,
+0.3
+]
+},
+{
+"file": "bodies/L0/4_0.stl",
+"link": "L0",
+"kind": "print",
+"component": "Base_SO101 v12",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Base_SO101 v12:1",
+"vol_cm3": 122.70767594631675,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 4,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-55.462500000000205,
+-61.23525342411166,
+-4.465779217380228e-06
+],
+[
+55.46249999999981,
+25.764746575888545,
+71.99999553422083
+]
+],
+"com_mm": [
+0.009325360534743051,
+-30.21443146694317,
+21.498770475354778
+]
+},
+{
+"file": "bodies/L1/5_0.stl",
+"link": "L1",
+"kind": "print",
+"component": "Rotation_Pitch_SO101 v8",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Rotation_Pitch_SO101 v8:1",
+"vol_cm3": 68.8130251184149,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 5,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-22.900567530205393,
+-12.14333508816626,
+18.771724117579847
+],
+[
+23.099432469795723,
+48.38916220003433,
+103.49036486238647
+]
+],
+"com_mm": [
+0.2629877893527074,
+31.501595110749427,
+57.641398322486594
+]
+},
+{
+"file": "bodies/L2/6_0.stl",
+"link": "L2",
+"kind": "print",
+"component": "Upper_arm_SO101 v9",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Upper_arm_SO101 v9:1",
+"vol_cm3": 117.41732898536665,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 6,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-37.746472521024415,
+-99.16537046359375,
+107.25759265993622
+],
+[
+30.79161626307199,
+43.79485478034296,
+133.0023889546714
+]
+],
+"com_mm": [
+-1.5122033621450917,
+-29.14853827732138,
+119.48896825812653
+]
+},
+{
+"file": "bodies/L3/7_0.stl",
+"link": "L3",
+"kind": "print",
+"component": "Under_arm_SO101 v12",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Under_arm_SO101 v12:1",
+"vol_cm3": 92.96391202450023,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 7,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-38.89175769825627,
+-93.43041560135671,
+134.91652730071445
+],
+[
+26.85332353540364,
+38.02774430353688,
+160.62206835345205
+]
+],
+"com_mm": [
+-3.700594828061111,
+-24.854356283575292,
+147.3948586462842
+]
+},
+{
+"file": "bodies/L0/8_0.stl",
+"link": "L0",
+"kind": "print",
+"component": "Base_08p v18",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Base_08p v18:1",
+"vol_cm3": 23.670621776020532,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 8,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-25.19837030149793,
+-66.03525342411159,
+38.099995534220845
+],
+[
+22.44943246979512,
+14.16474657588834,
+69.49999553422087
+]
+],
+"com_mm": [
+0.3452447125897966,
+-32.692886778267976,
+51.55287193709845
+]
+},
+{
+"file": "bodies/L0/9_0.stl",
+"link": "L0",
+"kind": "print",
+"component": "Motor_holder_SO101_Base v6",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Motor_holder_SO101_Base v6:1",
+"vol_cm3": 13.314266691967807,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 9,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-28.581011463153168,
+13.049099319590418,
+74.943404587291
+],
+[
+26.499432469796005,
+51.38904796922712,
+103.2747937470545
+]
+],
+"com_mm": [
+1.180752333902177,
+32.23018915824158,
+89.0551090795795
+]
+},
+{
+"file": "bodies/L3/10_0.stl",
+"link": "L3",
+"kind": "print",
+"component": "Motor_holder_SO101_Wrist v8",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Motor_holder_SO101_Wrist v8:1",
+"vol_cm3": 13.88030747198569,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 10,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-34.708256909608146,
+9.27158648903957,
+131.95020669203552
+],
+[
+22.24378874804897,
+38.08201866525814,
+169.58807050706898
+]
+],
+"com_mm": [
+-4.350268020855667,
+23.661016568927838,
+151.6000511485174
+]
+},
+{
+"file": "bodies/L4/11_0.stl",
+"link": "L4",
+"kind": "print",
+"component": "Wrist_Roll_Pitch_SO100 v15",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Wrist_Roll_Pitch_SO100 v15:1",
+"vol_cm3": 32.27579639363852,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 11,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-41.00277544379629,
+41.12488872118716,
+135.46393218639577
+],
+[
+21.91012931172792,
+119.27364549382875,
+172.88945806516153
+]
+],
+"com_mm": [
+-7.278502361296048,
+80.30565335974102,
+152.34298015514347
+]
+},
+{
+"file": "bodies/L0/12_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:1",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 12,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.751399999999432,
+-34.33385342411245,
+26.538290212104066
+],
+[
+11.748600000000842,
+-31.336653424110562,
+32.962495534220906
+]
+],
+"com_mm": [
+10.249999999784498,
+-32.83525342411162,
+28.590645448088598
+]
+},
+{
+"file": "bodies/L0/13_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 0-48 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 0-48 x 0.1875 Type AB Steel Grade 2 Plain v1:1",
+"vol_cm3": 0.011422501268958886,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 13,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.28079999999953,
+-30.554453424112154,
+59.43749553422101
+],
+[
+11.71920000000065,
+-28.116053424110653,
+65.57957759748673
+]
+],
+"com_mm": [
+10.49999999980363,
+-29.335253424111407,
+63.52918686227123
+]
+},
+{
+"file": "bodies/L0/14_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Board",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Board:1",
+"vol_cm3": 2.141507579409879,
+"servo_group": null,
+"color_rgb": [
+0,
+128,
+0
+],
+"fusion_occ_index": 14,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.80365039020597,
+-73.45325276411195,
+33.28791267422103
+],
+[
+20.22052768979497,
+-71.85325342411181,
+66.31208335422222
+]
+],
+"com_mm": [
+-0.8049567005704139,
+-72.65325309411188,
+49.80903290808339
+]
+},
+{
+"file": "bodies/L0/15_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C1:1+User_Library-0603_SMD_Capacitor:1",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 15,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+3.3584345503736395,
+-73.75525278159645,
+44.75003256351446
+],
+[
+4.158434582654248,
+-73.45325274662733,
+46.35003257305435
+]
+],
+"com_mm": [
+3.7584405693382377,
+-73.60327529987393,
+45.55002964977363
+]
+},
+{
+"file": "bodies/L0/17_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C2:1+User_Library-0603_SMD_Capacitor:2",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 17,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+3.8584742109974144,
+-73.7552527815964,
+50.34999511431228
+],
+[
+5.458474280935609,
+-73.45325274662727,
+51.14999526738952
+]
+],
+"com_mm": [
+4.658471327456191,
+-73.60327529987386,
+50.749989188026376
+]
+},
+{
+"file": "bodies/L0/19_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C3:1+User_Library-0603_SMD_Capacitor:3",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 19,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.20195059369052,
+-73.75525278159645,
+52.64501235674451
+],
+[
+-2.6019505237523264,
+-73.45325274662733,
+53.44501250982175
+]
+],
+"com_mm": [
+-3.4019534772317437,
+-73.60327529987393,
+53.04500643045861
+]
+},
+{
+"file": "bodies/L0/21_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C4:1+User_Library-0603_SMD_Capacitor:4",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 21,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.801996370057411,
+-73.75525278159647,
+55.694975025165085
+],
+[
+-4.001996286918391,
+-73.45325274662734,
+57.29497506013418
+]
+],
+"com_mm": [
+-4.402002331312287,
+-73.60327529987393,
+56.49497796116022
+]
+},
+{
+"file": "bodies/L0/23_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C5:1+User_Library-0603_SMD_Capacitor:5",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 23,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.708425395100642,
+-73.7552527815964,
+44.75003637821128
+],
+[
+10.508425427381251,
+-73.45325274662727,
+46.35003638775117
+]
+],
+"com_mm": [
+10.10843141406524,
+-73.60327529987386,
+45.550033464470445
+]
+},
+{
+"file": "bodies/L0/25_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "2_1_200",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C7:1+C_0603:1+C_0603-7177_AF0_ASM:1+C_0603-683_AF0_ASM:1+2_1_200:1",
+"vol_cm3": 0.00020087280505764248,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 25,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+15.616882470947047,
+-74.28865275262902,
+44.7500783267294
+],
+[
+16.436882484060455,
+-73.46865275262901,
+45.05007836257271
+]
+],
+"com_mm": [
+16.026882477484566,
+-73.87865275262902,
+44.90051726502928
+]
+},
+{
+"file": "bodies/L0/26_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_1_1_20001",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C7:1+C_0603:1+C_0603-7177_AF0_ASM:1+C_0603-683_AF0_ASM:1+_1_1_20001:1",
+"vol_cm3": 0.000639181145571669,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 26,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+15.626882427235687,
+-74.27865275262901,
+45.05007832716651
+],
+[
+16.426882470947046,
+-73.47865275262902,
+46.0500783621356
+]
+],
+"com_mm": [
+16.026883618021593,
+-73.87862382189029,
+45.55007856031629
+]
+},
+{
+"file": "bodies/L0/27_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "3_1_2_A",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C7:1+C_0603:1+C_0603-7177_AF0_ASM:1+C_0603-683_AF0_ASM:1+3_1_2_A:1",
+"vol_cm3": 0.00020067190664254178,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 27,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+15.61688241412228,
+-74.28865275262902,
+46.0500783267294
+],
+[
+16.436882427235687,
+-73.46865275262903,
+46.35007836257272
+]
+],
+"com_mm": [
+16.026891402944884,
+-73.87905820976736,
+46.1996541150981
+]
+},
+{
+"file": "bodies/L0/32_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C6:1+User_Library-0603_SMD_Capacitor:6",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 32,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+6.258468107481177,
+-73.7552527815964,
+41.89999435137316
+],
+[
+7.858468177419371,
+-73.45325274662727,
+42.6999945044504
+]
+],
+"com_mm": [
+7.058465223939954,
+-73.60327529987386,
+42.299988425087264
+]
+},
+{
+"file": "bodies/L0/34_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOD323",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+D2:1+SOD323:1",
+"vol_cm3": 0.0022024932769996943,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 34,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.266559339467875,
+-74.55325276411189,
+55.19999441385871
+],
+[
+-8.016559307270775,
+-73.4532527641119,
+57.899994428764785
+]
+],
+"com_mm": [
+-8.641559319224559,
+-74.01612019294664,
+56.549982527221886
+]
+},
+{
+"file": "bodies/L0/36_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "dc-005-5a-20",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+DC1:1+dc-005-5a-20:1",
+"vol_cm3": 0.9525177851494844,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 36,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.582584103643974,
+-84.45324956137462,
+32.79395360777893
+],
+[
+-7.182584103643581,
+-69.85324894941483,
+46.793954245965814
+]
+],
+"com_mm": [
+-12.055994152834714,
+-77.87671147954285,
+39.9389085008226
+]
+},
+{
+"file": "bodies/L0/38_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-DG350-3,5-02P",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H1:1+User_Library-DG350-3,5-02P:1",
+"vol_cm3": 0.003076927654067505,
+"servo_group": null,
+"color_rgb": [
+228,
+228,
+228
+],
+"fusion_occ_index": 38,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-3.7446753079732757,
+-77.85325276411179,
+33.548685872051095
+],
+[
+-1.6446747134985236,
+-74.86921247746078,
+36.94868623922665
+]
+],
+"com_mm": [
+-2.694674947310978,
+-76.69977821489309,
+34.89642037746657
+]
+},
+{
+"file": "bodies/L0/38_1.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-DG350-3,5-02P",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H1:1+User_Library-DG350-3,5-02P:1",
+"vol_cm3": 0.0030769276540675047,
+"servo_group": null,
+"color_rgb": [
+228,
+228,
+228
+],
+"fusion_occ_index": 38,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-0.24467530797332965,
+-77.85325276411179,
+33.54868648401043
+],
+[
+1.8553252865014225,
+-74.86921247746078,
+36.94868685118599
+]
+],
+"com_mm": [
+0.8053250490232449,
+-76.69977821489309,
+34.896420989425906
+]
+},
+{
+"file": "bodies/L0/38_2.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-DG350-3,5-02P",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H1:1+User_Library-DG350-3,5-02P:1",
+"vol_cm3": 0.018026093311695194,
+"servo_group": null,
+"color_rgb": [
+202,
+209,
+238
+],
+"fusion_occ_index": 38,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-4.094675412880586,
+-81.35325276411179,
+34.74868581085512
+],
+[
+-1.2946749233131594,
+-78.35325276411177,
+37.54868630042256
+]
+],
+"com_mm": [
+-2.6946751679468472,
+-79.82105427668583,
+36.14868605563885
+]
+},
+{
+"file": "bodies/L0/38_3.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-DG350-3,5-02P",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H1:1+User_Library-DG350-3,5-02P:1",
+"vol_cm3": 0.018026093311695194,
+"servo_group": null,
+"color_rgb": [
+202,
+209,
+238
+],
+"fusion_occ_index": 38,
+"fusion_body_index": 3,
+"bbox_mm": [
+[
+-0.5946754128806389,
+-81.35325276411179,
+34.74868642281446
+],
+[
+2.205325076686788,
+-78.35325276411177,
+37.5486869123819
+]
+],
+"com_mm": [
+0.8053248320530931,
+-79.82105427668583,
+36.14868666759818
+]
+},
+{
+"file": "bodies/L0/38_4.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-DG350-3,5-02P",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H1:1+User_Library-DG350-3,5-02P:1",
+"vol_cm3": 0.268930005727438,
+"servo_group": null,
+"color_rgb": [
+72,
+169,
+83
+],
+"fusion_occ_index": 38,
+"fusion_body_index": 4,
+"bbox_mm": [
+[
+-4.944675762571623,
+-81.8532527641118,
+32.74868566223646
+],
+[
+3.0553254263778253,
+-70.05325276411176,
+39.5486870610006
+]
+],
+"com_mm": [
+-0.9415517373494622,
+-77.2425504800581,
+36.48399013881092
+]
+},
+{
+"file": "bodies/L0/40_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "X2564WV-03-N0SN",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H3:1+X2564WV-03-N0SN:1",
+"vol_cm3": 0.15695132423072042,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 40,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.323444412458282,
+-79.3532528449781,
+61.13504883117858
+],
+[
+5.67655644428471,
+-69.95325263079214,
+66.03505099052103
+]
+],
+"com_mm": [
+0.8032670085155985,
+-75.73008309392765,
+63.748631801694344
+]
+},
+{
+"file": "bodies/L0/42_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "X2564WV-03-N0SN",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H5:1+X2564WV-03-N0SN:2",
+"vol_cm3": 0.15695132423072042,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 42,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.25743489097428,
+-79.3532528449781,
+61.13504883117891
+],
+[
+-6.257434034231291,
+-69.95325263079214,
+66.03505099052137
+]
+],
+"com_mm": [
+-11.130723470000401,
+-75.73008309392765,
+63.748631801694685
+]
+},
+{
+"file": "bodies/L0/44_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R2:1+R0603:1+R_0603-3615_AF0_ASM:1+R_0603-3601_AF0_ASM:1+_2_1_2_3_4_AF0:1",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 44,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.625249749121487,
+-73.85325276411186,
+46.09981894046717
+],
+[
+14.425249752102701,
+-73.45325276411185,
+46.349818950007055
+]
+],
+"com_mm": [
+14.025201749637716,
+-73.64878273728465,
+46.26464862530098
+]
+},
+{
+"file": "bodies/L0/45_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R2:1+R0603:1+R_0603-3615_AF0_ASM:1+R_0603-3601_AF0_ASM:1+_7_1_2_AF0:1",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 45,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.62524974971773,
+-73.85425276411186,
+44.79981894046716
+],
+[
+14.425249767605008,
+-73.45325276411185,
+46.299818950007044
+]
+],
+"com_mm": [
+14.025252126386732,
+-73.65326441548012,
+45.5498171273469
+]
+},
+{
+"file": "bodies/L0/46_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R2:1+R0603:1+R_0603-3615_AF0_ASM:1+R_0603-3601_AF0_ASM:1+5_1_2_3_400:1",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 46,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.625249765220037,
+-73.85325276411186,
+44.749818940467165
+],
+[
+14.425249768201251,
+-73.45325276411185,
+44.99981895000705
+]
+],
+"com_mm": [
+14.025249767181869,
+-73.64760760282154,
+44.83530281620485
+]
+},
+{
+"file": "bodies/L0/51_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R3:1+R0603 (1):1+R_0603-3615_AF0_ASM (1):1+R_0603-3601_AF0_ASM (1):1+_2_1_2_3_4_AF0:2",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 51,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.608571892676485,
+-73.85325276411189,
+46.09981894046723
+],
+[
+12.408571895657698,
+-73.4532527641119,
+46.34981895000712
+]
+],
+"com_mm": [
+12.008523893192715,
+-73.64878273728468,
+46.264648625301035
+]
+},
+{
+"file": "bodies/L0/52_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R3:1+R0603 (1):1+R_0603-3615_AF0_ASM (1):1+R_0603-3601_AF0_ASM (1):1+_7_1_2_AF0:2",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 52,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.608571893272728,
+-73.85425276411189,
+44.799818940467226
+],
+[
+12.408571911160006,
+-73.4532527641119,
+46.29981895000711
+]
+],
+"com_mm": [
+12.008574269941729,
+-73.65326441548017,
+45.549817127346955
+]
+},
+{
+"file": "bodies/L0/53_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R3:1+R0603 (1):1+R_0603-3615_AF0_ASM (1):1+R_0603-3601_AF0_ASM (1):1+5_1_2_3_400:2",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 53,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.608571908775037,
+-73.85325276411189,
+44.74981894046722
+],
+[
+12.40857191175625,
+-73.4532527641119,
+44.99981895000711
+]
+],
+"com_mm": [
+12.008571910736867,
+-73.64760760282157,
+44.835302816204916
+]
+},
+{
+"file": "bodies/L0/58_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID:1",
+"vol_cm3": 0.06563849694201608,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 58,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+6.148400413810008,
+-76.40277458041511,
+32.79580636028639
+],
+[
+14.488400414169096,
+-72.8427742722502,
+39.84579424295524
+]
+],
+"com_mm": [
+10.314850254947467,
+-75.02288084957962,
+37.41124514998049
+]
+},
+{
+"file": "bodies/L0/59_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (1)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (1):1",
+"vol_cm3": 6.214594118459933e-05,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 59,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+7.9284003844501925,
+-74.89277459607143,
+39.3339687660568
+],
+[
+8.193400384450216,
+-73.44277455804252,
+40.20396882943835
+]
+],
+"com_mm": [
+8.054242924436926,
+-74.01125286006999,
+39.604195839718685
+]
+},
+{
+"file": "bodies/L0/60_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (2):1",
+"vol_cm3": 6.214594118460239e-05,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 60,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.443400384450193,
+-74.89277459607143,
+39.333968766056664
+],
+[
+12.708400384450215,
+-73.44277455804252,
+40.20396882943822
+]
+],
+"com_mm": [
+12.582557844463471,
+-74.01125286006994,
+39.604195839718585
+]
+},
+{
+"file": "bodies/L0/61_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (3)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (3):1",
+"vol_cm3": 5.498668026350653e-05,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 61,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.443400384450191,
+-74.89277459607143,
+39.33396876605678
+],
+[
+8.693400384450214,
+-73.44277455804252,
+40.20396882943834
+]
+],
+"com_mm": [
+8.568400384450198,
+-74.03746704948966,
+39.596930569039685
+]
+},
+{
+"file": "bodies/L0/62_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (4)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (4):1",
+"vol_cm3": 5.498668026350738e-05,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 62,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.943400384450191,
+-74.89277459607143,
+39.333968766056685
+],
+[
+12.193400384450218,
+-73.44277455804252,
+40.20396882943824
+]
+],
+"com_mm": [
+12.068400384450197,
+-74.03746704948966,
+39.596930569039586
+]
+},
+{
+"file": "bodies/L0/63_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (5)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (5):1",
+"vol_cm3": 0.0002446176878742155,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 63,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.94340046315003,
+-75.47277459607143,
+33.62367436818512
+],
+[
+10.193400463150217,
+-73.44277430843748,
+40.20396882943829
+]
+],
+"com_mm": [
+10.068400458965856,
+-75.08655682520856,
+37.38302552552479
+]
+},
+{
+"file": "bodies/L0/64_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (6)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (6):1",
+"vol_cm3": 0.00024491768616890624,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 64,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.44340047434003,
+-75.47277459607143,
+33.62367436818511
+],
+[
+10.693400474340216,
+-73.44277430843748,
+40.20396882943828
+]
+],
+"com_mm": [
+10.568400469008573,
+-75.0852201208108,
+37.385611214319695
+]
+},
+{
+"file": "bodies/L0/65_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (7)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (7):1",
+"vol_cm3": 0.00022739018727991177,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 65,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.44340038445003,
+-75.01277459607144,
+33.623674388292386
+],
+[
+9.693400384450216,
+-73.44277430843748,
+40.20396882943831
+]
+],
+"com_mm": [
+9.568400428398004,
+-74.64401750036664,
+37.220197210380064
+]
+},
+{
+"file": "bodies/L0/66_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (8)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (8):1",
+"vol_cm3": 0.00022739019582528023,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 66,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.94340038445003,
+-75.01277459607144,
+33.62367438829234
+],
+[
+11.193400384450216,
+-73.44277430843748,
+40.20396882943827
+]
+],
+"com_mm": [
+11.068400431043655,
+-74.64401750984165,
+37.220197296590534
+]
+},
+{
+"file": "bodies/L0/67_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (9)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (9):1",
+"vol_cm3": 0.0001724035088551988,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 67,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.443400444995369,
+-75.01277455804251,
+33.62367438829236
+],
+[
+10.693400444995529,
+-74.77277430843748,
+39.33396877130211
+]
+],
+"com_mm": [
+10.56840044465007,
+-74.83747175878011,
+36.46215773399363
+]
+},
+{
+"file": "bodies/L0/68_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (10)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (10):1",
+"vol_cm3": 0.0001724035087832399,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 68,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.943400433805369,
+-75.01277455804251,
+33.62367438829237
+],
+[
+10.19340043380553,
+-74.77277430843748,
+39.333968771302125
+]
+],
+"com_mm": [
+10.068400433407989,
+-74.83747175878109,
+36.462157735054134
+]
+},
+{
+"file": "bodies/L0/69_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (11)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (11):1",
+"vol_cm3": 0.00037307025577976524,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 69,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.893400384450015,
+-75.01277459607144,
+33.073674388292275
+],
+[
+13.743400384450215,
+-73.4427742843962,
+40.20396882943821
+]
+],
+"com_mm": [
+13.188777443257846,
+-74.7005586657383,
+37.05847780841308
+]
+},
+{
+"file": "bodies/L0/70_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (12)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (12):1",
+"vol_cm3": 0.0002849271079806696,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 70,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.393400437000025,
+-75.47277459607143,
+33.423674368185075
+],
+[
+11.743400437000231,
+-73.4427742996952,
+40.203968829438246
+]
+],
+"com_mm": [
+11.582827771728862,
+-75.1330324511775,
+37.13895437129876
+]
+},
+{
+"file": "bodies/L0/71_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (13)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (13):1",
+"vol_cm3": 0.00021269044924164665,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 71,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.39340041111678,
+-75.01277455804251,
+33.423674388292326
+],
+[
+11.743400404770181,
+-74.77277429969519,
+39.333968771302075
+]
+],
+"com_mm": [
+11.587726952616237,
+-74.83613919970664,
+36.309930045966645
+]
+},
+{
+"file": "bodies/L0/72_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (14)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (14):1",
+"vol_cm3": 0.00031233175158533553,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 72,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.893400431624798,
+-75.47277459607143,
+33.42367436818515
+],
+[
+9.243400431624998,
+-73.4427742996952,
+40.20396882943832
+]
+],
+"com_mm": [
+9.068400523588647,
+-75.1575775399912,
+37.0873005689279
+]
+},
+{
+"file": "bodies/L0/73_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (15)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (15):1",
+"vol_cm3": 0.0002400952076731452,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 73,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.893400402290025,
+-75.01277455804251,
+33.4236743882924
+],
+[
+9.243400402290193,
+-74.77277429969519,
+39.333968771302146
+]
+],
+"com_mm": [
+9.068399886081655,
+-74.83575512959298,
+36.33735946882367
+]
+},
+{
+"file": "bodies/L0/74_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (16)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (16):1",
+"vol_cm3": 0.00037445928656229044,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 74,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+6.893400384450016,
+-75.01277459607144,
+33.073674388292446
+],
+[
+7.743400414140217,
+-73.4427742843962,
+40.20396882943838
+]
+],
+"com_mm": [
+7.446708395109947,
+-74.69826518685767,
+37.067967067854994
+]
+},
+{
+"file": "bodies/L0/75_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (17)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (17):1",
+"vol_cm3": 0.00012729104328836765,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 75,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.443400475331003,
+-75.4727744924754,
+33.623674368185135
+],
+[
+9.69340047533112,
+-75.23277430843747,
+37.83396875119488
+]
+],
+"com_mm": [
+9.568400441544206,
+-75.40647416741751,
+35.71455392318916
+]
+},
+{
+"file": "bodies/L0/76_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (18)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (18):1",
+"vol_cm3": 0.00012729104223180868,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 76,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.943400472542324,
+-75.4727744924754,
+33.62367436818509
+],
+[
+11.193400472542443,
+-75.23277430843747,
+37.833968751194845
+]
+],
+"com_mm": [
+11.068400439791981,
+-75.40647416799808,
+35.714553910643644
+]
+},
+{
+"file": "bodies/L0/77_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (19)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (19):1",
+"vol_cm3": 0.0005006097707589207,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 77,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.728400414140015,
+-75.47277459607143,
+33.073674368185024
+],
+[
+13.843400414140214,
+-73.4427742843962,
+40.20396882943821
+]
+],
+"com_mm": [
+13.214683927656097,
+-75.03057254621906,
+37.6780847964295
+]
+},
+{
+"file": "bodies/L0/78_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (20)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (20):1",
+"vol_cm3": 0.0004960693728028315,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 78,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+6.793400414140015,
+-75.47277459607143,
+33.07367436818518
+],
+[
+7.908400523340217,
+-73.4427742843962,
+40.20396882943838
+]
+],
+"com_mm": [
+7.4247303203155015,
+-75.03444990099551,
+37.66282188301727
+]
+},
+{
+"file": "bodies/L0/79_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOLID (21)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Type_C1:1+698b116-264-211:1+SOLID (21):1",
+"vol_cm3": 0.0461625956055319,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 79,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+5.528400414129998,
+-76.70277458828318,
+32.49579407422995
+],
+[
+15.108400414130209,
+-72.54277425913624,
+40.025794256068686
+]
+],
+"com_mm": [
+10.31843621357783,
+-75.238009445442,
+36.413171761504316
+]
+},
+{
+"file": "bodies/L0/82_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-QFN-16",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U1:1+User_Library-QFN-16:1",
+"vol_cm3": 0.008010216814692817,
+"servo_group": null,
+"color_rgb": [
+203,
+210,
+239
+],
+"fusion_occ_index": 82,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+5.469531675472615,
+-74.35325276411189,
+44.053907685778555
+],
+[
+8.471531806694115,
+-73.45325276411187,
+47.05590781700006
+]
+],
+"com_mm": [
+6.971406022738319,
+-73.90751502654923,
+45.55403346981077
+]
+},
+{
+"file": "bodies/L0/84_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-TO-223_1_1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U2:1+TO-223:1+User_Library-TO-223_1_1:1",
+"vol_cm3": 0.03302953138768423,
+"servo_group": null,
+"color_rgb": [
+64,
+64,
+64
+],
+"fusion_occ_index": 84,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+0.9567589696573037,
+-75.09117504764332,
+52.08039778332285
+],
+[
+4.449767247690093,
+-73.47556513886198,
+58.56527587375646
+]
+],
+"com_mm": [
+2.7032631100010347,
+-74.25301421043311,
+55.322836828539685
+]
+},
+{
+"file": "bodies/L0/85_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-TO-223_2_1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U2:1+TO-223:1+User_Library-TO-223_2_1:1",
+"vol_cm3": 0.001614492778320173,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 85,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+4.383609351557634,
+-74.17376012695316,
+53.80283684857754
+],
+[
+6.193111089585686,
+-73.41534244470745,
+56.84283687015558
+]
+],
+"com_mm": [
+5.291970197769422,
+-73.76064676207243,
+55.322836859409605
+]
+},
+{
+"file": "bodies/L0/86_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-TO-223_3_1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U2:1+TO-223:1+User_Library-TO-223_3_1:1",
+"vol_cm3": 0.00039279288758913103,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 86,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-0.7865741899848055,
+-74.17390139112976,
+52.65283678692386
+],
+[
+1.0229381190400444,
+-73.41543889838943,
+53.392836808502025
+]
+],
+"com_mm": [
+0.11452168990589097,
+-73.76159122106091,
+53.02283679767754
+]
+},
+{
+"file": "bodies/L0/87_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-TO-223_4_1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U2:1+TO-223:1+User_Library-TO-223_4_1:1",
+"vol_cm3": 0.00039279288758910935,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 87,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-0.7865742174119661,
+-74.17390139112977,
+54.95283678692387
+],
+[
+1.0229380916128838,
+-73.41543889838944,
+55.69283680850204
+]
+],
+"com_mm": [
+0.11452166247874263,
+-73.76159122106058,
+55.322836797677546
+]
+},
+{
+"file": "bodies/L0/88_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-TO-223_5_1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U2:1+TO-223:1+User_Library-TO-223_5_1:1",
+"vol_cm3": 0.00039279288758913575,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 88,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-0.7865742448391266,
+-74.17390139112979,
+57.25283678692386
+],
+[
+1.0229380641857233,
+-73.41543889838944,
+57.99283680850203
+]
+],
+"com_mm": [
+0.11452163505144719,
+-73.76159122106009,
+57.622836797677536
+]
+},
+{
+"file": "bodies/L0/91_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-0603_SMD_Capacitor",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C8:1+User_Library-0603_SMD_Capacitor:7",
+"vol_cm3": 0.000383562826851938,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 91,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-2.9519902543130536,
+-73.75525278159648,
+55.695047517127634
+],
+[
+-2.1519902220324445,
+-73.45325274662736,
+57.295047526667524
+]
+],
+"com_mm": [
+-2.5519842353484554,
+-73.60327529987396,
+56.4950446033868
+]
+},
+{
+"file": "bodies/L0/93_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "2_1_200",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C9:1+C_0603 (1):1+C_0603-7177_AF0_ASM (1):1+C_0603-683_AF0_ASM (1):1+2_1_200:2",
+"vol_cm3": 0.00020087280505764248,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 93,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.801483038964204,
+-74.28865275262908,
+57.0999135448405
+],
+[
+-5.981483035386748,
+-73.46865275262908,
+57.399913554618884
+]
+],
+"com_mm": [
+-6.391483037170241,
+-73.87865275262908,
+57.24947462935147
+]
+},
+{
+"file": "bodies/L0/94_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_1_1_20001",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C9:1+C_0603 (1):1+C_0603-7177_AF0_ASM (1):1+C_0603-683_AF0_ASM (1):1+_1_1_20001:2",
+"vol_cm3": 0.000639181145571669,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 94,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.791483035386748,
+-74.27865275262907,
+56.09991354495975
+],
+[
+-5.991483023461895,
+-73.47865275262907,
+57.099913554499636
+]
+],
+"com_mm": [
+-6.391484198354554,
+-73.87862382189034,
+56.59991333406449
+]
+},
+{
+"file": "bodies/L0/95_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "3_1_2_A",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C9:1+C_0603 (1):1+C_0603-7177_AF0_ASM (1):1+C_0603-683_AF0_ASM (1):1+3_1_2_A:2",
+"vol_cm3": 0.00020067190664254178,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 95,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.801483023461897,
+-74.28865275262906,
+55.7999135448405
+],
+[
+-5.981483019884441,
+-73.46865275262907,
+56.09991355461888
+]
+],
+"com_mm": [
+-6.391492003925587,
+-73.87905820976741,
+55.95033777928292
+]
+},
+{
+"file": "bodies/L0/100_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "2_1_200",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C10:1+C_0603 (2):1+C_0603-7177_AF0_ASM (2):1+C_0603-683_AF0_ASM (2):1+2_1_200:3",
+"vol_cm3": 0.00020087280505764248,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 100,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.856674047607772,
+-74.28865275262903,
+51.6150571170132
+],
+[
+-12.036674034494366,
+-73.46865275262903,
+51.91505715285651
+]
+],
+"com_mm": [
+-12.446674041070253,
+-73.87865275262904,
+51.76549605531308
+]
+},
+{
+"file": "bodies/L0/101_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_1_1_20001",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C10:1+C_0603 (2):1+C_0603-7177_AF0_ASM (2):1+C_0603-683_AF0_ASM (2):1+_1_1_20001:3",
+"vol_cm3": 0.000639181145571669,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 101,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.846674091319132,
+-74.27865275262904,
+51.91505711745031
+],
+[
+-12.046674047607773,
+-73.47865275262903,
+52.9150571524194
+]
+],
+"com_mm": [
+-12.446672900533226,
+-73.87862382189032,
+52.41505735060009
+]
+},
+{
+"file": "bodies/L0/102_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "3_1_2_A",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+C10:1+C_0603 (2):1+C_0603-7177_AF0_ASM (2):1+C_0603-683_AF0_ASM (2):1+3_1_2_A:3",
+"vol_cm3": 0.00020067190664254178,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 102,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.856674104432539,
+-74.28865275262905,
+52.9150571170132
+],
+[
+-12.036674091319133,
+-73.46865275262904,
+53.21505715285652
+]
+],
+"com_mm": [
+-12.446665115609933,
+-73.87905820976738,
+53.0646329053819
+]
+},
+{
+"file": "bodies/L0/107_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-sop-8",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+M1:1+User_Library-sop-8:1",
+"vol_cm3": 0.028032154180366267,
+"servo_group": null,
+"color_rgb": [
+51,
+51,
+51
+],
+"fusion_occ_index": 107,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-3.2795960864895033,
+-75.05325276411186,
+42.42556906952953
+],
+[
+1.7404044417022335,
+-73.45325276411185,
+48.46738089369971
+]
+],
+"com_mm": [
+-0.772742779124226,
+-74.27743272226304,
+45.44445638535376
+]
+},
+{
+"file": "bodies/L0/109_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOT-23",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Q1:1+SOT-23:1",
+"vol_cm3": 0.0064185292921455995,
+"servo_group": null,
+"color_rgb": [
+192,
+192,
+192
+],
+"fusion_occ_index": 109,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.596469676401433,
+-74.753252829679,
+55.21506779819965
+],
+[
+-13.59646958380205,
+-73.45325269854477,
+58.21506783397421
+]
+],
+"com_mm": [
+-15.079495637467426,
+-74.08853151254267,
+56.71509301865831
+]
+},
+{
+"file": "bodies/L0/111_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R4:1+R0603 (2):1+R_0603-3615_AF0_ASM (2):1+R_0603-3601_AF0_ASM (2):1+_2_1_2_3_4_AF0:3",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 111,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.241394598385495,
+-73.85325276411187,
+57.050136951113416
+],
+[
+-11.99139445850908,
+-73.45325276411187,
+57.85013699482478
+]
+],
+"com_mm": [
+-12.156224208503337,
+-73.64878273728466,
+57.45008896550565
+]
+},
+{
+"file": "bodies/L0/112_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R4:1+R0603 (2):1+R_0603-3615_AF0_ASM (2):1+R_0603-3601_AF0_ASM (2):1+_7_1_2_AF0:3",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 112,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.191394598385497,
+-73.85425276411186,
+57.0501369598557
+],
+[
+-10.691394458509098,
+-73.45325276411187,
+57.85013722212397
+]
+],
+"com_mm": [
+-11.441392710557473,
+-73.65326441548015,
+57.45013945871549
+]
+},
+{
+"file": "bodies/L0/113_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R4:1+R0603 (2):1+R_0603-3615_AF0_ASM (2):1+R_0603-3601_AF0_ASM (2):1+5_1_2_3_400:3",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 113,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.891394598385515,
+-73.85325276411187,
+57.050137187154874
+],
+[
+-10.6413944585091,
+-73.45325276411187,
+57.850137230866245
+]
+],
+"com_mm": [
+-10.72687839941505,
+-73.64760760282155,
+57.45013721591978
+]
+},
+{
+"file": "bodies/L0/118_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R5:1+R0603 (3):1+R_0603-3615_AF0_ASM (3):1+R_0603-3601_AF0_ASM (3):1+_2_1_2_3_4_AF0:4",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 118,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.796732028820164,
+-73.85325276411193,
+52.565160877216144
+],
+[
+-5.996732017892325,
+-73.45325276411192,
+52.815160912185235
+]
+],
+"com_mm": [
+-6.396684021115821,
+-73.64878273728472,
+52.65033121463834
+]
+},
+{
+"file": "bodies/L0/119_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R5:1+R0603 (3):1+R_0603-3615_AF0_ASM (3):1+R_0603-3601_AF0_ASM (3):1+_7_1_2_AF0:4",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 119,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.796732085644932,
+-73.85425276411193,
+52.61516087721614
+],
+[
+-5.996732020077893,
+-73.45325276411192,
+54.11516091218523
+]
+],
+"com_mm": [
+-6.396734420586833,
+-73.6532644154802,
+53.36516271259082
+]
+},
+{
+"file": "bodies/L0/120_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R5:1+R0603 (3):1+R_0603-3615_AF0_ASM (3):1+R_0603-3601_AF0_ASM (3):1+5_1_2_3_400:4",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 120,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.796732087830501,
+-73.85325276411193,
+53.91516087721614
+],
+[
+-5.996732076902661,
+-73.45325276411192,
+54.16516091218524
+]
+],
+"com_mm": [
+-6.396732084093885,
+-73.64760760282161,
+54.07967702373295
+]
+},
+{
+"file": "bodies/L0/125_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R6:1+R0603 (4):1+R_0603-3615_AF0_ASM (4):1+R_0603-3601_AF0_ASM (4):1+_2_1_2_3_4_AF0:5",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 125,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.241394598385538,
+-73.85325276411187,
+55.550136951113515
+],
+[
+-11.991394458509122,
+-73.45325276411187,
+56.35013699482488
+]
+],
+"com_mm": [
+-12.156224208503378,
+-73.64878273728466,
+55.95008896550574
+]
+},
+{
+"file": "bodies/L0/126_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R6:1+R0603 (4):1+R_0603-3615_AF0_ASM (4):1+R_0603-3601_AF0_ASM (4):1+_7_1_2_AF0:5",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 126,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.19139459838554,
+-73.85425276411186,
+55.55013695985579
+],
+[
+-10.69139445850914,
+-73.45325276411187,
+56.35013722212406
+]
+],
+"com_mm": [
+-11.441392710557514,
+-73.65326441548015,
+55.95013945871558
+]
+},
+{
+"file": "bodies/L0/127_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R6:1+R0603 (4):1+R_0603-3615_AF0_ASM (4):1+R_0603-3601_AF0_ASM (4):1+5_1_2_3_400:5",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 127,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.891394598385558,
+-73.85325276411187,
+55.55013718715497
+],
+[
+-10.641394458509142,
+-73.45325276411187,
+56.35013723086634
+]
+],
+"com_mm": [
+-10.726878399415092,
+-73.64760760282155,
+55.95013721591988
+]
+},
+{
+"file": "bodies/L0/132_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R7:1+R0603 (5):1+R_0603-3615_AF0_ASM (5):1+R_0603-3601_AF0_ASM (5):1+_2_1_2_3_4_AF0:6",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 132,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-18.64644824892521,
+-73.85325276411189,
+57.26479696781109
+],
+[
+-17.846448245943996,
+-73.4532527641119,
+57.51479697735097
+]
+],
+"com_mm": [
+-18.24649624840898,
+-73.64878273728468,
+57.42962665264489
+]
+},
+{
+"file": "bodies/L0/133_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R7:1+R0603 (5):1+R_0603-3615_AF0_ASM (5):1+R_0603-3601_AF0_ASM (5):1+_7_1_2_AF0:6",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 133,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-18.64644824832897,
+-73.85425276411189,
+55.96479696781108
+],
+[
+-17.846448230441688,
+-73.4532527641119,
+57.464796977350964
+]
+],
+"com_mm": [
+-18.246445871659965,
+-73.65326441548017,
+56.71479515469081
+]
+},
+{
+"file": "bodies/L0/134_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R7:1+R0603 (5):1+R_0603-3615_AF0_ASM (5):1+R_0603-3601_AF0_ASM (5):1+5_1_2_3_400:6",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 134,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-18.64644823282666,
+-73.85325276411189,
+55.91479696781108
+],
+[
+-17.846448229845446,
+-73.4532527641119,
+56.16479697735096
+]
+],
+"com_mm": [
+-18.24644823086483,
+-73.64760760282157,
+56.000280843548765
+]
+},
+{
+"file": "bodies/L0/139_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R8:1+R0603 (6):1+R_0603-3615_AF0_ASM (6):1+R_0603-3601_AF0_ASM (6):1+_2_1_2_3_4_AF0:7",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 139,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-14.346719821789202,
+-73.85325276411187,
+51.61516011427635
+],
+[
+-13.546719810861363,
+-73.45325276411187,
+51.86516014924543
+]
+],
+"com_mm": [
+-13.946671814084858,
+-73.64878273728466,
+51.70033045169855
+]
+},
+{
+"file": "bodies/L0/140_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R8:1+R0603 (6):1+R_0603-3615_AF0_ASM (6):1+R_0603-3601_AF0_ASM (6):1+_7_1_2_AF0:7",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 140,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-14.346719878613971,
+-73.85425276411188,
+51.66516011427635
+],
+[
+-13.54671981304693,
+-73.45325276411187,
+53.16516014924544
+]
+],
+"com_mm": [
+-13.946722213555871,
+-73.65326441548015,
+52.41516194965102
+]
+},
+{
+"file": "bodies/L0/141_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R8:1+R0603 (6):1+R_0603-3615_AF0_ASM (6):1+R_0603-3601_AF0_ASM (6):1+5_1_2_3_400:7",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 141,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-14.346719880799538,
+-73.85325276411187,
+52.965160114276344
+],
+[
+-13.5467198698717,
+-73.45325276411187,
+53.21516014924544
+]
+],
+"com_mm": [
+-13.946719877062923,
+-73.64760760282155,
+53.12967626079315
+]
+},
+{
+"file": "bodies/L0/146_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U3:1+1653192640:1+Extruded:1",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 146,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.693578537236421,
+-73.6132524441119,
+53.15399567580387
+],
+[
+-9.52517853723641,
+-73.4532527641119,
+53.55399487580391
+]
+],
+"com_mm": [
+-10.109378537236415,
+-73.53325260411188,
+53.35399527580389
+]
+},
+{
+"file": "bodies/L0/148_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (1)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U3:1+736125216:1+Extruded (1):1",
+"vol_cm3": 0.002775974953256727,
+"servo_group": null,
+"color_rgb": [
+27,
+27,
+27
+],
+"fusion_occ_index": 148,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.108564418916481,
+-74.15325388073997,
+50.92058122471984
+],
+[
+-8.684744558916398,
+-73.49825392073996,
+53.903994104719885
+]
+],
+"com_mm": [
+-9.396115336300213,
+-73.82575390073997,
+52.41567721122194
+]
+},
+{
+"file": "bodies/L0/150_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U3:1+1653192640 (1):1+Extruded:2",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 150,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.693578537236448,
+-73.61325244411185,
+52.214195413352876
+],
+[
+-9.525178537236435,
+-73.45325276411185,
+52.61419461335291
+]
+],
+"com_mm": [
+-10.109378537236442,
+-73.53325260411185,
+52.414195013352895
+]
+},
+{
+"file": "bodies/L0/152_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U3:1+1653192640 (2):1+Extruded:3",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 152,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.693578537236474,
+-73.61325244411185,
+51.274395150901874
+],
+[
+-9.525178537236464,
+-73.45325276411185,
+51.674394350901906
+]
+],
+"com_mm": [
+-10.109378537236468,
+-73.53325260411185,
+51.47439475090189
+]
+},
+{
+"file": "bodies/L0/154_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U3:1+1653192640 (3):1+Extruded:4",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 154,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.304357345830475,
+-73.61325244411184,
+51.249000711203834
+],
+[
+-8.135957345830462,
+-73.45325276411184,
+51.648999911203866
+]
+],
+"com_mm": [
+-8.720157345830469,
+-73.53325260411184,
+51.449000311203854
+]
+},
+{
+"file": "bodies/L0/156_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U3:1+1653192640 (4):1+Extruded:5",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 156,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.30435734583042,
+-73.61325244411185,
+53.12860123610673
+],
+[
+-8.135957345830407,
+-73.45325276411185,
+53.528600436106764
+]
+],
+"com_mm": [
+-8.720157345830415,
+-73.53325260411185,
+53.32860083610675
+]
+},
+{
+"file": "bodies/L0/159_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U4:1+1653192640 (5):1+Extruded:6",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 159,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-18.243566330205432,
+-73.61325244411184,
+53.15399567580408
+],
+[
+-17.07516633020542,
+-73.45325276411184,
+53.55399487580412
+]
+],
+"com_mm": [
+-17.659366330205426,
+-73.53325260411184,
+53.3539952758041
+]
+},
+{
+"file": "bodies/L0/161_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U4:1+1653192640 (6):1+Extruded:7",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 161,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-18.243566330205446,
+-73.61325244411184,
+52.21419541335308
+],
+[
+-17.075166330205434,
+-73.45325276411184,
+52.61419461335311
+]
+],
+"com_mm": [
+-17.65936633020544,
+-73.53325260411184,
+52.414195013353094
+]
+},
+{
+"file": "bodies/L0/163_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U4:1+1653192640 (7):1+Extruded:8",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 163,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-18.243566330205486,
+-73.61325244411182,
+51.27439515090209
+],
+[
+-17.075166330205473,
+-73.45325276411182,
+51.67439435090212
+]
+],
+"com_mm": [
+-17.65936633020548,
+-73.53325260411181,
+51.4743947509021
+]
+},
+{
+"file": "bodies/L0/165_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U4:1+1653192640 (8):1+Extruded:9",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 165,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.854360397588472,
+-73.61325244411185,
+51.24900071120405
+],
+[
+-15.685960397588461,
+-73.45325276411185,
+51.64899991120408
+]
+],
+"com_mm": [
+-16.270160397588466,
+-73.53325260411185,
+51.44900031120407
+]
+},
+{
+"file": "bodies/L0/167_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U4:1+1653192640 (9):1+Extruded:10",
+"vol_cm3": 7.477730088989912e-05,
+"servo_group": null,
+"color_rgb": [
+195,
+207,
+205
+],
+"fusion_occ_index": 167,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.854360397588433,
+-73.61325244411188,
+53.128601236107045
+],
+[
+-15.68596039758842,
+-73.45325276411187,
+53.52860043610708
+]
+],
+"com_mm": [
+-16.270160397588427,
+-73.53325260411187,
+53.32860083610706
+]
+},
+{
+"file": "bodies/L0/169_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (1)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+U4:1+736125216 (1):1+Extruded (1):2",
+"vol_cm3": 0.002775974953256727,
+"servo_group": null,
+"color_rgb": [
+27,
+27,
+27
+],
+"fusion_occ_index": 169,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-17.658567470674484,
+-74.15325388073998,
+50.92058122472005
+],
+[
+-16.2347476106744,
+-73.49825392073997,
+53.9039941047201
+]
+],
+"com_mm": [
+-16.946118388058213,
+-73.82575390073998,
+52.41567721122215
+]
+},
+{
+"file": "bodies/L0/172_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOD323",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+D1:1+SOD323:2",
+"vol_cm3": 0.0022024932769996943,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 172,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-5.21657154649914,
+-74.55325276411186,
+45.749997465616595
+],
+[
+-3.9665715143020392,
+-73.45325276411185,
+48.44999748052267
+]
+],
+"com_mm": [
+-4.591571526255825,
+-74.01612019294662,
+47.09998557897977
+]
+},
+{
+"file": "bodies/L0/174_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H2:1+840721760:1+Extruded (2):1",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 174,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.223852990888892,
+-82.45325341484693,
+64.17123425549121
+],
+[
+9.329362590888925,
+-71.25325295484691,
+65.27869965549128
+]
+],
+"com_mm": [
+8.775602660470017,
+-76.85325318484692,
+64.72856708674824
+]
+},
+{
+"file": "bodies/L0/176_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (3)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H2:1+840721632:1+Extruded (3):1",
+"vol_cm3": 0.012005795155908171,
+"servo_group": null,
+"color_rgb": [
+50,
+53,
+67
+],
+"fusion_occ_index": 176,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+7.628667639521877,
+-74.55325310411192,
+63.55183076535426
+],
+[
+12.490862639521943,
+-73.4532527641119,
+65.8789533653544
+]
+],
+"com_mm": [
+10.0610648302506,
+-74.00325293411191,
+64.69394546107806
+]
+},
+{
+"file": "bodies/L0/178_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H2:1+840721760 (1):1+Extruded (2):2",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 178,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.763861535810895,
+-82.4532534148469,
+64.17123425549114
+],
+[
+11.869371135810924,
+-71.2532529548469,
+65.27869965549121
+]
+],
+"com_mm": [
+11.31561120539202,
+-76.8532531848469,
+64.72856708674817
+]
+},
+{
+"file": "bodies/L0/180_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H2:1+840721760 (2):1+Extruded (2):3",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 180,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.763861535810895,
+-82.4532534148469,
+64.17123425549114
+],
+[
+11.869371135810924,
+-71.2532529548469,
+65.27869965549121
+]
+],
+"com_mm": [
+11.31561120539202,
+-76.8532531848469,
+64.72856708674817
+]
+},
+{
+"file": "bodies/L0/182_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H2:1+840721760 (3):1+Extruded (2):4",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 182,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.303854821942895,
+-82.4532534148469,
+64.17123425549107
+],
+[
+14.409364421942925,
+-71.2532529548469,
+65.27869965549114
+]
+],
+"com_mm": [
+13.855604491524021,
+-76.8532531848469,
+64.7285670867481
+]
+},
+{
+"file": "bodies/L0/184_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (3)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H2:1+840721632 (1):1+Extruded (3):2",
+"vol_cm3": 0.012005795155908171,
+"servo_group": null,
+"color_rgb": [
+50,
+53,
+67
+],
+"fusion_occ_index": 184,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.16867618444288,
+-74.55325310411192,
+63.55183076535419
+],
+[
+15.030871184442944,
+-73.4532527641119,
+65.87895336535433
+]
+],
+"com_mm": [
+12.601073375171604,
+-74.00325293411191,
+64.69394546107799
+]
+},
+{
+"file": "bodies/L0/187_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R1:1+R0603 (7):1+R_0603-3615_AF0_ASM (7):1+R_0603-3601_AF0_ASM (7):1+_2_1_2_3_4_AF0:8",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 187,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.991434210839575,
+-73.85325276411183,
+44.09981894046769
+],
+[
+-4.191434207858362,
+-73.45325276411184,
+44.349818950007574
+]
+],
+"com_mm": [
+-4.5914822103233455,
+-73.64878273728463,
+44.2646486253015
+]
+},
+{
+"file": "bodies/L0/188_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R1:1+R0603 (7):1+R_0603-3615_AF0_ASM (7):1+R_0603-3601_AF0_ASM (7):1+_7_1_2_AF0:8",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 188,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.991434210243332,
+-73.85425276411185,
+42.79981894046769
+],
+[
+-4.191434192356053,
+-73.45325276411184,
+44.29981895000757
+]
+],
+"com_mm": [
+-4.59143183357433,
+-73.65326441548011,
+43.54981712734742
+]
+},
+{
+"file": "bodies/L0/189_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R1:1+R0603 (7):1+R_0603-3615_AF0_ASM (7):1+R_0603-3601_AF0_ASM (7):1+5_1_2_3_400:8",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 189,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.991434194741024,
+-73.85325276411183,
+42.749818940467684
+],
+[
+-4.191434191759811,
+-73.45325276411184,
+42.999818950007565
+]
+],
+"com_mm": [
+-4.591434192779193,
+-73.64760760282151,
+42.83530281620537
+]
+},
+{
+"file": "bodies/L0/194_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (4)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+1653246912:1+Extruded (4):1",
+"vol_cm3": 0.010386196090271416,
+"servo_group": null,
+"color_rgb": [
+200,
+200,
+200
+],
+"fusion_occ_index": 194,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+14.570853112958456,
+-82.45325341484687,
+48.62123120373313
+],
+[
+15.676362712958486,
+-71.25325295484687,
+49.728696603733205
+]
+],
+"com_mm": [
+15.122602782539579,
+-76.85325318484686,
+49.17856403499017
+]
+},
+{
+"file": "bodies/L0/196_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721760 (4):1+Extruded (2):5",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 196,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.0308445680366,
+-82.45325341484687,
+53.701229220090106
+],
+[
+13.136354168036629,
+-71.25325295484687,
+54.80869462009018
+]
+],
+"com_mm": [
+12.582594237617723,
+-76.85325318484686,
+54.25856205134714
+]
+},
+{
+"file": "bodies/L0/198_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721760 (5):1+Extruded (2):6",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 198,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+14.570853112958599,
+-82.45325341484688,
+53.701229220090035
+],
+[
+15.676362712958628,
+-71.25325295484689,
+54.80869462009011
+]
+],
+"com_mm": [
+15.122602782539722,
+-76.85325318484688,
+54.25856205134707
+]
+},
+{
+"file": "bodies/L0/200_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721760 (6):1+Extruded (2):7",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 200,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.030844568036528,
+-82.45325341484687,
+51.1612283045632
+],
+[
+13.136354168036558,
+-71.25325295484687,
+52.268693704563276
+]
+],
+"com_mm": [
+12.582594237617652,
+-76.85325318484686,
+51.71856113582024
+]
+},
+{
+"file": "bodies/L0/202_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721760 (7):1+Extruded (2):8",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 202,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+14.570853112958527,
+-82.45325341484687,
+51.16122830456313
+],
+[
+15.676362712958557,
+-71.25325295484687,
+52.268693704563205
+]
+],
+"com_mm": [
+15.122602782539653,
+-76.85325318484686,
+51.71856113582017
+]
+},
+{
+"file": "bodies/L0/204_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (2)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721760 (8):1+Extruded (2):9",
+"vol_cm3": 0.010386196090271325,
+"servo_group": null,
+"color_rgb": [
+201,
+201,
+201
+],
+"fusion_occ_index": 204,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.030844568036457,
+-82.45325341484686,
+48.6212312037332
+],
+[
+13.136354168036487,
+-71.25325295484684,
+49.728696603733276
+]
+],
+"com_mm": [
+12.582594237617581,
+-76.85325318484685,
+49.17856403499024
+]
+},
+{
+"file": "bodies/L0/206_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (3)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721632 (2):1+Extruded (3):3",
+"vol_cm3": 0.012005795155908171,
+"servo_group": null,
+"color_rgb": [
+50,
+53,
+67
+],
+"fusion_occ_index": 206,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.435659216669578,
+-74.55325310411185,
+53.081825729953145
+],
+[
+16.29785421666964,
+-73.45325276411182,
+55.40894832995328
+]
+],
+"com_mm": [
+13.868056407398301,
+-74.00325293411184,
+54.22394042567694
+]
+},
+{
+"file": "bodies/L0/208_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (3)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721632 (3):1+Extruded (3):4",
+"vol_cm3": 0.012005795155908171,
+"servo_group": null,
+"color_rgb": [
+50,
+53,
+67
+],
+"fusion_occ_index": 208,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.435659216669507,
+-74.55325310411185,
+50.54182481442616
+],
+[
+16.29785421666957,
+-73.45325276411182,
+52.868947414426295
+]
+],
+"com_mm": [
+13.868056407398228,
+-74.00325293411184,
+51.68393951014995
+]
+},
+{
+"file": "bodies/L0/210_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Extruded (3)",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+H4:1+840721632 (4):1+Extruded (3):5",
+"vol_cm3": 0.012005795155908171,
+"servo_group": null,
+"color_rgb": [
+50,
+53,
+67
+],
+"fusion_occ_index": 210,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.435659216669436,
+-74.55325310411185,
+48.00182389889915
+],
+[
+16.2978542166695,
+-73.45325276411182,
+50.328946498899285
+]
+],
+"com_mm": [
+13.868056407398159,
+-74.00325293411184,
+49.14393859462294
+]
+},
+{
+"file": "bodies/L0/213_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOD323",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+D3:1+SOD323:3",
+"vol_cm3": 0.0022024932769996943,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 213,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.791562429766696,
+-74.55325276411182,
+50.174994303290994
+],
+[
+-2.0915623204882703,
+-73.45325276411182,
+51.42499453933241
+]
+],
+"com_mm": [
+-3.4415742692173454,
+-74.01612019294657,
+50.79999441716605
+]
+},
+{
+"file": "bodies/L0/215_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "SOD323",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+D4:1+SOD323:4",
+"vol_cm3": 0.0022024932769996943,
+"servo_group": null,
+"color_rgb": [
+191,
+191,
+191
+],
+"fusion_occ_index": 215,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-0.49157469143691956,
+-74.55325276411179,
+50.17499418527013
+],
+[
+2.2084255271199456,
+-73.45325276411178,
+51.42499465735304
+]
+],
+"com_mm": [
+0.8584373119313753,
+-74.01612019294654,
+50.79999442545828
+]
+},
+{
+"file": "bodies/L0/218_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-LED_0603_R_Pad004",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+LED1:1+User_Library-LED_0603_R:1+User_Library-LED_0603_R_Pad004:1",
+"vol_cm3": 3.9999999999999045e-07,
+"servo_group": null,
+"color_rgb": [
+0,
+170,
+0
+],
+"fusion_occ_index": 218,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.65848339249701,
+-73.45325276411182,
+42.54995701979343
+],
+[
+18.458483409981557,
+-73.45125276411181,
+42.94995705476252
+]
+],
+"com_mm": [
+18.05848356123928,
+-73.45325276371182,
+42.74995714127798
+]
+},
+{
+"file": "bodies/L0/219_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-LED_0603_R_Fillet",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+LED1:1+User_Library-LED_0603_R:1+User_Library-LED_0603_R_Fillet:1",
+"vol_cm3": 0.0002623504905935728,
+"servo_group": null,
+"color_rgb": [
+216,
+0,
+0
+],
+"fusion_occ_index": 219,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.708483379383605,
+-74.05325276411182,
+42.249957021979
+],
+[
+18.408483423094964,
+-73.65325276411181,
+43.24995705257695
+]
+],
+"com_mm": [
+18.058483401239286,
+-73.84759902420035,
+42.74995703727798
+]
+},
+{
+"file": "bodies/L0/220_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-LED_0603_R_Pocket001",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+LED1:1+User_Library-LED_0603_R:1+User_Library-LED_0603_R_Pocket001:1",
+"vol_cm3": 5.143362938564086e-05,
+"servo_group": null,
+"color_rgb": [
+199,
+145,
+29
+],
+"fusion_occ_index": 220,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.658483366270197,
+-73.65325276411183,
+43.149957019793426
+],
+[
+18.45848338375474,
+-73.45325276411182,
+43.54995705476252
+]
+],
+"com_mm": [
+18.05848337624188,
+-73.55325276411182,
+43.32183132510319
+]
+},
+{
+"file": "bodies/L0/221_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "User_Library-LED_0603_R_Pad",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+LED1:1+User_Library-LED_0603_R:1+User_Library-LED_0603_R_Pad:1",
+"vol_cm3": 0.00012800000000000008,
+"servo_group": null,
+"color_rgb": [
+204,
+204,
+204
+],
+"fusion_occ_index": 221,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.658483383754742,
+-73.65325276411183,
+42.34995701979343
+],
+[
+18.458483418723826,
+-73.45325276411182,
+43.149957054762524
+]
+],
+"com_mm": [
+18.058483401239286,
+-73.55325276411182,
+42.74995703727797
+]
+},
+{
+"file": "bodies/L0/224_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_2_1_2_3_4_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R9:1+R0603 (8):1+R_0603-3615_AF0_ASM (8):1+R_0603-3601_AF0_ASM (8):1+_2_1_2_3_4_AF0:9",
+"vol_cm3": 3.080880095375165e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 224,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.65857494443448,
+-73.85325276411187,
+46.09983038455806
+],
+[
+18.458574947415695,
+-73.45325276411187,
+46.34983039409795
+]
+],
+"com_mm": [
+18.058526944950714,
+-73.64878273728466,
+46.264660069391866
+]
+},
+{
+"file": "bodies/L0/225_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "_7_1_2_AF0",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R9:1+R0603 (8):1+R_0603-3615_AF0_ASM (8):1+R_0603-3601_AF0_ASM (8):1+_7_1_2_AF0:9",
+"vol_cm3": 0.000448016811095772,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 225,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.658574945030725,
+-73.85425276411188,
+44.79983038455806
+],
+[
+18.458574962918004,
+-73.45325276411187,
+46.29983039409794
+]
+],
+"com_mm": [
+18.058577321699726,
+-73.65326441548015,
+45.549828571437786
+]
+},
+{
+"file": "bodies/L0/226_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "5_1_2_3_400",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+R9:1+R0603 (8):1+R_0603-3615_AF0_ASM (8):1+R_0603-3601_AF0_ASM (8):1+5_1_2_3_400:9",
+"vol_cm3": 3.100000000000003e-05,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 226,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+17.658574960533034,
+-73.85325276411187,
+44.74983038455805
+],
+[
+18.45857496351425,
+-73.45325276411187,
+44.99983039409794
+]
+],
+"com_mm": [
+18.058574962494866,
+-73.64760760282155,
+44.835314260295746
+]
+},
+{
+"file": "bodies/L0/231_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1:1",
+"vol_cm3": 0.10018848417067791,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 231,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-22.181567530205946,
+-71.85325342411173,
+33.29718211728499
+],
+[
+-16.401567530205742,
+-65.8532534241117,
+38.30280895115925
+]
+],
+"com_mm": [
+-19.29156667328765,
+-68.85325161260832,
+35.799995534222106
+]
+},
+{
+"file": "bodies/L0/232_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1:1",
+"vol_cm3": 0.048539912345489176,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 232,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.791567530205946,
+-75.5245037815289,
+33.29999553422204
+],
+[
+-16.791567530205807,
+-69.45325276411181,
+38.299995534222205
+]
+],
+"com_mm": [
+-19.291567541111217,
+-73.22410471843293,
+35.79999562434059
+]
+},
+{
+"file": "bodies/L0/233_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1:2",
+"vol_cm3": 0.10018848417067791,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 233,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+14.818434669794087,
+-71.85325342411178,
+33.29718211728402
+],
+[
+20.59843466979423,
+-65.85325342411176,
+38.302808951158205
+]
+],
+"com_mm": [
+17.70843552671235,
+-68.85325161260837,
+35.7999955342211
+]
+},
+{
+"file": "bodies/L0/234_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1:3",
+"vol_cm3": 0.10018848417067791,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 234,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-22.181567530205115,
+-71.85325342411194,
+61.29718707728501
+],
+[
+-16.40156753020497,
+-65.85325342411193,
+66.3028139111592
+]
+],
+"com_mm": [
+-19.291566673286848,
+-68.85325161260853,
+63.800000494222104
+]
+},
+{
+"file": "bodies/L0/235_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1:4",
+"vol_cm3": 0.10018848417067791,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 235,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+14.830433629794893,
+-71.85325342411188,
+61.29718707728401
+],
+[
+20.610433629795036,
+-65.85325342411187,
+66.3028139111582
+]
+],
+"com_mm": [
+17.720434486713156,
+-68.85325161260849,
+63.800000494221095
+]
+},
+{
+"file": "bodies/L0/236_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1:2",
+"vol_cm3": 0.048539912345489176,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 236,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.791567530205143,
+-75.524503781529,
+61.30000049422204
+],
+[
+-16.791567530205004,
+-69.45325276411191,
+66.3000004942222
+]
+],
+"com_mm": [
+-19.291567541110414,
+-73.22410471843303,
+63.8000005843406
+]
+},
+{
+"file": "bodies/L0/237_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1:3",
+"vol_cm3": 0.048539912345489176,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 237,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+15.208434669794054,
+-75.52450378152886,
+33.29999553422093
+],
+[
+20.208434669794194,
+-69.45325276411177,
+38.2999955342211
+]
+],
+"com_mm": [
+17.708434658888784,
+-73.2241047184329,
+35.79999562433948
+]
+},
+{
+"file": "bodies/L0/238_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Bus Servo Adapter (A) v3:1+Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1:4",
+"vol_cm3": 0.048539912345489176,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 238,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+15.220433629794858,
+-75.52450378152898,
+61.30000049422104
+],
+[
+20.220433629794996,
+-69.45325276411188,
+66.30000049422121
+]
+],
+"com_mm": [
+17.72043361888959,
+-73.224104718433,
+63.80000058433958
+]
+},
+{
+"file": "bodies/L0/240_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "050375033 v3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+050375033 v3:1",
+"vol_cm3": 0.2341662983922267,
+"servo_group": null,
+"color_rgb": [
+246,
+246,
+243
+],
+"fusion_occ_index": 240,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.207434833275173,
+-84.40325283055337,
+61.00504861917864
+],
+[
+-6.307434011501288,
+-75.40325262510974,
+65.705050743552
+]
+],
+"com_mm": [
+-11.257434455923343,
+-79.79184793368502,
+63.54684545641831
+]
+},
+{
+"file": "bodies/L0/240_1.stl",
+"link": "L0",
+"kind": "hw",
+"component": "050375033 v3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+050375033 v3:1",
+"vol_cm3": 0.00034717502775722195,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 240,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-7.107434483584246,
+-78.45325274313055,
+62.40505047035582
+],
+[
+-6.807434256285059,
+-77.15325268630572,
+63.70505057963428
+]
+],
+"com_mm": [
+-6.9804522945352865,
+-77.84973138013957,
+63.05505051893883
+]
+},
+{
+"file": "bodies/L0/240_2.stl",
+"link": "L0",
+"kind": "hw",
+"component": "050375033 v3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+050375033 v3:1",
+"vol_cm3": 0.00034717502775723604,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 240,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-15.707434483584128,
+-78.45325274313055,
+62.4050489666843
+],
+[
+-15.40743425628493,
+-77.1532526863057,
+63.705049075962776
+]
+],
+"com_mm": [
+-15.534416445333893,
+-77.84973138013957,
+63.05504902331648
+]
+},
+{
+"file": "bodies/L0/241_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "ZK_122",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+ZK_122:1",
+"vol_cm3": 13.85918489662806,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 241,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.26227143792496,
+-35.06653845980517,
+40.59979371718163
+],
+[
+12.46113637751505,
+10.276446230265893,
+54.893908121432524
+]
+],
+"com_mm": [
+0.09643798609777568,
+-12.862196402437444,
+48.35929316168397
+]
+},
+{
+"file": "bodies/L0/242_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "SG-ZIJI_15",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+SG-ZIJI_15:1",
+"vol_cm3": 8.52653534640159,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 242,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.150567530206704,
+-34.84226649749767,
+53.50027731282546
+],
+[
+12.349432469795047,
+10.240667434724276,
+63.59260206397478
+]
+],
+"com_mm": [
+0.10084480290333973,
+-13.310016409265096,
+57.790902089673544
+]
+},
+{
+"file": "bodies/L0/243_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "XG-ZIJI_16",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+XG-ZIJI_16:1",
+"vol_cm3": 10.661201693206038,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 243,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.260567530204959,
+-35.17915223199236,
+27.500307394252186
+],
+[
+12.459432469795049,
+10.162170079496446,
+41.994384444693495
+]
+],
+"com_mm": [
+0.1010366145538124,
+-13.194582768747551,
+36.42400691038243
+]
+},
+{
+"file": "bodies/L0/244_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "MOTOR-1723_3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+MOTOR-1723_3:1",
+"vol_cm3": 5.285832288115011,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 244,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.175567530204988,
+-34.07935843512046,
+29.436600877435147
+],
+[
+9.874432469795018,
+-16.763848314175917,
+60.08422696113967
+]
+],
+"com_mm": [
+1.3494324706575882,
+-25.423163186014733,
+44.58167724207685
+]
+},
+{
+"file": "bodies/L0/245_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+PCB-CHAZUO_92:1",
+"vol_cm3": 0.0494586214580667,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 245,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+1.9999999999999762,
+1.9895281574019386,
+41.215580769483395
+],
+[
+10.649432469795045,
+8.359220227148988,
+42.471031151335055
+]
+],
+"com_mm": [
+5.719194158885884,
+4.654455187898567,
+41.84806300222198
+]
+},
+{
+"file": "bodies/L0/245_1.stl",
+"link": "L0",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+PCB-CHAZUO_92:1",
+"vol_cm3": 0.05250385460659299,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 245,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-10.450567530204962,
+1.989528157401943,
+41.215580769483395
+],
+[
+-2.000000000000023,
+8.359220227148988,
+42.471031151335055
+]
+],
+"com_mm": [
+-5.6144662234680345,
+4.8044029512345565,
+41.84673692081386
+]
+},
+{
+"file": "bodies/L0/245_2.stl",
+"link": "L0",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+PCB-CHAZUO_92:1",
+"vol_cm3": 0.9584945700778409,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 245,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-10.45056753020496,
+-20.502514212687437,
+35.30612139005018
+],
+[
+10.649432469795045,
+-1.9895281574019608,
+42.66685929951358
+]
+],
+"com_mm": [
+0.054620657367093844,
+-12.734697090503598,
+39.765443451592986
+]
+},
+{
+"file": "bodies/L0/246_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "GE_27",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+GE_27:1",
+"vol_cm3": 0.8251381418238752,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 246,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-8.695197159217505,
+-8.712960434360141,
+45.51105478290347
+],
+[
+8.894062098808513,
+9.04583308550287,
+63.9639429757644
+]
+],
+"com_mm": [
+0.08843247315675307,
+0.1615828302770411,
+54.18316432369954
+]
+},
+{
+"file": "bodies/L0/247_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+???????? v2:1",
+"vol_cm3": 0.7574285886177363,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 247,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.500567530204835,
+-9.379529942530056,
+60.80348996539396
+],
+[
+9.699432469795175,
+9.859008390046824,
+65.47086810075155
+]
+],
+"com_mm": [
+0.09943246781966321,
+0.24539005836399896,
+63.784651312365455
+]
+},
+{
+"file": "bodies/L0/248_0.stl",
+"link": "L0",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1+SCS215 v6_7:1+???????? v2:1",
+"vol_cm3": 0.5660485673619795,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2:1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 248,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.50056753020684,
+-9.665323980101698,
+28.05473698504197
+],
+[
+9.699432469797177,
+9.56317883665198,
+31.572158908875892
+]
+],
+"com_mm": [
+0.09943246781715454,
+-0.05507463269197599,
+29.35485717679692
+]
+},
+{
+"file": "bodies/L1/251_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "ZK_122",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+ZK_122:2",
+"vol_cm3": 13.85918489662806,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 251,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.800769347243859,
+18.693597160869572,
+84.14539824757001
+],
+[
+6.314451079290924,
+43.931060127327214,
+129.58388409373183
+]
+],
+"com_mm": [
+-0.1348138474351035,
+31.31051981983559,
+106.3921619658746
+]
+},
+{
+"file": "bodies/L1/252_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "SG-ZIJI_15",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+SG-ZIJI_15:2",
+"vol_cm3": 8.52653534640159,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 252,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+5.0997142483999784,
+18.91883537170125,
+84.25741012687777
+],
+[
+15.013145021833203,
+43.89430790601647,
+129.47022732211386
+]
+],
+"com_mm": [
+9.29213061606485,
+31.392565193896758,
+105.86131755574586
+]
+},
+{
+"file": "bodies/L1/253_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "XG-ZIJI_16",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+XG-ZIJI_16:2",
+"vol_cm3": 10.661201693206038,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 253,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-20.9002556701733,
+18.58100254587988,
+84.14809932529799
+],
+[
+-6.585072597448091,
+43.81677345863223,
+129.5831629789722
+]
+],
+"com_mm": [
+-12.07213179885767,
+31.20895544940659,
+106.16481960355762
+]
+},
+{
+"file": "bodies/L1/254_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "MOTOR-1723_3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+MOTOR-1723_3:2",
+"vol_cm3": 5.285832288115011,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 254,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.177762306700526,
+23.689918147302336,
+85.25423688830796
+],
+[
+11.469863777004214,
+41.153556376926446,
+102.45469209029535
+]
+],
+"com_mm": [
+-4.03268594206637,
+32.420177511018224,
+93.85447810102809
+]
+},
+{
+"file": "bodies/L1/255_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+PCB-CHAZUO_92:2",
+"vol_cm3": 0.0494586214580667,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 255,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.184982294941622,
+33.283355915236264,
+121.21295968425287
+],
+[
+-5.909548407776075,
+41.99809722783854,
+127.64774799976539
+]
+],
+"com_mm": [
+-6.541761480804418,
+37.03071524409787,
+123.91571681176266
+]
+},
+{
+"file": "bodies/L1/255_1.stl",
+"link": "L1",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+PCB-CHAZUO_92:2",
+"vol_cm3": 0.05250385460659299,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 255,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-7.074596573459663,
+20.833736525901585,
+121.32334120258479
+],
+[
+-5.800898088248834,
+29.349628042960507,
+127.7563941822214
+]
+],
+"com_mm": [
+-6.442875396920035,
+25.699226370304626,
+124.1645645529099
+]
+},
+{
+"file": "bodies/L1/255_2.stl",
+"link": "L1",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+PCB-CHAZUO_92:2",
+"vol_cm3": 0.9584945700778409,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 255,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-13.184753833326939,
+20.585551158411203,
+98.77327652715373
+],
+[
+-5.800898088248965,
+41.90778506888673,
+117.40810271220134
+]
+],
+"com_mm": [
+-8.726531609748251,
+31.19549358843429,
+106.5956624867561
+]
+},
+{
+"file": "bodies/L1/256_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "GE_27",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+GE_27:2",
+"vol_cm3": 0.8251381418238752,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 256,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-2.8698277239097116,
+22.53276922416913,
+110.48663504660209
+],
+[
+15.582968763470127,
+40.43396353719261,
+128.24061400691502
+]
+],
+"com_mm": [
+5.802331817339609,
+31.46752966166334,
+119.36374684079622
+]
+},
+{
+"file": "bodies/L1/257_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+???????? v2:2",
+"vol_cm3": 0.7574285886177363,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 257,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.422561605840148,
+21.853988852940148,
+109.67940749115087
+],
+[
+17.089939741197952,
+41.2593441224942,
+129.04656220168113
+]
+],
+"com_mm": [
+15.403722956578001,
+31.562316679352996,
+119.36293596756667
+]
+},
+{
+"file": "bodies/L1/258_0.stl",
+"link": "L1",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1+SCS215 v6_7 (1):1+???????? v2:2",
+"vol_cm3": 0.5660485673619795,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (1):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 258,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-20.326191374511716,
+21.568205697527585,
+109.68198905825054
+],
+[
+-16.808769450677822,
+40.963525833384196,
+129.04905619349563
+]
+],
+"com_mm": [
+-19.026071182739045,
+31.261863854843458,
+119.36555755007205
+]
+},
+{
+"file": "bodies/L2/261_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "ZK_122",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+ZK_122:3",
+"vol_cm3": 13.85918489662806,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 261,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.617645976501965,
+-93.74857987066049,
+112.9277383711147
+],
+[
+4.8916738476144905,
+-68.5087513273049,
+158.48576644540884
+]
+],
+"com_mm": [
+-1.758786871141077,
+-81.13055677402166,
+135.2289829903228
+]
+},
+{
+"file": "bodies/L2/262_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "SG-ZIJI_15",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+SG-ZIJI_15:3",
+"vol_cm3": 8.52653534640159,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 262,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+3.283321196371877,
+-93.52431984323317,
+112.96382798023424
+],
+[
+13.589061782429708,
+-68.54617743449118,
+158.259546017089
+]
+],
+"com_mm": [
+7.6631728096330765,
+-81.04927263861532,
+134.6158942428484
+]
+},
+{
+"file": "bodies/L2/263_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "XG-ZIJI_16",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+XG-ZIJI_16:3",
+"vol_cm3": 10.661201693206038,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 263,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-22.716618641920086,
+-93.86017240704022,
+113.04300736694815
+],
+[
+-8.007373524000469,
+-68.62205147269887,
+158.59935862083734
+]
+],
+"com_mm": [
+-13.697641781795753,
+-81.23122539371596,
+135.10582051330292
+]
+},
+{
+"file": "bodies/L2/264_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "MOTOR-1723_3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+MOTOR-1723_3:3",
+"vol_cm3": 5.285832288115011,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 264,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-20.984722076281244,
+-88.75130456788084,
+113.99115867124891
+],
+[
+9.810524469978965,
+-71.2887064372844,
+131.45710246540628
+]
+],
+"com_mm": [
+-5.7658286746245,
+-80.02155158253908,
+122.72570393149428
+]
+},
+{
+"file": "bodies/L2/265_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+PCB-CHAZUO_92:3",
+"vol_cm3": 0.0494586214580667,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 265,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-8.678556380179492,
+-79.15605780832868,
+150.09945142660544
+],
+[
+-7.347674222542966,
+-70.44092612045245,
+156.5444648167198
+]
+],
+"com_mm": [
+-8.012148547558528,
+-75.40854272911065,
+152.80733931618815
+]
+},
+{
+"file": "bodies/L2/265_1.stl",
+"link": "L2",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+PCB-CHAZUO_92:3",
+"vol_cm3": 0.05250385460659299,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 265,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-8.568170658697532,
+-91.60567719766335,
+150.20983294493738
+],
+[
+-7.239023903015722,
+-83.08939530533047,
+156.6531109991758
+]
+],
+"com_mm": [
+-7.911953937194765,
+-86.74002023249454,
+153.0561814008916
+]
+},
+{
+"file": "bodies/L2/265_2.stl",
+"link": "L2",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+PCB-CHAZUO_92:3",
+"vol_cm3": 0.9584945700778409,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 265,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-14.873920157291487,
+-91.85510503670153,
+127.66063761666965
+],
+[
+-7.329332623157305,
+-70.53202292284608,
+146.35757765718742
+]
+],
+"com_mm": [
+-10.348410513182053,
+-81.24491046547143,
+135.50745475639474
+]
+},
+{
+"file": "bodies/L2/266_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "GE_27",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+GE_27:3",
+"vol_cm3": 0.8251381418238752,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 266,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.457288635767914,
+-89.90778769271047,
+139.18680218641552
+],
+[
+14.148390222958813,
+-72.00665868361158,
+157.09978879697397
+]
+],
+"com_mm": [
+4.2913330598593555,
+-80.97301750865222,
+148.14825522612833
+]
+},
+{
+"file": "bodies/L2/267_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+???????? v2:3",
+"vol_cm3": 0.7574285886177363,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 267,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+10.827536164517742,
+-90.58779894226562,
+138.36651632700463
+],
+[
+15.662286061986459,
+-71.18133216275707,
+157.7721951303408
+]
+],
+"com_mm": [
+13.892358746299342,
+-80.87896488444478,
+148.06365666182205
+]
+},
+{
+"file": "bodies/L2/268_0.stl",
+"link": "L2",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1+SCS215 v6_7 (2):1+???????? v2:3",
+"vol_cm3": 0.5660485673619795,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (2):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 268,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.919969843668518,
+-90.87107722411724,
+138.66491608491788
+],
+[
+-18.235132370914826,
+-71.47455762091391,
+158.06047218260207
+]
+],
+"com_mm": [
+-20.536124415704148,
+-81.17678425662004,
+148.36673096526417
+]
+},
+{
+"file": "bodies/L3/271_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "ZK_122",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+ZK_122:4",
+"vol_cm3": 13.85918489662806,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 271,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-11.499661216052775,
+18.046008486654213,
+139.58277580169184
+],
+[
+2.82972662671811,
+63.4873897443582,
+164.94212231273397
+]
+],
+"com_mm": [
+-3.726665051813937,
+40.29417372540028,
+152.25898560616992
+]
+},
+{
+"file": "bodies/L3/272_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "SG-ZIJI_15",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+SG-ZIJI_15:4",
+"vol_cm3": 8.52653534640159,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 272,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+1.400323665387217,
+18.15736045421034,
+139.54361445004287
+],
+[
+11.526452085915155,
+63.372733826408016,
+164.60433334068892
+]
+],
+"com_mm": [
+5.699164501233862,
+39.76260524032377,
+152.09472565473192
+]
+},
+{
+"file": "bodies/L3/273_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "XG-ZIJI_16",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+XG-ZIJI_16:4",
+"vol_cm3": 10.661201693206038,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 273,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-24.597636360712507,
+18.04970051764898,
+139.80961749284432
+],
+[
+-10.068338453463006,
+63.48767469069195,
+165.16901712232635
+]
+],
+"com_mm": [
+-15.662659424124472,
+40.06774808608433,
+152.46472699342965
+]
+},
+{
+"file": "bodies/L3/274_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "MOTOR-1723_3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+MOTOR-1723_3:4",
+"vol_cm3": 5.285832288115011,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 274,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-22.852763658725905,
+19.154641389600446,
+142.31667389507604
+],
+[
+7.940160415540389,
+36.35870916819091,
+160.04577025187305
+]
+],
+"com_mm": [
+-7.635017882360922,
+27.75670261959524,
+151.1843413973278
+]
+},
+{
+"file": "bodies/L3/275_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+PCB-CHAZUO_92:4",
+"vol_cm3": 0.0494586214580667,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 275,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.868133400545394,
+55.11461072290102,
+141.62124344627787
+],
+[
+-9.517361396187123,
+61.55013696728289,
+150.3459455594789
+]
+],
+"com_mm": [
+-10.181959701096272,
+57.8177826498683,
+146.59357393899276
+]
+},
+{
+"file": "bodies/L3/275_1.stl",
+"link": "L3",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+PCB-CHAZUO_92:4",
+"vol_cm3": 0.05250385460659299,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 275,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-10.647374566551509,
+55.22594284398353,
+154.26825939882315
+],
+[
+-9.300073167873848,
+61.659718807822266,
+162.7941345631153
+]
+],
+"com_mm": [
+-9.984181422613334,
+58.067482014974516,
+157.92374947745577
+]
+},
+{
+"file": "bodies/L3/275_2.stl",
+"link": "L3",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+PCB-CHAZUO_92:4",
+"vol_cm3": 0.9584945700778409,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 275,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-16.867212729049545,
+32.67494254308785,
+141.71234365721443
+],
+[
+-9.300058255652626,
+51.3118950945049,
+163.09637990512942
+]
+],
+"com_mm": [
+-12.31703662679238,
+40.498337221619735,
+152.44896211464004
+]
+},
+{
+"file": "bodies/L3/276_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "GE_27",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+GE_27:4",
+"vol_cm3": 0.8251381418238752,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 276,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-6.538153764664861,
+44.38678147299028,
+142.99841811237175
+],
+[
+12.066039915859736,
+62.14347610763889,
+161.05860301463338
+]
+],
+"com_mm": [
+2.209863673752496,
+53.265294510106855,
+152.04918288560498
+]
+},
+{
+"file": "bodies/L3/277_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+???????? v2:4",
+"vol_cm3": 0.7574285886177363,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 277,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.745460144789181,
+43.579378715736574,
+142.15998132509785
+],
+[
+13.579867382456317,
+62.94830912569778,
+161.60385621681118
+]
+],
+"com_mm": [
+11.810062088233009,
+53.26374530876449,
+151.87061903857972
+]
+},
+{
+"file": "bodies/L3/278_0.stl",
+"link": "L3",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1+SCS215 v6_7 (3):1+???????? v2:4",
+"vol_cm3": 0.5660485673619795,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (3):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 278,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-23.999552061501234,
+43.58456408232895,
+142.7515839164517
+],
+[
+-20.31496967993263,
+62.95331858752366,
+162.17538969371304
+]
+],
+"com_mm": [
+-22.615799257644532,
+53.26901148401875,
+152.47149016454622
+]
+},
+{
+"file": "bodies/L4/281_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "ZK_122",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+ZK_122:5",
+"vol_cm3": 13.85918489662806,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 281,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-42.38389436899695,
+90.00485782293643,
+139.2174671545973
+],
+[
+3.264109999094309,
+104.12883612064746,
+164.84772119865198
+]
+],
+"com_mm": [
+-20.032349890338146,
+97.6752116357417,
+152.03249060886657
+]
+},
+{
+"file": "bodies/L4/282_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "SG-ZIJI_15",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+SG-ZIJI_15:5",
+"vol_cm3": 8.52653534640159,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 282,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-42.27026378989716,
+102.90535825256879,
+139.254515778672
+],
+[
+3.1504650663294864,
+112.8274988129077,
+164.62053464130406
+]
+],
+"com_mm": [
+-20.56230673724243,
+107.10230813514677,
+151.9631618240356
+]
+},
+{
+"file": "bodies/L4/283_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "XG-ZIJI_16",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+XG-ZIJI_16:5",
+"vol_cm3": 10.661201693206038,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 283,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-42.38215241172361,
+76.90538063133513,
+139.3327550714293
+],
+[
+3.2623853193829877,
+91.22932066552619,
+164.96130301631348
+]
+],
+"com_mm": [
+-20.26044695504539,
+85.7380171647486,
+152.14615518190192
+]
+},
+{
+"file": "bodies/L4/284_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "MOTOR-1723_3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+MOTOR-1723_3:5",
+"vol_cm3": 5.285832288115011,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 284,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-41.20858587615089,
+78.65421258634889,
+144.73012642967777
+],
+[
+-23.863604406892797,
+109.30570193268471,
+162.3428975135741
+]
+],
+"com_mm": [
+-32.53609502274305,
+93.80122070161086,
+153.53808539454806
+]
+},
+{
+"file": "bodies/L4/285_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+PCB-CHAZUO_92:5",
+"vol_cm3": 0.0494586214580667,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 285,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-5.088381569740408,
+90.73063898204634,
+153.61514319560604
+],
+[
+1.4210636186958592,
+92.00769194540743,
+162.38446807640628
+]
+],
+"com_mm": [
+-2.3640881265866613,
+91.36413534115991,
+157.40347099952712
+]
+},
+{
+"file": "bodies/L4/285_1.stl",
+"link": "L4",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+PCB-CHAZUO_92:5",
+"vol_cm3": 0.05250385460659299,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 285,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-5.305669824086041,
+90.62105714151095,
+141.16695419242401
+],
+[
+1.2003047582538118,
+91.89635982432898,
+149.73745212432263
+]
+],
+"com_mm": [
+-2.4119532440899056,
+91.26434335199306,
+146.06935902539416
+]
+},
+{
+"file": "bodies/L4/285_2.stl",
+"link": "L4",
+"kind": "servo",
+"component": "PCB-CHAZUO_92",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+PCB-CHAZUO_92:5",
+"vol_cm3": 0.9584945700778409,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 285,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-27.742789774837206,
+84.62287261956823,
+141.3475612786829
+],
+[
+-8.926498677473722,
+92.01112446541052,
+162.82890310114414
+]
+],
+"com_mm": [
+-19.830615826881356,
+89.08273566585096,
+152.06278380361604
+]
+},
+{
+"file": "bodies/L4/286_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "GE_27",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+GE_27:5",
+"vol_cm3": 0.8251381418238752,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 286,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.013835087625033,
+94.93626371254621,
+142.72488814555717
+],
+[
+1.890233804489887,
+113.39305604405169,
+160.77901697279174
+]
+],
+"com_mm": [
+-7.062008133856969,
+103.6102287415625,
+151.74583475915452
+]
+},
+{
+"file": "bodies/L4/287_0.stl",
+"link": "L4",
+"kind": "servo",
+"component": "???????? v2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1+SCS215 v6_7 (4):1+???????? v2:5",
+"vol_cm3": 0.7574285886177363,
+"servo_group": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+ST3215 Servo v2 (4):1",
+"color_rgb": [
+245,
+245,
+246
+],
+"fusion_occ_index": 287,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.82788557989344,
+110.22846018862734,
+141.89250445891582
+],
+[
+2.7042731327971947,
+114.9002086627755,
+161.46351560022126
+]
+],
+"com_mm": [
+-7.061806224314026,
+113.21180627650698,
+151.6723103103951
+]
+},
+{
+"file": "bodies/L0/290_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Component1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Component1:1",
+"vol_cm3": 0.9668055306377809,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 290,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-29.192211331105643,
+-29.334770486020826,
+26.62735941705084
+],
+[
+-3.039891319901855,
+29.0705374944625,
+106.25697958253296
+]
+],
+"com_mm": [
+-18.302688829115628,
+-4.880458916309522,
+68.64283093760821
+]
+},
+{
+"file": "bodies/L2/291_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Component2",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Component2:1",
+"vol_cm3": 0.7007839925356371,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 291,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-37.7805495623799,
+-78.43580839871973,
+104.45697642546227
+],
+[
+-15.206876065136692,
+43.93381407518213,
+136.10774412327808
+]
+],
+"com_mm": [
+-32.36185760405424,
+-12.76902460050965,
+120.13266025955802
+]
+},
+{
+"file": "bodies/L3/292_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Component3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Component3:1",
+"vol_cm3": 0.5785709964447198,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 292,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-38.41763131885821,
+-91.51798453848885,
+133.32228736435252
+],
+[
+-16.76583035317232,
+42.30566124255398,
+149.5509275755626
+]
+],
+"com_mm": [
+-31.89420691203242,
+-26.930982632970533,
+145.50394611795855
+]
+},
+{
+"file": "bodies/L4/293_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Component4",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Component4:1",
+"vol_cm3": 0.49330344953799626,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 293,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-55.072314452638686,
+38.521879505883746,
+140.94329529004773
+],
+[
+-16.697464608899068,
+84.0334420355628,
+158.6101892074014
+]
+],
+"com_mm": [
+-36.09174355291283,
+56.90743753513799,
+146.03934996657597
+]
+},
+{
+"file": "bodies/L4/294_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Component6",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Component6:1",
+"vol_cm3": 0.4297641146737382,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 294,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.996672200996322,
+69.27092113129956,
+153.88151218858636
+],
+[
+20.76491654034507,
+134.78839562034747,
+170.84050401389786
+]
+],
+"com_mm": [
+1.2568926889498122,
+100.03420692372916,
+162.68006052713775
+]
+},
+{
+"file": "bodies/L0/295_0.stl",
+"link": "L0",
+"kind": "print",
+"component": "WaveShare_Mounting_Plate_SO101 v4",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+WaveShare_Mounting_Plate_SO101 v4:1",
+"vol_cm3": 9.097225479793908,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 295,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-26.291567530206088,
+-69.853253424112,
+28.79999553422023
+],
+[
+24.708432469795618,
+-62.25325342411121,
+70.79999553422243
+]
+],
+"com_mm": [
+-0.7915675302052307,
+-67.40785602042236,
+49.80682031076612
+]
+},
+{
+"file": "bodies/L0/296_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Component7",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Component7:1",
+"vol_cm3": 0.6835239904061418,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 296,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-3.5722440179399078,
+-100.19366618377242,
+20.795027541645887
+],
+[
+9.315532237818315,
+-12.768373198068481,
+64.91057267759642
+]
+],
+"com_mm": [
+4.54794249189732,
+-64.21847852409496,
+35.019423180898734
+]
+},
+{
+"file": "bodies/L0/297_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:2",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 297,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-11.748600000000671,
+-34.33385342411255,
+26.538290212104066
+],
+[
+-8.751399999999261,
+-31.336653424110665,
+32.962495534220906
+]
+],
+"com_mm": [
+-10.250000000215604,
+-32.83525342411172,
+28.590645448088598
+]
+},
+{
+"file": "bodies/L0/298_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:3",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 298,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.912272852321735,
+-51.23161163157355,
+46.60139553421996
+],
+[
+-15.488067530204903,
+-48.23441163157213,
+49.59859553422185
+]
+],
+"com_mm": [
+-19.85991761633721,
+-49.7330116313572,
+48.09999553422102
+]
+},
+{
+"file": "bodies/L0/299_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:4",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 299,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+15.686932469795103,
+-51.23161163157355,
+46.60139553421996
+],
+[
+22.111137791911936,
+-48.23441163157213,
+49.59859553422185
+]
+],
+"com_mm": [
+20.058782555927408,
+-49.7330116313572,
+48.099995534220795
+]
+},
+{
+"file": "bodies/L0/300_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 0-48 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 0-48 x 0.1875 Type AB Steel Grade 2 Plain v1:2",
+"vol_cm3": 0.011422501268958886,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 300,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-11.719200000000471,
+-30.554453424112257,
+59.43749553422101
+],
+[
+-9.280799999999351,
+-28.116053424110756,
+65.57957759748673
+]
+],
+"com_mm": [
+-10.50000000019637,
+-29.33525342411151,
+63.52918686227123
+]
+},
+{
+"file": "bodies/L1/301_0.stl",
+"link": "L1",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:5",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 301,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.962272852321995,
+19.2837263986467,
+85.09707299214637
+],
+[
+-13.538067530205042,
+22.30696744665242,
+88.12031404015153
+]
+],
+"com_mm": [
+-17.909917616337406,
+20.795346922647827,
+86.60869351593333
+]
+},
+{
+"file": "bodies/L1/302_0.stl",
+"link": "L1",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:6",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 302,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-20.062272852321357,
+39.78294582146309,
+84.91817901442916
+],
+[
+-13.63806753020448,
+42.80618686946818,
+87.94142006243479
+]
+],
+"com_mm": [
+-18.00991761633681,
+41.29456634525,
+86.42979953843377
+]
+},
+{
+"file": "bodies/L1/303_0.stl",
+"link": "L1",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:7",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 303,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.03693246979558,
+39.816106656356894,
+88.7180343220726
+],
+[
+19.461137791912456,
+42.839347704361984,
+91.74127537007826
+]
+],
+"com_mm": [
+17.40878255592791,
+41.32772718014381,
+90.22965484607741
+]
+},
+{
+"file": "bodies/L1/304_0.stl",
+"link": "L1",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:8",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 304,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.136932469795044,
+19.316887233539678,
+88.89692829978969
+],
+[
+19.561137791911996,
+22.340128281545404,
+91.92016934779487
+]
+],
+"com_mm": [
+17.508782555927414,
+20.828507757540514,
+90.40854882357664
+]
+},
+{
+"file": "bodies/L2/305_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:9",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 305,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.851875206708907,
+-92.72384364333439,
+117.92222588956102
+],
+[
+18.301991086967703,
+-89.6446577940168,
+120.94595516045125
+]
+],
+"com_mm": [
+16.23663641228203,
+-91.17413052674648,
+119.43400220742903
+]
+},
+{
+"file": "bodies/L2/306_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:10",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 306,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+11.672981228992207,
+-72.22540476798127,
+117.74333872357802
+],
+[
+18.123097109251,
+-69.14621891866368,
+120.76706799446825
+]
+],
+"com_mm": [
+16.05774243456533,
+-70.67569165139336,
+119.25511504144603
+]
+},
+{
+"file": "bodies/L2/307_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:11",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 307,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.2453281385368,
+-93.1308175159985,
+114.12563279887577
+],
+[
+-14.795212258278006,
+-90.05163166668089,
+117.149362069766
+]
+],
+"com_mm": [
+-19.17997346385489,
+-91.60134478283757,
+115.63758575189424
+]
+},
+{
+"file": "bodies/L2/308_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:12",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 308,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-21.424222116253397,
+-72.63237864064548,
+113.94674563289378
+],
+[
+-14.974106235994604,
+-69.55319279132789,
+116.97047490378401
+]
+],
+"com_mm": [
+-19.35886744157149,
+-71.10290590748454,
+115.45869858591224
+]
+},
+{
+"file": "bodies/L3/309_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:13",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 309,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-24.77517152786747,
+19.33077168814177,
+140.88692003479974
+],
+[
+-18.299146076061415,
+22.40969342355296,
+143.96659209659478
+]
+],
+"com_mm": [
+-22.696817909461352,
+20.860201066839238,
+142.43696457162474
+]
+},
+{
+"file": "bodies/L3/310_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:14",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 310,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-24.396299592369687,
+19.51294986303415,
+161.38358481639474
+],
+[
+-17.920274140563595,
+22.59187159844542,
+164.4632568781898
+]
+],
+"com_mm": [
+-22.31794597396355,
+21.042379241731645,
+162.93362935321977
+]
+},
+{
+"file": "bodies/L3/311_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:15",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 311,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.288352374710408,
+23.41678111853391,
+140.56240958188326
+],
+[
+14.764377826516462,
+26.495702853945097,
+143.64208164367827
+]
+],
+"com_mm": [
+12.686024208114109,
+24.966273474816383,
+142.09203710685702
+]
+},
+{
+"file": "bodies/L3/312_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:16",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 312,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+8.667224310208393,
+23.598959293426553,
+161.05907436347923
+],
+[
+15.143249762014484,
+26.677881028837824,
+164.1387464252743
+]
+],
+"com_mm": [
+13.06489614361211,
+25.14845164970908,
+162.58870188845304
+]
+},
+{
+"file": "bodies/L4/313_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:19",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 313,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-35.876059359728494,
+109.38295802052792,
+160.85319287259443
+],
+[
+-32.82700420462168,
+115.83375231002034,
+163.95867587955763
+]
+],
+"com_mm": [
+-34.351532553067884,
+113.76805765667999,
+162.39572548818524
+]
+},
+{
+"file": "bodies/L4/314_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1:20",
+"vol_cm3": 0.018884484899724503,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 314,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-36.233826880736295,
+109.20253028294793,
+140.35710914344148
+],
+[
+-33.18477172562948,
+115.65332457244034,
+143.46259215040465
+]
+],
+"com_mm": [
+-34.70930007407568,
+113.5876299191,
+141.89964175903222
+]
+},
+{
+"file": "bodies/L4/315_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:5",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 315,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.600419844538074,
+55.43139217408346,
+153.8447692443765
+],
+[
+18.073855591896614,
+61.081744130644836,
+159.63918444873585
+]
+],
+"com_mm": [
+14.762528380526872,
+58.256426577927655,
+156.72582504446123
+]
+},
+{
+"file": "bodies/L4/316_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:6",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 316,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.42765970283417,
+45.44515183705577,
+144.0343075903785
+],
+[
+17.901095450192717,
+51.09550379361714,
+149.82872279473784
+]
+],
+"com_mm": [
+14.589768238822971,
+48.27018624089995,
+146.91536339046326
+]
+},
+{
+"file": "bodies/L4/317_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:7",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 317,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.42765312440627,
+55.344263224103265,
+143.94716548354148
+],
+[
+17.901088871764816,
+60.99461518066464,
+149.74158068790084
+]
+],
+"com_mm": [
+14.589761660395071,
+58.16929762794746,
+146.82822128362625
+]
+},
+{
+"file": "bodies/L4/318_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:8",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 318,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+9.600426422965974,
+45.532280787035965,
+153.93191135121347
+],
+[
+18.073862170324514,
+51.18263274359734,
+159.72632655557283
+]
+],
+"com_mm": [
+14.762534958954772,
+48.35731519088015,
+156.8129671512982
+]
+},
+{
+"file": "bodies/L3/319_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:13",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 319,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-27.67782153513901,
+-79.06963329577783,
+150.4373886526672
+],
+[
+-19.203747909332872,
+-73.34830808759249,
+156.15956231522196
+]
+],
+"com_mm": [
+-24.36624586040237,
+-76.21697628460875,
+153.30662231581647
+]
+},
+{
+"file": "bodies/L3/320_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:14",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 320,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-27.591433241158715,
+-88.96837436187533,
+150.5237736572462
+],
+[
+-19.117359615352573,
+-83.24704915368997,
+156.24594731980093
+]
+],
+"com_mm": [
+-24.279857566422073,
+-86.11571735070625,
+153.39300732039544
+]
+},
+{
+"file": "bodies/L3/321_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:15",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 321,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-27.764206539717815,
+-79.15677214216555,
+140.5386541652482
+],
+[
+-19.290132913911677,
+-73.43544693398019,
+146.26082782780293
+]
+],
+"com_mm": [
+-24.452630864981174,
+-76.30411513099644,
+143.40788782839746
+]
+},
+{
+"file": "bodies/L3/322_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:16",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 322,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-27.677818245737512,
+-89.05551320826314,
+140.6250391698262
+],
+[
+-19.203744619931374,
+-83.33418800007777,
+146.34721283238096
+]
+],
+"com_mm": [
+-24.36624257100087,
+-86.20285619709405,
+143.49427283297547
+]
+},
+{
+"file": "bodies/L2/323_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:17",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 323,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-26.186797518883715,
+33.28192099973676,
+111.5483815471533
+],
+[
+-17.761271673661497,
+39.00346234178423,
+117.19767298136333
+]
+],
+"com_mm": [
+-22.899530974378436,
+36.13461529868664,
+114.37309776964901
+]
+},
+{
+"file": "bodies/L2/324_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:18",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 324,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-26.100409224903416,
+23.469568227619465,
+121.5338845459103
+],
+[
+-17.674883379681198,
+29.191109569666935,
+127.18317598012032
+]
+],
+"com_mm": [
+-22.81314268039814,
+26.322262526569347,
+124.35860076840598
+]
+},
+{
+"file": "bodies/L2/325_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:19",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 325,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-26.186797518883715,
+33.36830929371707,
+121.4474995413313
+],
+[
+-17.761271673661497,
+39.089850635764535,
+127.09679097554131
+]
+],
+"com_mm": [
+-22.899530974378436,
+36.22100359266695,
+124.27221576382699
+]
+},
+{
+"file": "bodies/L2/326_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:20",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 326,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-26.100409224903416,
+23.38317993363917,
+111.63476655173228
+],
+[
+-17.674883379681198,
+29.104721275686636,
+117.28405798594231
+]
+],
+"com_mm": [
+-22.81314268039814,
+26.235874232589047,
+114.459482774228
+]
+},
+{
+"file": "bodies/L3/327_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:21",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 327,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.096125567807174,
+-78.72557364754431,
+150.0872576770521
+],
+[
+20.570199193613313,
+-73.00424843935896,
+155.80943133960682
+]
+],
+"com_mm": [
+17.25862351895895,
+-75.85690545995578,
+152.94019767653987
+]
+},
+{
+"file": "bodies/L3/328_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:22",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 328,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.096128857208775,
+-88.71145356002963,
+140.27490819421106
+],
+[
+20.570202483014913,
+-82.99012835184426,
+145.99708185676582
+]
+],
+"com_mm": [
+17.25862680836055,
+-85.84278537244109,
+143.12784819369884
+]
+},
+{
+"file": "bodies/L3/329_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:23",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 329,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.009740563228375,
+-78.81271249393211,
+140.18852318963206
+],
+[
+20.483814189034515,
+-73.09138728574676,
+145.91069685218682
+]
+],
+"com_mm": [
+17.172238514380147,
+-75.94404430634359,
+143.04146318911984
+]
+},
+{
+"file": "bodies/L3/330_0.stl",
+"link": "L3",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:24",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 330,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+12.182513861787477,
+-88.62431471364192,
+150.1736426816311
+],
+[
+20.656587487593615,
+-82.90298950545656,
+155.89581634418582
+]
+],
+"com_mm": [
+17.345011812939248,
+-85.75564652605338,
+153.02658268111887
+]
+},
+{
+"file": "bodies/L2/331_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:25",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 331,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.675052405742797,
+23.730281911523157,
+111.6317374386607
+],
+[
+22.100578250965018,
+29.45182325357063,
+117.28102887287073
+]
+],
+"com_mm": [
+18.813311706377466,
+26.59912896404849,
+114.45631265029276
+]
+},
+{
+"file": "bodies/L2/332_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:26",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 332,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.675052405742797,
+23.816670205503563,
+121.53085543283872
+],
+[
+22.100578250965018,
+29.53821154755103,
+127.18014686704875
+]
+],
+"com_mm": [
+18.813311706377466,
+26.685517258028888,
+124.35543064447074
+]
+},
+{
+"file": "bodies/L2/333_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:27",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 333,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.588664111762498,
+33.715411271601155,
+121.44447042826071
+],
+[
+22.014189956984715,
+39.43695261364863,
+127.09376186247073
+]
+],
+"com_mm": [
+18.726923412397163,
+36.58425832412648,
+124.26904563989275
+]
+},
+{
+"file": "bodies/L2/334_0.stl",
+"link": "L2",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:28",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 334,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+13.588664111762498,
+33.62902297762086,
+111.5453524340817
+],
+[
+22.014189956984715,
+39.35056431966833,
+117.19464386829173
+]
+],
+"com_mm": [
+18.726923412397163,
+36.49787003014619,
+114.36992764571374
+]
+},
+{
+"file": "bodies/L4/335_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:29",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 335,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-28.970681134858513,
+55.43729293407427,
+154.51799163659018
+],
+[
+-20.49724538749997,
+61.087644890635644,
+160.31240684094954
+]
+],
+"com_mm": [
+-25.659353923488766,
+58.26261047736337,
+157.4313510409478
+]
+},
+{
+"file": "bodies/L4/336_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:30",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 336,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-29.143447854990313,
+55.35016398409417,
+144.6203878757552
+],
+[
+-20.67001210763177,
+61.000515940655546,
+150.41480308011455
+]
+],
+"com_mm": [
+-25.832120643620566,
+58.17548152738326,
+147.5337472801128
+]
+},
+{
+"file": "bodies/L4/337_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:31",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 337,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-28.970674556430613,
+45.53818154702688,
+154.6051337434272
+],
+[
+-20.49723880907207,
+51.18853350358825,
+160.3995489477865
+]
+],
+"com_mm": [
+-25.659347345060866,
+48.36349909031597,
+157.5184931477848
+]
+},
+{
+"file": "bodies/L4/338_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:32",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 338,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-29.143441276562317,
+45.45105259704667,
+144.70752998259218
+],
+[
+-20.67000552920377,
+51.10140455360805,
+150.50194518695153
+]
+],
+"com_mm": [
+-25.83211406519257,
+48.276370140335764,
+147.6208893869498
+]
+},
+{
+"file": "bodies/L0/339_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:33",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 339,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.650314998511134,
+2.040108007425165,
+23.044098475274872
+],
+[
+-2.0503149985110403,
+7.712996756902617,
+31.469624320497125
+]
+],
+"com_mm": [
+-4.850314974552641,
+4.868475692917647,
+26.33136501986244
+]
+},
+{
+"file": "bodies/L0/340_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:34",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 340,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.6503149985111225,
+-7.859009986753085,
+23.130486769255167
+],
+[
+-2.050314998511029,
+-2.1861212372756333,
+31.556012614477424
+]
+],
+"com_mm": [
+-4.850314974552631,
+-5.030642301260604,
+26.41775331384274
+]
+},
+{
+"file": "bodies/L0/341_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:35",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 341,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+2.2491799381005166,
+-7.859009986753085,
+23.13048676925507
+],
+[
+7.84917993810061,
+-2.1861212372756333,
+31.556012614477325
+]
+],
+"com_mm": [
+5.049179962059009,
+-5.030642301260604,
+26.41775331384264
+]
+},
+{
+"file": "bodies/L0/342_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:36",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 342,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+2.2491799381005166,
+2.040108007425165,
+23.04409847527467
+],
+[
+7.84917993810061,
+7.712996756902617,
+31.469624320496923
+]
+],
+"com_mm": [
+5.049179962059009,
+4.868475692917647,
+26.33136501986224
+]
+},
+{
+"file": "bodies/L0/343_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:37",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 343,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.650314998510622,
+2.387223202392183,
+62.81956010592108
+],
+[
+-2.0503149985105273,
+8.060111951869635,
+71.24508595114334
+]
+],
+"com_mm": [
+-4.85031502246902,
+5.231744256949058,
+67.95781940663804
+]
+},
+{
+"file": "bodies/L0/344_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:38",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 344,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+2.249179938101051,
+-7.511894791786007,
+62.905948399901284
+],
+[
+7.849179938101143,
+-1.8390060423085541,
+71.33147424512354
+]
+],
+"com_mm": [
+5.049179914142651,
+-4.6673737372291315,
+68.04420770061824
+]
+},
+{
+"file": "bodies/L0/345_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:39",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 345,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+2.2491799381010407,
+2.387223202392183,
+62.819560105920885
+],
+[
+7.849179938101134,
+8.060111951869635,
+71.24508595114314
+]
+],
+"com_mm": [
+5.049179914142641,
+5.231744256949058,
+67.95781940663784
+]
+},
+{
+"file": "bodies/L0/346_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:40",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 346,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.650314998510619,
+-7.511894791786017,
+62.90594839990138
+],
+[
+-2.0503149985105273,
+-1.8390060423085641,
+71.33147424512364
+]
+],
+"com_mm": [
+-4.85031502246902,
+-4.66737373722914,
+68.04420770061836
+]
+},
+{
+"file": "bodies/L0/347_0.stl",
+"link": "L0",
+"kind": "hw",
+"component": "050375033 v3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+050375033 v3:2",
+"vol_cm3": 0.2341662983922267,
+"servo_group": null,
+"color_rgb": [
+246,
+246,
+243
+],
+"fusion_occ_index": 347,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-4.27344435475913,
+-84.40325283055327,
+61.00504861917833
+],
+[
+5.626556467014754,
+-75.40325262510963,
+65.70505074355168
+]
+],
+"com_mm": [
+0.6765560225926979,
+-79.7918479336849,
+63.546845456418
+]
+},
+{
+"file": "bodies/L0/347_1.stl",
+"link": "L0",
+"kind": "hw",
+"component": "050375033 v3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+050375033 v3:2",
+"vol_cm3": 0.00034717502775722195,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 347,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+4.826555994931795,
+-78.45325274313043,
+62.405050470355505
+],
+[
+5.126556222230983,
+-77.15325268630562,
+63.705050579633976
+]
+],
+"com_mm": [
+4.953538183980754,
+-77.84973138013947,
+63.05505051893852
+]
+},
+{
+"file": "bodies/L0/347_2.stl",
+"link": "L0",
+"kind": "hw",
+"component": "050375033 v3",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+050375033 v3:2",
+"vol_cm3": 0.00034717502775723604,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 347,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-3.773444005068086,
+-78.45325274313043,
+62.405048966683985
+],
+[
+-3.4734437777688876,
+-77.1532526863056,
+63.705049075962464
+]
+],
+"com_mm": [
+-3.6004259668178493,
+-77.84973138013946,
+63.055049023316165
+]
+},
+{
+"file": "bodies/L4/348_0.stl",
+"link": "L4",
+"kind": "hw",
+"component": "Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1",
+"path": "01_Arm_SO101_follower:1+SO101 Assembly v4:1+Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1:45",
+"vol_cm3": 0.08493335768992469,
+"servo_group": null,
+"color_rgb": [
+160,
+160,
+160
+],
+"fusion_occ_index": 348,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.910248674449482,
+108.78940763857483,
+148.788951197559
+],
+[
+-4.213364355418493,
+117.21620345096453,
+154.55934911874334
+]
+],
+"com_mm": [
+-7.0618071351013505,
+113.928301304905,
+151.6660029736636
+]
+},
+{
+"file": "bodies/E02_Tablon_Madera/351_0.stl",
+"link": "E02_Tablon_Madera",
+"kind": "env",
+"component": "02_Tablon_Madera",
+"path": "02_Tablon_Madera:1",
+"vol_cm3": 5399.575884991766,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 351,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-300.0,
+-95.60000000000002,
+-18.0
+],
+[
+300.0,
+404.4,
+0.0
+]
+],
+"com_mm": [
+-5.39002156403217e-14,
+154.41352954597252,
+-9.00011781897799
+]
+},
+{
+"file": "bodies/E09_Tornilleria_Robot/352_0.stl",
+"link": "E09_Tornilleria_Robot",
+"kind": "env",
+"component": "09_Tornilleria_Robot",
+"path": "09_Tornilleria_Robot:1",
+"vol_cm3": 0.3692156766131572,
+"servo_group": null,
+"color_rgb": [
+203,
+203,
+203
+],
+"fusion_occ_index": 352,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-35.75,
+-56.74000000000001,
+-11.950000000000001
+],
+[
+-27.750000000000004,
+-48.74000000000001,
+18.05
+]
+],
+"com_mm": [
+-31.74999999978267,
+-52.74000000000001,
+2.767884492661144
+]
+},
+{
+"file": "bodies/E09_Tornilleria_Robot/352_1.stl",
+"link": "E09_Tornilleria_Robot",
+"kind": "env",
+"component": "09_Tornilleria_Robot",
+"path": "09_Tornilleria_Robot:1",
+"vol_cm3": 0.3692156766131572,
+"servo_group": null,
+"color_rgb": [
+203,
+203,
+203
+],
+"fusion_occ_index": 352,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+23.780000000000005,
+13.040000000000001,
+-11.950000000000001
+],
+[
+31.780000000000005,
+21.04,
+18.05
+]
+],
+"com_mm": [
+27.78000000021734,
+17.040000000000003,
+2.767884492661144
+]
+},
+{
+"file": "bodies/E09_Tornilleria_Robot/352_2.stl",
+"link": "E09_Tornilleria_Robot",
+"kind": "env",
+"component": "09_Tornilleria_Robot",
+"path": "09_Tornilleria_Robot:1",
+"vol_cm3": 0.3692156766131572,
+"servo_group": null,
+"color_rgb": [
+203,
+203,
+203
+],
+"fusion_occ_index": 352,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-31.780000000000005,
+13.040000000000001,
+-11.950000000000001
+],
+[
+-23.780000000000005,
+21.04,
+18.05
+]
+],
+"com_mm": [
+-27.77999999978268,
+17.040000000000003,
+2.767884492661144
+]
+},
+{
+"file": "bodies/E09_Tornilleria_Robot/352_3.stl",
+"link": "E09_Tornilleria_Robot",
+"kind": "env",
+"component": "09_Tornilleria_Robot",
+"path": "09_Tornilleria_Robot:1",
+"vol_cm3": 0.3692156766131572,
+"servo_group": null,
+"color_rgb": [
+203,
+203,
+203
+],
+"fusion_occ_index": 352,
+"fusion_body_index": 3,
+"bbox_mm": [
+[
+27.750000000000004,
+-56.74000000000001,
+-11.950000000000001
+],
+[
+35.75,
+-48.74000000000001,
+18.05
+]
+],
+"com_mm": [
+31.750000000217334,
+-52.74000000000001,
+2.767884492661144
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_0.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.5555555555555549,
+"servo_group": null,
+"color_rgb": [
+246,
+246,
+243
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+130.83333333333334,
+340.83333333333337,
+0.0
+],
+[
+164.16666666666669,
+374.16666666666663,
+0.5
+]
+],
+"com_mm": [
+147.5,
+357.5,
+0.25
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_1.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.5555555555555556,
+"servo_group": null,
+"color_rgb": [
+246,
+246,
+243
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+130.83333333333334,
+45.83333333333333,
+0.0
+],
+[
+164.16666666666669,
+79.16666666666666,
+0.5
+]
+],
+"com_mm": [
+147.49999999999997,
+62.5,
+0.25000000000000006
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_2.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.5555555555555556,
+"servo_group": null,
+"color_rgb": [
+246,
+246,
+243
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-164.16666666666669,
+45.83333333333333,
+0.0
+],
+[
+-130.83333333333334,
+79.16666666666666,
+0.5
+]
+],
+"com_mm": [
+-147.50000000000006,
+62.5,
+0.25000000000000006
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_3.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.5555555555555549,
+"servo_group": null,
+"color_rgb": [
+246,
+246,
+243
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 3,
+"bbox_mm": [
+[
+-164.16666666666669,
+340.83333333333337,
+0.0
+],
+[
+-130.83333333333334,
+374.16666666666663,
+0.5
+]
+],
+"com_mm": [
+-147.5,
+357.5,
+0.25
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_4.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.09722222222222213,
+"servo_group": null,
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 4,
+"bbox_mm": [
+[
+135.0,
+345.0,
+0.5
+],
+[
+160.0,
+370.0,
+0.7000000000000001
+]
+],
+"com_mm": [
+146.9047619047619,
+357.6488095238095,
+0.6000000000000001
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_5.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.09722222222222222,
+"servo_group": null,
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 5,
+"bbox_mm": [
+[
+-160.0,
+50.0,
+0.5
+],
+[
+-135.0,
+75.0,
+0.7000000000000001
+]
+],
+"com_mm": [
+-148.09523809523813,
+62.053571428571445,
+0.6000000000000001
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_6.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.09722222222222224,
+"servo_group": null,
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 6,
+"bbox_mm": [
+[
+135.0,
+50.0,
+0.5
+],
+[
+160.0,
+75.0,
+0.7000000000000001
+]
+],
+"com_mm": [
+147.64880952380952,
+62.797619047619044,
+0.6000000000000001
+]
+},
+{
+"file": "bodies/E05_Marcadores_ArUco/353_7.stl",
+"link": "E05_Marcadores_ArUco",
+"kind": "env",
+"component": "05_Marcadores_ArUco",
+"path": "05_Marcadores_ArUco:1",
+"vol_cm3": 0.10069444444444436,
+"servo_group": null,
+"color_rgb": [
+25,
+25,
+25
+],
+"fusion_occ_index": 353,
+"fusion_body_index": 7,
+"bbox_mm": [
+[
+-160.0,
+345.0,
+0.5
+],
+[
+-135.0,
+370.0,
+0.7000000000000001
+]
+],
+"com_mm": [
+-147.42816091954023,
+357.42816091954023,
+0.6000000000000001
+]
+},
+{
+"file": "bodies/L5/393_0.stl",
+"link": "L5",
+"kind": "print",
+"component": "RB9.01.062.010 Main frame_125 follower",
+"path": "RB9.01.062.000 Gripper:2+RB9.01.062.010 Main frame_125 follower:1",
+"vol_cm3": 30.350279039229203,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 393,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-71.05999999999997,
+158.56763244111548,
+126.97770003089036
+],
+[
+56.940000000000026,
+183.16143241037324,
+186.7147249562191
+]
+],
+"com_mm": [
+-7.044700532762861,
+165.23501746946496,
+152.99978987830625
+]
+},
+{
+"file": "bodies/F1/394_0.stl",
+"link": "F1",
+"kind": "metal",
+"component": "RB9.01.062.030 Gear rack_m0.8",
+"path": "RB9.01.062.000 Gripper:2+RB9.01.062.030 Gear rack_m0.8:1",
+"vol_cm3": 1.4705428319058342,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 394,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-65.06,
+165.67378243223277,
+137.75216751742227
+],
+[
+-4.059999999999997,
+170.26705742649116,
+147.1467000056791
+]
+],
+"com_mm": [
+-35.07249116749787,
+167.83093511445185,
+141.32176910975497
+]
+},
+{
+"file": "bodies/G/395_0.stl",
+"link": "G",
+"kind": "metal",
+"component": "RB9.01.062.040 Gear for gripper_ISO - Spur gear 0.8M 18T 20PA 5FW ---S18B10H8L6.0S1",
+"path": "RB9.01.062.000 Gripper:2+RB9.01.062.040 Gear for gripper_ISO - Spur gear 0.8M 18T 20PA 5FW ---S18B10H8L6.0S1:1",
+"vol_cm3": 1.2915861297907698,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 395,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-17.75489936272428,
+162.90047344207298,
+140.4001242203562
+],
+[
+3.6348993627242843,
+171.11508896317923,
+161.86886460503257
+]
+],
+"com_mm": [
+-7.060000000452846,
+166.41303601683146,
+151.14044216197252
+]
+},
+{
+"file": "bodies/L5/396_0.stl",
+"link": "L5",
+"kind": "print",
+"component": "RB9.01.062.070 Camera holder_follower + camera",
+"path": "RB9.01.062.000 Gripper:2+RB9.01.062.070 Camera holder_follower + camera:1",
+"vol_cm3": 16.817161117546615,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 396,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-33.05792265902277,
+114.69285326936858,
+139.56354047399975
+],
+[
+18.942077340983225,
+155.2175848760914,
+236.4075334493826
+]
+],
+"com_mm": [
+-6.483556720841708,
+134.1519656404223,
+192.35015652349574
+]
+},
+{
+"file": "bodies/L5/397_0.stl",
+"link": "L5",
+"kind": "print",
+"component": "RB9.01.060.090 Camera spacer",
+"path": "RB9.01.062.000 Gripper:2+RB9.01.060.090 Camera spacer:1",
+"vol_cm3": 0.7168955809193175,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 397,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-26.0579226590221,
+134.85967474002496,
+199.30541960884725
+],
+[
+11.942077340980454,
+155.90977857217933,
+233.0400099702988
+]
+],
+"com_mm": [
+-7.05792265903053,
+145.38472665610217,
+216.17271478957304
+]
+},
+{
+"file": "bodies/L5/398_0.stl",
+"link": "L5",
+"kind": "metal",
+"component": "Rod d6_125",
+"path": "RB9.01.062.000 Gripper:2+Rod d6_125:1",
+"vol_cm3": 3.5342917352883667,
+"servo_group": null,
+"color_rgb": [
+229,
+234,
+237
+],
+"fusion_occ_index": 398,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-69.56000000000127,
+174.19216922291037,
+163.25118678687403
+],
+[
+55.43999999999873,
+181.741195610823,
+170.80021317478668
+]
+],
+"com_mm": [
+-7.060000000001267,
+177.96668241746397,
+167.02569998063822
+]
+},
+{
+"file": "bodies/L5/399_0.stl",
+"link": "L5",
+"kind": "servo",
+"component": "ZK_122^STS3215_Servo",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+ZK_122^STS3215_Servo:1",
+"vol_cm3": 3.3870481066874403,
+"servo_group": "gripper_servo",
+"color_rgb": [
+128,
+128,
+128
+],
+"fusion_occ_index": 399,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.417922659020142,
+138.20757823997525,
+141.17508275025162
+],
+[
+5.305485156420289,
+152.55911730019034,
+186.53522933860188
+]
+],
+"com_mm": [
+-7.585762993300257,
+145.2764280282646,
+165.99822822834537
+]
+},
+{
+"file": "bodies/L5/400_0.stl",
+"link": "L5",
+"kind": "servo",
+"component": "SG-ZIJI_15^STS3215_Servo",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+SG-ZIJI_15^STS3215_Servo:1",
+"vol_cm3": 3.216374264051628,
+"servo_group": "gripper_servo",
+"color_rgb": [
+128,
+128,
+128
+],
+"fusion_occ_index": 400,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.310000000006582,
+151.10801245043996,
+141.1960000131175
+],
+[
+5.189999999999562,
+161.25752743775314,
+186.2907499567487
+]
+],
+"com_mm": [
+-7.058607298700329,
+157.20637762229128,
+166.36333733292508
+]
+},
+{
+"file": "bodies/L5/401_0.stl",
+"link": "L5",
+"kind": "servo",
+"component": "XG-ZIJI_16^STS3215_Servo",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+XG-ZIJI_16^STS3215_Servo:1",
+"vol_cm3": 3.6434339474014408,
+"servo_group": "gripper_servo",
+"color_rgb": [
+128,
+128,
+128
+],
+"fusion_occ_index": 401,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.4179226590197,
+125.10823325634944,
+141.30408275008986
+],
+[
+5.302077340983093,
+139.65972823816017,
+186.66282169339274
+]
+],
+"com_mm": [
+-7.058722638439793,
+131.75235271852347,
+164.36140932389296
+]
+},
+{
+"file": "bodies/L5/402_0.stl",
+"link": "L5",
+"kind": "servo",
+"component": "Main Wheel^STS3215_Servo",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+Main Wheel^STS3215_Servo:1",
+"vol_cm3": 0.7574285886134249,
+"servo_group": "gripper_servo",
+"color_rgb": [
+229,
+234,
+237
+],
+"fusion_occ_index": 402,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.660000000000014,
+158.4116474413111,
+141.57498001264375
+],
+[
+2.54000000000006,
+163.10342243544642,
+160.81901998858876
+]
+],
+"com_mm": [
+-7.060000429381414,
+161.4049995006119,
+151.19052502741673
+]
+},
+{
+"file": "bodies/L5/403_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "pan head cross recess screw_din_DIN EN ISO 7045 - M3 x 4 - Z - 4N",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+pan head cross recess screw_din_DIN EN ISO 7045 - M3 x 4 - Z - 4N:1",
+"vol_cm3": 0.07322328566617718,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 403,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-9.910530374807783,
+158.9791171368537,
+148.30057010714862
+],
+[
+-4.209469625192187,
+165.39001490600256,
+154.0648878453204
+]
+],
+"com_mm": [
+-7.060000000001905,
+162.81993823230195,
+151.17637493631855
+]
+},
+{
+"file": "bodies/L5/404_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "0022035035",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+0022035035:1",
+"vol_cm3": 0.15191721138030195,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+192
+],
+"fusion_occ_index": 404,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-7.057922659018578,
+133.1244432463292,
+162.93199972305572
+],
+[
+2.8420773409817537,
+142.5729732345186,
+167.92575471681414
+]
+],
+"com_mm": [
+-2.2471719783173647,
+136.71241768672138,
+165.2593798871385
+]
+},
+{
+"file": "bodies/L5/405_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "0050375033_??????",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+0050375033_??????:1",
+"vol_cm3": 0.029090582894194167,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 405,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.357922659023874,
+123.49172575837015,
+164.73891572080112
+],
+[
+-8.857922659023105,
+129.9640082502798,
+177.0618027053976
+]
+],
+"com_mm": [
+-9.607922659023401,
+125.24315728191897,
+169.56024198410748
+]
+},
+{
+"file": "bodies/L5/405_1.stl",
+"link": "L5",
+"kind": "hw",
+"component": "0050375033_??????",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+0050375033_??????:1",
+"vol_cm3": 0.2371406483650489,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 405,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-17.05792265902335,
+128.3274832523254,
+163.26398572264438
+],
+[
+-7.157922659023034,
+137.3740332410173,
+168.0537507166578
+]
+],
+"com_mm": [
+-12.107922659010196,
+132.92881558132282,
+165.4676434163449
+]
+},
+{
+"file": "bodies/L5/405_2.stl",
+"link": "L5",
+"kind": "hw",
+"component": "0050375033_??????",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+0050375033_??????:1",
+"vol_cm3": 0.029090582894194156,
+"servo_group": null,
+"color_rgb": [
+255,
+0,
+0
+],
+"fusion_occ_index": 405,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+-12.857922659023874,
+123.49172575837014,
+164.738915720801
+],
+[
+-11.357922659023105,
+129.9640082502798,
+177.06180270539747
+]
+],
+"com_mm": [
+-12.107922659023401,
+125.24315728191897,
+169.56024198410734
+]
+},
+{
+"file": "bodies/L5/405_3.stl",
+"link": "L5",
+"kind": "hw",
+"component": "0050375033_??????",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+0050375033_??????:1",
+"vol_cm3": 0.02909058289419416,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+255
+],
+"fusion_occ_index": 405,
+"fusion_body_index": 3,
+"bbox_mm": [
+[
+-15.357922659023874,
+123.49172575837014,
+164.7389157208008
+],
+[
+-13.857922659023105,
+129.9640082502798,
+177.06180270539733
+]
+],
+"com_mm": [
+-14.607922659023401,
+125.24315728191895,
+169.5602419841072
+]
+},
+{
+"file": "bodies/L5/406_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "0022035035",
+"path": "RB9.01.062.000 Gripper:2+STS3215_Servo_??? ???? 1 ????:1+0022035035:2",
+"vol_cm3": 0.15191721138030195,
+"servo_group": null,
+"color_rgb": [
+255,
+255,
+192
+],
+"fusion_occ_index": 406,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-16.957922659023364,
+133.12444324632924,
+162.9319997230594
+],
+[
+-7.05792265902303,
+142.5729732345186,
+167.92575471681778
+]
+],
+"com_mm": [
+-12.147171978322149,
+136.7124176867214,
+165.25937988714216
+]
+},
+{
+"file": "bodies/L5/408_0.stl",
+"link": "L5",
+"kind": "camera",
+"component": "GC2093 2MP USB Camera Module_IMX335 5MP USB Camera",
+"path": "RB9.01.062.000 Gripper:2+GC2093 2MP USB Camera Module_IMX335 5MP USB Camera:1",
+"vol_cm3": 0.04500000000000001,
+"servo_group": null,
+"color_rgb": [
+254,
+222,
+194
+],
+"fusion_occ_index": 408,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-8.057922659020084,
+137.24656260166935,
+201.8883659131626
+],
+[
+1.9420773409802394,
+140.3964033434167,
+206.27142062303645
+]
+],
+"com_mm": [
+-3.057922659019922,
+138.821482972543,
+204.07989326809954
+]
+},
+{
+"file": "bodies/L5/408_1.stl",
+"link": "L5",
+"kind": "camera",
+"component": "GC2093 2MP USB Camera Module_IMX335 5MP USB Camera",
+"path": "RB9.01.062.000 Gripper:2+GC2093 2MP USB Camera Module_IMX335 5MP USB Camera:1",
+"vol_cm3": 5.71102937206864,
+"servo_group": null,
+"color_rgb": [
+112,
+121,
+128
+],
+"fusion_occ_index": 408,
+"fusion_body_index": 1,
+"bbox_mm": [
+[
+-26.057922659022054,
+136.58163894290107,
+186.589538273796
+],
+[
+11.942077340981125,
+177.4343311081299,
+232.02273946349476
+]
+],
+"com_mm": [
+-7.057922843767342,
+152.87901014589096,
+211.74537935739434
+]
+},
+{
+"file": "bodies/L5/408_2.stl",
+"link": "L5",
+"kind": "camera",
+"component": "GC2093 2MP USB Camera Module_IMX335 5MP USB Camera",
+"path": "RB9.01.062.000 Gripper:2+GC2093 2MP USB Camera Module_IMX335 5MP USB Camera:1",
+"vol_cm3": 0.010428975496466947,
+"servo_group": null,
+"color_rgb": [
+202,
+209,
+238
+],
+"fusion_occ_index": 408,
+"fusion_body_index": 2,
+"bbox_mm": [
+[
+0.9420773409790562,
+144.19128272528016,
+214.37260638401455
+],
+[
+3.942077340979291,
+147.0086616376434,
+217.7185055684319
+]
+],
+"com_mm": [
+2.442077340979175,
+145.60975893446619,
+216.0397743372464
+]
+},
+{
+"file": "bodies/L5/408_3.stl",
+"link": "L5",
+"kind": "camera",
+"component": "GC2093 2MP USB Camera Module_IMX335 5MP USB Camera",
+"path": "RB9.01.062.000 Gripper:2+GC2093 2MP USB Camera Module_IMX335 5MP USB Camera:1",
+"vol_cm3": 0.010428975496466951,
+"servo_group": null,
+"color_rgb": [
+202,
+209,
+238
+],
+"fusion_occ_index": 408,
+"fusion_body_index": 3,
+"bbox_mm": [
+[
+-18.057922659020946,
+144.19128272528,
+214.37260638401318
+],
+[
+-15.057922659020708,
+147.0086616376432,
+217.71850556843054
+]
+],
+"com_mm": [
+-16.557922659020825,
+145.609758934466,
+216.03977433724506
+]
+},
+{
+"file": "bodies/L5/409_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "Bearing_MF106 10?6?3",
+"path": "RB9.01.062.000 Gripper:2+Bearing_MF106 10?6?3:1",
+"vol_cm3": 0.13678549990992725,
+"servo_group": null,
+"color_rgb": [
+198,
+198,
+208
+],
+"fusion_occ_index": 409,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-14.52778240755881,
+166.0525796076837,
+125.64499101411783
+],
+[
+0.407782407558801,
+169.2017852518984,
+140.60980903228867
+]
+],
+"com_mm": [
+-7.059999999675259,
+167.7299351820051,
+133.12637244498143
+]
+},
+{
+"file": "bodies/L5/410_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "countersunk flat head cross recess screw_din_DIN EN ISO 7046-1 - M2 x 8 - Z - 8N",
+"path": "RB9.01.062.000 Gripper:2+countersunk flat head cross recess screw_din_DIN EN ISO 7046-1 - M2 x 8 - Z - 8N:1",
+"vol_cm3": 0.0296791629362338,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 410,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+1.2809893188976464,
+155.17873733854057,
+178.26513473621367
+],
+[
+5.099010681102357,
+163.2165175421154,
+182.162965192478
+]
+],
+"com_mm": [
+3.1900000001738626,
+159.7524720313366,
+180.2085012410004
+]
+},
+{
+"file": "bodies/L5/411_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "socket countersunk head screw_din_DIN 7991 - M4 x 8 --- 8N",
+"path": "RB9.01.062.000 Gripper:2+socket countersunk head screw_din_DIN 7991 - M4 x 8 --- 8N:1",
+"vol_cm3": 0.13163805730408368,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 411,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.339909603235583,
+162.37464334032438,
+127.81975442208237
+],
+[
+-1.7800903967644244,
+170.47984152225757,
+138.4590456242941
+]
+],
+"com_mm": [
+-7.059999999656484,
+167.26576803818944,
+133.1310143480567
+]
+},
+{
+"file": "bodies/L5/412_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N",
+"path": "RB9.01.062.000 Gripper:2+hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N:1",
+"vol_cm3": 0.01863306760608133,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 412,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-24.05792265902251,
+146.73240619418553,
+227.47038283110768
+],
+[
+-18.057922659022392,
+151.04658456119643,
+233.255081716878
+]
+],
+"com_mm": [
+-21.057922659036556,
+148.89045092348965,
+230.3621677741569
+]
+},
+{
+"file": "bodies/L5/413_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "socket head cap screw_din_DIN 912 M2 x 8 --- 8N",
+"path": "RB9.01.062.000 Gripper:2+socket head cap screw_din_DIN 912 M2 x 8 --- 8N:1",
+"vol_cm3": 0.04531411568238949,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 413,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-23.20031353331075,
+146.68052312059166,
+224.09304537234848
+],
+[
+-18.91553178473363,
+157.4697351854317,
+232.86851830046203
+]
+],
+"com_mm": [
+-21.05792265890988,
+153.13602531158188,
+227.8540450139663
+]
+},
+{
+"file": "bodies/L5/414_0.stl",
+"link": "L5",
+"kind": "metal",
+"component": "Rod d6_125",
+"path": "RB9.01.062.000 Gripper:2+Rod d6_125:2",
+"vol_cm3": 3.5342917352883667,
+"servo_group": null,
+"color_rgb": [
+229,
+234,
+237
+],
+"fusion_occ_index": 414,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-69.56000000000127,
+173.91166776973176,
+131.29228537329345
+],
+[
+55.43999999999873,
+181.38169706480159,
+138.7623146683633
+]
+],
+"com_mm": [
+-7.060000000001267,
+177.6466824166657,
+135.02730002064825
+]
+},
+{
+"file": "bodies/F2/415_0.stl",
+"link": "F2",
+"kind": "metal",
+"component": "RB9.01.062.030 Gear rack_m0.8",
+"path": "RB9.01.062.000 Gripper:2+RB9.01.062.030 Gear rack_m0.8:2",
+"vol_cm3": 1.4705428319058342,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 415,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-10.0600000000001,
+165.8472824320159,
+155.10129999573587
+],
+[
+50.93999999999997,
+170.44055742627435,
+164.49583248399313
+]
+],
+"com_mm": [
+20.952491167497808,
+168.0270151765128,
+160.92879491553686
+]
+},
+{
+"file": "bodies/L5/416_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "Bearing_MF106 10?6?3",
+"path": "RB9.01.062.000 Gripper:2+Bearing_MF106 10?6?3:2",
+"vol_cm3": 0.13678549990992725,
+"servo_group": null,
+"color_rgb": [
+198,
+198,
+208
+],
+"fusion_occ_index": 416,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-14.52778240755891,
+166.41257960723368,
+161.64319096912013
+],
+[
+0.40778240755866557,
+169.56178525144833,
+176.6080089872909
+]
+],
+"com_mm": [
+-7.060000000324866,
+168.0899351815415,
+169.1245723986253
+]
+},
+{
+"file": "bodies/L5/417_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "countersunk flat head cross recess screw_din_DIN EN ISO 7046-1 - M2 x 8 - Z - 8N",
+"path": "RB9.01.062.000 Gripper:2+countersunk flat head cross recess screw_din_DIN EN ISO 7046-1 - M2 x 8 - Z - 8N:2",
+"vol_cm3": 0.0296791629362338,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 417,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.219010681102354,
+154.97173733879936,
+157.56616976208738
+],
+[
+-15.400989318897647,
+163.00951754237417,
+161.4640002183517
+]
+],
+"com_mm": [
+-17.30999999982614,
+159.54547203159535,
+159.5095362668741
+]
+},
+{
+"file": "bodies/L5/418_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "countersunk flat head cross recess screw_din_DIN EN ISO 7046-1 - M2 x 8 - Z - 8N",
+"path": "RB9.01.062.000 Gripper:2+countersunk flat head cross recess screw_din_DIN EN ISO 7046-1 - M2 x 8 - Z - 8N:3",
+"vol_cm3": 0.0296791629362338,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 418,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-19.21901068110235,
+155.17873733854057,
+178.26513473621367
+],
+[
+-15.400989318897642,
+163.2165175421154,
+182.162965192478
+]
+],
+"com_mm": [
+-17.309999999826136,
+159.7524720313366,
+180.2085012410004
+]
+},
+{
+"file": "bodies/L5/419_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "socket countersunk head screw_din_DIN 7991 - M4 x 8 --- 8N",
+"path": "RB9.01.062.000 Gripper:2+socket countersunk head screw_din_DIN 7991 - M4 x 8 --- 8N:2",
+"vol_cm3": 0.13163805730408368,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 419,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-12.339909603235707,
+162.73464333987434,
+163.81795437708462
+],
+[
+-1.780090396764531,
+170.83984152180756,
+174.45724557929637
+]
+],
+"com_mm": [
+-7.06000000034364,
+167.62576803773496,
+169.12921430261656
+]
+},
+{
+"file": "bodies/L5/420_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N",
+"path": "RB9.01.062.000 Gripper:2+hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N:2",
+"vol_cm3": 0.01863306760608133,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 420,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+3.942077340977503,
+146.73240619418576,
+227.47038283110953
+],
+[
+9.942077340977622,
+151.04658456119668,
+233.25508171687986
+]
+],
+"com_mm": [
+6.942077340963456,
+148.89045092348988,
+230.36216777415873
+]
+},
+{
+"file": "bodies/L5/421_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N",
+"path": "RB9.01.062.000 Gripper:2+hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N:3",
+"vol_cm3": 0.01863306760608133,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 421,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+3.942077340979335,
+132.49061909892836,
+203.36288399084506
+],
+[
+9.942077340979454,
+136.8047974659393,
+209.1475828766154
+]
+],
+"com_mm": [
+6.942077340965288,
+134.6486638282325,
+206.25466893389427
+]
+},
+{
+"file": "bodies/L5/422_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N",
+"path": "RB9.01.062.000 Gripper:2+hex nut style 1 gradeab_din_Hexagon Nut ISO 4032 - M2 - D - N:4",
+"vol_cm3": 0.01863306760608133,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 422,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-24.05792265902065,
+132.49061909892808,
+203.36288399084307
+],
+[
+-18.057922659020534,
+136.804797465939,
+209.1475828766134
+]
+],
+"com_mm": [
+-21.057922659034702,
+134.6486638282322,
+206.25466893389228
+]
+},
+{
+"file": "bodies/L5/423_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "socket head cap screw_din_DIN 912 M2 x 8 --- 8N",
+"path": "RB9.01.062.000 Gripper:2+socket head cap screw_din_DIN 912 M2 x 8 --- 8N:2",
+"vol_cm3": 0.04531411568238949,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 423,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+4.799686466689236,
+146.68052312059191,
+224.09304537235042
+],
+[
+9.084468215266357,
+157.46973518543192,
+232.86851830046396
+]
+],
+"com_mm": [
+6.942077341090108,
+153.13602531158207,
+227.85404501396823
+]
+},
+{
+"file": "bodies/L5/424_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "socket head cap screw_din_DIN 912 M2 x 8 --- 8N",
+"path": "RB9.01.062.000 Gripper:2+socket head cap screw_din_DIN 912 M2 x 8 --- 8N:3",
+"vol_cm3": 0.04531411568238949,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 424,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+4.799686466691068,
+132.4387360253345,
+199.9855465320859
+],
+[
+9.084468215268188,
+143.2279480901745,
+208.76101946019944
+]
+],
+"com_mm": [
+6.94207734109194,
+138.8942382163247,
+203.7465461737037
+]
+},
+{
+"file": "bodies/L5/425_0.stl",
+"link": "L5",
+"kind": "hw",
+"component": "socket head cap screw_din_DIN 912 M2 x 8 --- 8N",
+"path": "RB9.01.062.000 Gripper:2+socket head cap screw_din_DIN 912 M2 x 8 --- 8N:4",
+"vol_cm3": 0.04531411568238949,
+"servo_group": null,
+"color_rgb": [
+198,
+193,
+188
+],
+"fusion_occ_index": 425,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-23.200313533308922,
+132.43873602533424,
+199.9855465320839
+],
+[
+-18.9155317847318,
+143.22794809017424,
+208.76101946019745
+]
+],
+"com_mm": [
+-21.05792265890805,
+138.89423821632442,
+203.74654617370172
+]
+},
+{
+"file": "bodies/F1/426_0.stl",
+"link": "F1",
+"kind": "print",
+"component": "Dedo_robusto_1",
+"path": "RB9.01.062.000 Gripper:2+Dedo_robusto_1:1",
+"vol_cm3": 12.923946313283468,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 426,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-65.06,
+165.0773074329784,
+127.35265003042166
+],
+[
+-49.05999999999999,
+245.5333073324084,
+174.15034997192453
+]
+],
+"com_mm": [
+-55.53207290923084,
+189.80656120716446,
+150.26296864876525
+]
+},
+{
+"file": "bodies/F1/427_0.stl",
+"link": "F1",
+"kind": "print",
+"component": "Pad_TPU_azul_1",
+"path": "RB9.01.062.000 Gripper:2+Pad_TPU_azul_1:1",
+"vol_cm3": 1.45995609181762,
+"servo_group": null,
+"color_rgb": [
+20,
+90,
+220
+],
+"fusion_occ_index": 427,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+-52.66,
+214.1398623716502,
+143.86482500978147
+],
+[
+-47.46000000000001,
+244.06837233423957,
+157.16217499315977
+]
+],
+"com_mm": [
+-49.52566939584018,
+228.72908051077204,
+150.51725055742014
+]
+},
+{
+"file": "bodies/F2/428_0.stl",
+"link": "F2",
+"kind": "print",
+"component": "Dedo_robusto_2",
+"path": "RB9.01.062.000 Gripper:2+Dedo_robusto_2:1",
+"vol_cm3": 12.925530035483161,
+"servo_group": null,
+"color_rgb": [
+196,
+53,
+39
+],
+"fusion_occ_index": 428,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+34.93999999999999,
+165.0773074329784,
+127.35265003042166
+],
+[
+50.94,
+245.5333073324084,
+174.15034997192453
+]
+],
+"com_mm": [
+41.411739500864364,
+189.824166026207,
+151.54976688082405
+]
+},
+{
+"file": "bodies/F2/429_0.stl",
+"link": "F2",
+"kind": "print",
+"component": "Pad_TPU_azul_2",
+"path": "RB9.01.062.000 Gripper:2+Pad_TPU_azul_2:1",
+"vol_cm3": 1.45995609181762,
+"servo_group": null,
+"color_rgb": [
+20,
+90,
+220
+],
+"fusion_occ_index": 429,
+"fusion_body_index": 0,
+"bbox_mm": [
+[
+33.34,
+214.1398623716502,
+143.86482500978147
+],
+[
+38.540000000000006,
+244.06837233423957,
+157.16217499315977
+]
+],
+"com_mm": [
+35.40566939584017,
+228.72908051074998,
+150.51725055742037
+]
+}
+]

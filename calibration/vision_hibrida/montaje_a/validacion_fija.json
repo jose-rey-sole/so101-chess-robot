@@ -1,0 +1,32 @@
+{
+  "rey_c5": {
+    "ocupacion": {
+      "c5": "B",
+      "d5": "B"
+    },
+    "ajuste_d5_mm": [
+      3.36,
+      0.48
+    ]
+  },
+  "rey_c4": {
+    "ocupacion": {
+      "c4": "B",
+      "d5": "B"
+    },
+    "ajuste_d5_mm": [
+      2.94,
+      0.81
+    ]
+  },
+  "en_vivo": {
+    "ocupacion": {
+      "c4": "B",
+      "d5": "B"
+    },
+    "ajuste_d5_mm": [
+      2.51,
+      0.53
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+# Fusion tiene TODO el modelo en material "Steel" (por defecto), asi que sus masas NO son reales
+# (el brazo saldria con ~2.3 kg). tools/build_model.py reasigna masas con estas reglas.
+# >>> PESA TUS PIEZAS REALES y ajusta estos valores; luego `python tools/build_model.py` regenera el MJCF. <<<
+print_effective_density_g_cm3: 0.45   # PLA 1.24 g/cm3 x ~36% de relleno efectivo (paredes + infill). AJUSTAR
+finger_density_g_cm3: 0.80            # dedos del gripper (mas macizos)
+tpu_pad_density_g_cm3: 1.00           # pads TPU azul
+servo_mass_g: 55.0                    # STS3215: 55 g (datasheet). Se reparte por volumen dentro de cada servo
+camera_mass_g: 20.0                   # modulo camara USB
+steel_density_g_cm3: 7.85             # tornilleria, varillas, cremalleras, engrane (volumen real de Fusion)
+piece_density_g_cm3: 0.60             # piezas de ajedrez impresas
+
+# Correcciones de asignacion pieza -> eslabon (prefijo del nombre del componente de Fusion -> eslabon).
+# Motor_holder_SO101_Base sujeta el motor del hombro (shoulder_lift) sobre la Rotation_Pitch: gira con shoulder_pan (L1).
+# En el export de Fusion quedo en L0 (base fija) y flotaba en el aire al mover la junta 1 (a 0.05 mm de L1, a 9.7 mm de L0).
+link_overrides:
+  Motor_holder_SO101_Base: L1

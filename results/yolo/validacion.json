@@ -1,0 +1,4383 @@
+{
+ "reports/partidas/20261127_015057/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {
+   "c2": [
+    "B",
+    null
+   ],
+   "a3": [
+    null,
+    "B"
+   ],
+   "b3": [
+    null,
+    "B"
+   ],
+   "c3": [
+    null,
+    "B"
+   ],
+   "d3": [
+    null,
+    "B"
+   ],
+   "e3": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "g3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "b4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "d4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "f4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "h4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "c5": [
+    null,
+    "B"
+   ],
+   "d5": [
+    null,
+    "B"
+   ],
+   "e5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "g5": [
+    null,
+    "B"
+   ],
+   "h5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "b6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "d6": [
+    null,
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "f6": [
+    null,
+    "B"
+   ],
+   "g6": [
+    null,
+    "B"
+   ],
+   "h6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_031524/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {
+   "e4": [
+    "B",
+    null
+   ],
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/02_rev_despues.png": {
+  "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "e4": [
+    "B",
+    null
+   ],
+   "c6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/04_rev_antes.png": {
+  "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2",
+  "ply": 3,
+  "kind": "antes",
+  "discordantes": {
+   "e4": [
+    "B",
+    null
+   ],
+   "c6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/04_rev_despues.png": {
+  "fen": "rnbqkbnr/pp2pppp/2p5/3p4/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3",
+  "ply": 4,
+  "kind": "despues",
+  "discordantes": {
+   "e4": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/06_rev_antes.png": {
+  "fen": "rnbqkbnr/pp2pppp/2p5/3P4/8/2N5/PPPP1PPP/R1BQKBNR b KQkq - 0 3",
+  "ply": 5,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "B",
+    null
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/06_rev_despues.png": {
+  "fen": "rnbqkbnr/pp2pppp/8/3p4/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 4",
+  "ply": 6,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/08_rev_antes.png": {
+  "fen": "rnbqkbnr/pp2pppp/8/3p4/3P4/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 4",
+  "ply": 7,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/08_rev_despues.png": {
+  "fen": "r1bqkbnr/pp2pppp/2n5/3p4/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5",
+  "ply": 8,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/10_rev_antes.png": {
+  "fen": "r1bqkbnr/pp2pppp/2n5/3p4/3P1B2/2N5/PPP2PPP/R2QKBNR b KQkq - 2 5",
+  "ply": 9,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/10_rev_despues.png": {
+  "fen": "r1bqkbnr/1p2pppp/p1n5/3p4/3P1B2/2N5/PPP2PPP/R2QKBNR w KQkq - 0 6",
+  "ply": 10,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "g6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/12_rev_antes.png": {
+  "fen": "r1bqkbnr/1p2pppp/p1n5/3p4/3P1B2/2N2N2/PPP2PPP/R2QKB1R b KQkq - 1 6",
+  "ply": 11,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/12_rev_despues.png": {
+  "fen": "r2qkbnr/1p2pppp/p1n5/3p4/3P1Bb1/2N2N2/PPP2PPP/R2QKB1R w KQkq - 2 7",
+  "ply": 12,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    null,
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/14_rev_antes.png": {
+  "fen": "r2qkbnr/1p2pppp/p1n5/3p4/3P2b1/2N1BN2/PPP2PPP/R2QKB1R b KQkq - 3 7",
+  "ply": 13,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "g6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    null,
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/14_rev_despues.png": {
+  "fen": "2rqkbnr/1p2pppp/p1n5/3p4/3P2b1/2N1BN2/PPP2PPP/R2QKB1R w KQk - 4 8",
+  "ply": 14,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "g6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/16_rev_antes.png": {
+  "fen": "2rqkbnr/1p2pppp/p1n5/3p4/3P2b1/2N1BN1P/PPP2PP1/R2QKB1R b KQk - 0 8",
+  "ply": 15,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "g6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/16_rev_despues.png": {
+  "fen": "2rqkbnr/1p2pppp/p1n5/3p1b2/3P4/2N1BN1P/PPP2PP1/R2QKB1R w KQk - 1 9",
+  "ply": 16,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "g6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/18_rev_antes.png": {
+  "fen": "2rqkbnr/1p2pppp/p1n5/3p1b2/3P2P1/2N1BN1P/PPP2P2/R2QKB1R b KQk - 0 9",
+  "ply": 17,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "g4": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/18_rev_despues.png": {
+  "fen": "2rqkbnr/1p2pppp/p1n3b1/3p4/3P2P1/2N1BN1P/PPP2P2/R2QKB1R w KQk - 1 10",
+  "ply": 18,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "g4": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/20_rev_antes.png": {
+  "fen": "2rqkbnr/1p2pppp/p1n3b1/3p4/3P2PP/2N1BN2/PPP2P2/R2QKB1R b KQk - 0 10",
+  "ply": 19,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "g4": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/20_rev_despues.png": {
+  "fen": "2rqkbnr/1p2ppp1/p1n3b1/3p3p/3P2PP/2N1BN2/PPP2P2/R2QKB1R w KQk - 0 11",
+  "ply": 20,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "g4": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/22_rev_antes.png": {
+  "fen": "2rqkbnr/1p2ppp1/p1n3b1/3p2Pp/3P3P/2N1BN2/PPP2P2/R2QKB1R b KQk - 0 11",
+  "ply": 21,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/22_rev_despues.png": {
+  "fen": "2rqkbnr/1p3pp1/p1n1p1b1/3p2Pp/3P3P/2N1BN2/PPP2P2/R2QKB1R w KQk - 0 12",
+  "ply": 22,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    "B",
+    null
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/24_rev_antes.png": {
+  "fen": "2rqkbnr/1p3pp1/p1n1p1b1/3pN1Pp/3P3P/2N1B3/PPP2P2/R2QKB1R b KQk - 1 12",
+  "ply": 23,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/24_rev_despues.png": {
+  "fen": "2rqkbnr/1p3pp1/p3p1b1/3pn1Pp/3P3P/2N1B3/PPP2P2/R2QKB1R w KQk - 0 13",
+  "ply": 24,
+  "kind": "despues",
+  "discordantes": {
+   "e4": [
+    null,
+    "B"
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/26_rev_antes.png": {
+  "fen": "2rqkbnr/1p3pp1/p3p1b1/3pP1Pp/7P/2N1B3/PPP2P2/R2QKB1R b KQk - 0 13",
+  "ply": 25,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/26_rev_despues.png": {
+  "fen": "2rqkb1r/1p2npp1/p3p1b1/3pP1Pp/7P/2N1B3/PPP2P2/R2QKB1R w KQk - 1 14",
+  "ply": 26,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/28_rev_antes.png": {
+  "fen": "2rqkb1r/1p2npp1/p3p1b1/3pP1Pp/7P/2N5/PPPB1P2/R2QKB1R b KQk - 2 14",
+  "ply": 27,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/28_rev_despues.png": {
+  "fen": "2rqkb1r/1p2npp1/p3p1b1/4P1Pp/3p3P/2N5/PPPB1P2/R2QKB1R w KQk - 0 15",
+  "ply": 28,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/30_rev_antes.png": {
+  "fen": "2rqkb1r/1p2npp1/p3p1b1/4P1Pp/3p3P/8/PPPB1P2/RN1QKB1R b KQk - 1 15",
+  "ply": 29,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/30_rev_despues.png": {
+  "fen": "2r1kb1r/1p2npp1/p3p1b1/3qP1Pp/3p3P/8/PPPB1P2/RN1QKB1R w KQk - 2 16",
+  "ply": 30,
+  "kind": "despues",
+  "discordantes": {
+   "c4": [
+    null,
+    "B"
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/32_rev_antes.png": {
+  "fen": "2r1kb1r/1p2npp1/p3p1b1/3qP1Pp/3p1P1P/8/PPPB4/RN1QKB1R b KQk - 0 16",
+  "ply": 31,
+  "kind": "antes",
+  "discordantes": {
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_071453/32_rev_despues.png": {
+  "fen": "2r1kb1r/1p2npp1/p3p1b1/4P1Pp/3p1P1P/8/PPPB4/RN1QKB1q w Qk - 0 17",
+  "ply": 32,
+  "kind": "despues",
+  "discordantes": {
+   "h1": [
+    "N",
+    "B"
+   ],
+   "d5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_081600/34_rev_antes.png": {
+  "fen": "2r1kb1r/1p2npp1/p3p1b1/4P1Pp/1B1p1P1P/8/PPP5/RN1QKB1q b Qk - 1 17",
+  "ply": 33,
+  "kind": "antes",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "g1": [
+    null,
+    "B"
+   ],
+   "d2": [
+    null,
+    "B"
+   ],
+   "e2": [
+    null,
+    "B"
+   ],
+   "f2": [
+    null,
+    "B"
+   ],
+   "g2": [
+    null,
+    "B"
+   ],
+   "h2": [
+    null,
+    "B"
+   ],
+   "a3": [
+    null,
+    "B"
+   ],
+   "b3": [
+    null,
+    "B"
+   ],
+   "c3": [
+    null,
+    "B"
+   ],
+   "d3": [
+    null,
+    "B"
+   ],
+   "e3": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "g3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "c5": [
+    null,
+    "B"
+   ],
+   "d5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "b6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "d6": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f6": [
+    null,
+    "B"
+   ],
+   "h6": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "c7": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "a8": [
+    null,
+    "B"
+   ],
+   "b8": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    null,
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_081600/34_rev_despues.png": {
+  "fen": "2r1kb1r/1p3pp1/p3p1b1/3nP1Pp/1B1p1P1P/8/PPP5/RN1QKB1q w Qk - 2 18",
+  "ply": 34,
+  "kind": "despues",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "g1": [
+    null,
+    "B"
+   ],
+   "d2": [
+    null,
+    "B"
+   ],
+   "e2": [
+    null,
+    "B"
+   ],
+   "f2": [
+    null,
+    "B"
+   ],
+   "g2": [
+    null,
+    "B"
+   ],
+   "h2": [
+    null,
+    "B"
+   ],
+   "a3": [
+    null,
+    "B"
+   ],
+   "b3": [
+    null,
+    "B"
+   ],
+   "c3": [
+    null,
+    "B"
+   ],
+   "d3": [
+    null,
+    "B"
+   ],
+   "e3": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "g3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "c5": [
+    null,
+    "B"
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "b6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "d6": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f6": [
+    null,
+    "B"
+   ],
+   "h6": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "c7": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "a8": [
+    null,
+    "B"
+   ],
+   "b8": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    null,
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_081600/36_rev_antes.png": {
+  "fen": "2r1kB1r/1p3pp1/p3p1b1/3nP1Pp/3p1P1P/8/PPP5/RN1QKB1q b Qk - 0 18",
+  "ply": 35,
+  "kind": "antes",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "g1": [
+    null,
+    "B"
+   ],
+   "d2": [
+    null,
+    "B"
+   ],
+   "e2": [
+    null,
+    "B"
+   ],
+   "f2": [
+    null,
+    "B"
+   ],
+   "g2": [
+    null,
+    "B"
+   ],
+   "h2": [
+    null,
+    "B"
+   ],
+   "a3": [
+    null,
+    "B"
+   ],
+   "b3": [
+    null,
+    "B"
+   ],
+   "c3": [
+    null,
+    "B"
+   ],
+   "d3": [
+    null,
+    "B"
+   ],
+   "e3": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "g3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "b4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "c5": [
+    null,
+    "B"
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "b6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "d6": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f6": [
+    null,
+    "B"
+   ],
+   "h6": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "c7": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "g7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "a8": [
+    null,
+    "B"
+   ],
+   "b8": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    null,
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_081600/36_rev_despues.png": {
+  "fen": "2r1kB1r/1p3pp1/p3p1b1/3nP1Pp/3p1P1q/8/PPP5/RN1QKB2 w Qk - 0 19",
+  "ply": 36,
+  "kind": "despues",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "g1": [
+    null,
+    "B"
+   ],
+   "h1": [
+    null,
+    "B"
+   ],
+   "d2": [
+    null,
+    "B"
+   ],
+   "e2": [
+    null,
+    "B"
+   ],
+   "f2": [
+    null,
+    "B"
+   ],
+   "g2": [
+    null,
+    "B"
+   ],
+   "h2": [
+    null,
+    "B"
+   ],
+   "a3": [
+    null,
+    "B"
+   ],
+   "b3": [
+    null,
+    "B"
+   ],
+   "c3": [
+    null,
+    "B"
+   ],
+   "d3": [
+    null,
+    "B"
+   ],
+   "e3": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "g3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "b4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "c5": [
+    null,
+    "B"
+   ],
+   "d5": [
+    "N",
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    "N",
+    "B"
+   ],
+   "b6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "d6": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f6": [
+    null,
+    "B"
+   ],
+   "h6": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "c7": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "g7": [
+    "N",
+    "B"
+   ],
+   "h7": [
+    null,
+    "B"
+   ],
+   "a8": [
+    null,
+    "B"
+   ],
+   "b8": [
+    null,
+    "B"
+   ],
+   "c8": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    null,
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "g8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/02_rev_despues.png": {
+  "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/04_rev_antes.png": {
+  "fen": "rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+  "ply": 3,
+  "kind": "antes",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/04_rev_despues.png": {
+  "fen": "rnbqkbnr/pp1p1ppp/2p1p3/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+  "ply": 4,
+  "kind": "despues",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/06_rev_antes.png": {
+  "fen": "rnbqkbnr/pp1p1ppp/2p1p3/8/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 3",
+  "ply": 5,
+  "kind": "antes",
+  "discordantes": {
+   "d7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/06_rev_despues.png": {
+  "fen": "rnbqkbnr/pp3ppp/2p1p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+  "ply": 6,
+  "kind": "despues",
+  "discordantes": {
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/08_rev_antes.png": {
+  "fen": "rnbqkbnr/pp3ppp/2p1p3/3pP3/3P4/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 4",
+  "ply": 7,
+  "kind": "antes",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/08_rev_despues.png": {
+  "fen": "rnbqkbnr/pp3ppp/4p3/2ppP3/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 5",
+  "ply": 8,
+  "kind": "despues",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/10_rev_antes.png": {
+  "fen": "rnbqkbnr/pp3ppp/4p3/2PpP3/8/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 5",
+  "ply": 9,
+  "kind": "antes",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/10_rev_despues.png": {
+  "fen": "rn1qkbnr/pp1b1ppp/4p3/2PpP3/8/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 6",
+  "ply": 10,
+  "kind": "despues",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/12_rev_antes.png": {
+  "fen": "rn1qkbnr/pp1b1ppp/4p3/1BPpP3/8/2N5/PPP2PPP/R1BQK1NR b KQkq - 2 6",
+  "ply": 11,
+  "kind": "antes",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/12_rev_despues.png": {
+  "fen": "rn1qkbnr/pp3ppp/4p3/1bPpP3/8/2N5/PPP2PPP/R1BQK1NR w KQkq - 0 7",
+  "ply": 12,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/14_rev_antes.png": {
+  "fen": "rn1qkbnr/pp3ppp/4p3/1NPpP3/8/8/PPP2PPP/R1BQK1NR b KQkq - 0 7",
+  "ply": 13,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/14_rev_despues.png": {
+  "fen": "rn2kbnr/pp3ppp/4p3/qNPpP3/8/8/PPP2PPP/R1BQK1NR w KQkq - 1 8",
+  "ply": 14,
+  "kind": "despues",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/16_rev_antes.png": {
+  "fen": "rn2kbnr/pp3ppp/4p3/q1PpP3/8/2N5/PPP2PPP/R1BQK1NR b KQkq - 2 8",
+  "ply": 15,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/16_rev_despues.png": {
+  "fen": "r3kbnr/pp3ppp/2n1p3/q1PpP3/8/2N5/PPP2PPP/R1BQK1NR w KQkq - 3 9",
+  "ply": 16,
+  "kind": "despues",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/18_rev_antes.png": {
+  "fen": "r3kbnr/pp3ppp/2n1p3/q1PpP3/8/2N2N2/PPP2PPP/R1BQK2R b KQkq - 4 9",
+  "ply": 17,
+  "kind": "antes",
+  "discordantes": {
+   "d5": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/18_rev_despues.png": {
+  "fen": "r3kbnr/pp3ppp/2n1p3/q1P1P3/3p4/2N2N2/PPP2PPP/R1BQK2R w KQkq - 0 10",
+  "ply": 18,
+  "kind": "despues",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/20_rev_antes.png": {
+  "fen": "r3kbnr/pp3ppp/2n1p3/q1P1P3/3N4/2N5/PPP2PPP/R1BQK2R b KQkq - 0 10",
+  "ply": 19,
+  "kind": "antes",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/20_rev_despues.png": {
+  "fen": "3rkbnr/pp3ppp/2n1p3/q1P1P3/3N4/2N5/PPP2PPP/R1BQK2R w KQk - 1 11",
+  "ply": 20,
+  "kind": "despues",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/22_rev_antes.png": {
+  "fen": "3rkbnr/pp3ppp/2n1p3/q1P1P3/3N4/2N1B3/PPP2PPP/R2QK2R b KQk - 2 11",
+  "ply": 21,
+  "kind": "antes",
+  "discordantes": {
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/22_rev_despues.png": {
+  "fen": "3rkb1r/pp2nppp/2n1p3/q1P1P3/3N4/2N1B3/PPP2PPP/R2QK2R w KQk - 3 12",
+  "ply": 22,
+  "kind": "despues",
+  "discordantes": {
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    null
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/24_rev_antes.png": {
+  "fen": "3rkb1r/pp2nppp/2n1p3/q1P1P3/3N4/2N1B3/PPP2PPP/R2Q1RK1 b k - 4 12",
+  "ply": 23,
+  "kind": "antes",
+  "discordantes": {
+   "e4": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/24_rev_despues.png": {
+  "fen": "3rkb1r/pp2nppp/4p3/q1P1P3/3n4/2N1B3/PPP2PPP/R2Q1RK1 w k - 0 13",
+  "ply": 24,
+  "kind": "despues",
+  "discordantes": {
+   "g4": [
+    null,
+    "B"
+   ],
+   "h5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/26_rev_antes.png": {
+  "fen": "3rkb1r/pp2nppp/4p3/q1P1P3/3B4/2N5/PPP2PPP/R2Q1RK1 b k - 0 13",
+  "ply": 25,
+  "kind": "antes",
+  "discordantes": {
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "d5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/26_rev_despues.png": {
+  "fen": "3rkb1r/pp3ppp/2n1p3/q1P1P3/3B4/2N5/PPP2PPP/R2Q1RK1 w k - 1 14",
+  "ply": 26,
+  "kind": "despues",
+  "discordantes": {
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/28_rev_antes.png": {
+  "fen": "3rkb1r/pp3ppp/2n1p3/q1P1P3/3B1P2/2N5/PPP3PP/R2Q1RK1 b k - 0 14",
+  "ply": 27,
+  "kind": "antes",
+  "discordantes": {
+   "h1": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "h5": [
+    null,
+    "B"
+   ],
+   "c6": [
+    "N",
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/28_rev_despues.png": {
+  "fen": "3rkb1r/pp3ppp/4p3/q1P1P3/3n1P2/2N5/PPP3PP/R2Q1RK1 w k - 0 15",
+  "ply": 28,
+  "kind": "despues",
+  "discordantes": {
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/30_rev_antes.png": {
+  "fen": "3rkb1r/pp3ppp/4p3/q1P1P3/3n1P2/2N5/PPP3PP/R1Q2RK1 b k - 1 15",
+  "ply": 29,
+  "kind": "antes",
+  "discordantes": {
+   "h1": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/30_rev_despues.png": {
+  "fen": "3rk2r/pp3ppp/4p3/q1b1P3/3n1P2/2N5/PPP3PP/R1Q2RK1 w k - 0 16",
+  "ply": 30,
+  "kind": "despues",
+  "discordantes": {
+   "h1": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "c5": [
+    "N",
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "f8": [
+    null,
+    "N"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/32_rev_antes.png": {
+  "fen": "3rk2r/pp3ppp/4p3/q1b1P3/3nNP2/8/PPP3PP/R1Q2RK1 b k - 1 16",
+  "ply": 31,
+  "kind": "antes",
+  "discordantes": {
+   "h1": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "c5": [
+    "N",
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/32_rev_despues.png": {
+  "fen": "3rk2r/pp2bppp/4p3/q3P3/3nNP2/8/PPP3PP/R1Q2RK1 w k - 2 17",
+  "ply": 32,
+  "kind": "despues",
+  "discordantes": {
+   "h1": [
+    null,
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/34_rev_antes.png": {
+  "fen": "3rk2r/pp2bppp/4p3/q3P1N1/3n1P2/8/PPP3PP/R1Q2RK1 b k - 3 17",
+  "ply": 33,
+  "kind": "antes",
+  "discordantes": {
+   "h1": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/34_rev_despues.png": {
+  "fen": "3rk2r/pp2bppp/4p3/q3P1N1/5P2/8/PPP1n1PP/R1Q2RK1 w k - 4 18",
+  "ply": 34,
+  "kind": "despues",
+  "discordantes": {
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/36_rev_antes.png": {
+  "fen": "3rk2r/pp2bppp/4p3/q3P1N1/5P2/8/PPP1n1PP/R1Q2R1K b k - 5 18",
+  "ply": 35,
+  "kind": "antes",
+  "discordantes": {
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/36_rev_despues.png": {
+  "fen": "3rk2r/pp2bppp/4p3/q3P1N1/5P2/8/PPP3PP/R1n2R1K w k - 0 19",
+  "ply": 36,
+  "kind": "despues",
+  "discordantes": {
+   "f3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/38_rev_antes.png": {
+  "fen": "3rk2r/pp2bppp/4p3/q3P1N1/5P2/8/PPP3PP/2R2R1K b k - 0 19",
+  "ply": 37,
+  "kind": "antes",
+  "discordantes": {
+   "f3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/38_rev_despues.png": {
+  "fen": "3rk2r/pp2bppp/4p3/4P1N1/5P2/8/qPP3PP/2R2R1K w k - 0 20",
+  "ply": 38,
+  "kind": "despues",
+  "discordantes": {
+   "a2": [
+    "N",
+    "B"
+   ],
+   "f3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "N"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/40_rev_antes.png": {
+  "fen": "3rk2r/pp2bNpp/4p3/4P3/5P2/8/qPP3PP/2R2R1K b k - 0 20",
+  "ply": 39,
+  "kind": "antes",
+  "discordantes": {
+   "h3": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "e8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/40_rev_despues.png": {
+  "fen": "3r3r/pp2bkpp/4p3/4P3/5P2/8/qPP3PP/2R2R1K w - - 0 21",
+  "ply": 40,
+  "kind": "despues",
+  "discordantes": {
+   "h3": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    null
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/42_rev_antes.png": {
+  "fen": "3r3r/pp2bkpp/4p3/4P3/5P2/8/qPP3PP/R4R1K b - - 1 21",
+  "ply": 41,
+  "kind": "antes",
+  "discordantes": {
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    null,
+    "B"
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "d8": [
+    "N",
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_085834/42_rev_despues.png": {
+  "fen": "3r3r/pp2bkpp/4p3/4P3/2q2P2/8/1PP3PP/R4R1K w - - 2 22",
+  "ply": 42,
+  "kind": "despues",
+  "discordantes": {
+   "a2": [
+    null,
+    "B"
+   ],
+   "a3": [
+    null,
+    "B"
+   ],
+   "b3": [
+    null,
+    "B"
+   ],
+   "h3": [
+    null,
+    "B"
+   ],
+   "a4": [
+    null,
+    "B"
+   ],
+   "b4": [
+    null,
+    "B"
+   ],
+   "c4": [
+    "N",
+    null
+   ],
+   "e4": [
+    null,
+    "B"
+   ],
+   "g4": [
+    null,
+    "B"
+   ],
+   "a5": [
+    null,
+    "B"
+   ],
+   "b5": [
+    null,
+    "B"
+   ],
+   "c5": [
+    null,
+    "B"
+   ],
+   "f5": [
+    null,
+    "B"
+   ],
+   "b6": [
+    null,
+    "B"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "e6": [
+    "N",
+    "B"
+   ],
+   "a7": [
+    "N",
+    "B"
+   ],
+   "b7": [
+    "N",
+    "B"
+   ],
+   "c7": [
+    null,
+    "B"
+   ],
+   "d7": [
+    null,
+    "B"
+   ],
+   "e7": [
+    "N",
+    "B"
+   ],
+   "f7": [
+    "N",
+    "B"
+   ],
+   "a8": [
+    null,
+    "B"
+   ],
+   "b8": [
+    null,
+    "B"
+   ],
+   "c8": [
+    null,
+    "B"
+   ],
+   "h8": [
+    "N",
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_122630/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {}
+ },
+ "reports/partidas/20261127_122630/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {
+   "e2": [
+    null,
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_122630/02_rev_despues.png": {
+  "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "c5": [
+    "N",
+    null
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "c7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_124655/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {}
+ },
+ "reports/partidas/20261127_124655/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {}
+ },
+ "reports/partidas/20261127_124655/02_rev_despues.png": {
+  "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "e7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_125254/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {}
+ },
+ "reports/partidas/20261127_125254/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {
+   "h6": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_125254/02_rev_despues.png": {
+  "fen": "rnbqkbnr/1ppppppp/p7/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "a7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_125254/04_rev_antes.png": {
+  "fen": "rnbqkbnr/1ppppppp/p6B/8/3P4/8/PPP1PPPP/RN1QKBNR b KQkq - 1 2",
+  "ply": 3,
+  "kind": "antes",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_125254/04_rev_despues.png": {
+  "fen": "rnbqkbnr/1ppppp1p/p6p/8/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3",
+  "ply": 4,
+  "kind": "despues",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "N"
+   ],
+   "g7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_125254/06_rev_antes.png": {
+  "fen": "rnbqkbnr/1ppppp1p/p6p/8/3P4/P7/1PP1PPPP/RN1QKBNR b KQkq - 0 3",
+  "ply": 5,
+  "kind": "antes",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "a2": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_125254/06_rev_despues.png": {
+  "fen": "rnbqkbnr/1pp1pp1p/p2p3p/8/3P4/P7/1PP1PPPP/RN1QKBNR w KQkq - 0 4",
+  "ply": 6,
+  "kind": "despues",
+  "discordantes": {
+   "c1": [
+    null,
+    "B"
+   ],
+   "a2": [
+    null,
+    "B"
+   ],
+   "d2": [
+    null,
+    "B"
+   ],
+   "a7": [
+    null,
+    "N"
+   ],
+   "d7": [
+    null,
+    "N"
+   ],
+   "g7": [
+    null,
+    "N"
+   ]
+  }
+ },
+ "reports/partidas/20261127_141902/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {}
+ },
+ "reports/partidas/20261127_141902/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/P7/1PPPPPPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {
+   "a2": [
+    null,
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_141902/02_rev_despues.png": {
+  "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/P7/1PPPPPPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "a2": [
+    null,
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_150629/posicion_inicial.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "ply": 0,
+  "kind": "inicial",
+  "discordantes": {}
+ },
+ "reports/partidas/20261127_150629/02_rev_antes.png": {
+  "fen": "rnbqkbnr/pppppppp/8/8/1P6/8/P1PPPPPP/RNBQKBNR b KQkq - 0 1",
+  "ply": 1,
+  "kind": "antes",
+  "discordantes": {
+   "b5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "b6": [
+    null,
+    "N"
+   ],
+   "c6": [
+    null,
+    "B"
+   ]
+  }
+ },
+ "reports/partidas/20261127_150629/02_rev_despues.png": {
+  "fen": "rnbqkbnr/ppp1pppp/8/3p4/1P6/8/P1PPPPPP/RNBQKBNR w KQkq - 0 2",
+  "ply": 2,
+  "kind": "despues",
+  "discordantes": {
+   "b5": [
+    null,
+    "B"
+   ],
+   "a6": [
+    null,
+    "B"
+   ],
+   "b6": [
+    null,
+    "N"
+   ],
+   "c6": [
+    null,
+    "B"
+   ],
+   "d6": [
+    null,
+    "N"
+   ],
+   "d7": [
+    null,
+    "N"
+   ]
+  }
+ }
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Cherry_Bot · Ajedrez</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cherry.css">
+</head>
+<body>
+<div id="stage"><div id="app">
+  <nav aria-label="Vista">
+    <button class="nav-link logo" data-v="partida"><span>SO-101 · Ajedrez</span></button>
+    <button class="nav-link tab" data-v="partida">Partida</button>
+    <button class="nav-link tab" data-v="tecnico">Técnico</button>
+    <button class="nav-link tab" data-v="motores">Motores</button>
+    <button class="nav-link tab" data-v="historial">Historial</button>
+    <span class="sp"></span><div id="conn"></div><div id="badge"></div>
+  </nav>
+  <section id="v-partida" class="view">
+    <div class="c1"><div id="pl-robot"></div><div id="board"></div><div id="pl-human"></div></div>
+    <div class="c2">
+      <div class="panel"><div class="lbl">Gemelo digital</div><div id="twin"></div></div>
+      <div class="cams">
+        <div class="panel"><div class="lbl">Cámara fija</div><div id="camf"></div></div>
+        <div class="panel"><div class="lbl">Cámara de muñeca</div><div id="camw"></div></div>
+      </div>
+    </div>
+    <div class="c3">
+      <div id="estado" class="panel"></div><div id="jug" class="panel"></div>
+      <div id="nivel-partida" class="panel jugada-datos"></div><div id="botones"></div>
+    </div>
+  </section>
+  <section id="v-tecnico" class="view"></section>
+  <section id="v-motores" class="view"></section>
+  <section id="v-historial" class="view"></section>
+  <section id="v-nueva" class="view">
+    <form class="nueva panel" id="form-partida">
+      <div class="portada">
+        <div class="marco"><img src="cherry_bot.svg" alt=""></div>
+        <div><h1 id="inicio-titulo"></h1><p id="inicio-descripcion"></p></div>
+      </div>
+      <span class="lbl">Modo de juego</span>
+      <div class="modos">
+        <button type="button" class="modo on" data-modo="stockfish">Contra Cherry_Bot<small>Tú contra el robot</small></button>
+        <button type="button" class="modo" data-modo="dos">Dos personas<small>Una mueve con el robot</small></button>
+      </div>
+      <label class="lbl" for="nombre" id="nombre-label">Tu nombre</label>
+      <input id="nombre" type="text" maxlength="24" autocomplete="off">
+      <div id="campo-nombre2" hidden>
+        <label class="lbl" for="nombre2">Jugador de la pantalla (negras)</label>
+        <input id="nombre2" type="text" maxlength="24" autocomplete="off">
+      </div>
+      <div id="campo-nivel">
+        <label class="lbl" for="nivel2" id="nivel-label">Nivel de Cherry_Bot</label>
+        <div class="elo"><input id="nivel2" type="range" min="1" max="20" value="10"><b id="nivv2">10</b></div>
+        <div class="escala"><span>Principiante</span><span>Intermedio</span><span>Experto</span></div>
+      </div>
+      <div class="colores"><img src="piezas/wK.svg" alt=""><span id="inicio-blancas"></span>
+        <img src="piezas/bK.svg" alt=""><span id="inicio-negras"></span></div>
+      <p class="muted" id="inicio-aviso" role="status"></p>
+      <button class="btn primary" id="empezar">Empezar partida</button>
+    </form>
+  </section>
+  <div id="modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="dialogo-titulo"></div>
+</div></div>
+<script src="app.js"></script>
+</body>
+</html>

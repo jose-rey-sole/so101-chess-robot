@@ -1,0 +1,8 @@
+{
+ "cols": 15,
+ "rows": 10,
+ "square_m": 0.017,
+ "marker_m": 0.0125,
+ "dict": "DICT_5X5_100",
+ "note": "ChArUco A4 apaisado generado 2026-11-15 por tools/generar_charuco.py (valores NOMINALES: verificar la barra de 100 mm impresa)"
+}

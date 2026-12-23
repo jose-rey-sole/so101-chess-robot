@@ -1,0 +1,6 @@
+== etiquetas: camara fija
+tanda 3 entera       ( 94 fotos), expectativa normal        : red 1.3 mm (9 de cada 10 < 2.5, peor 3.8) | sin vision 1.1 (p90 1.7)
+tanda 3 entera       ( 94 fotos), expectativa mal hasta 6 mm: red 1.2 mm (9 de cada 10 < 2.5, peor 3.6) | sin vision 4.9 (p90 7.1)
+== etiquetas: centro de casilla (iman)
+tanda 3 entera       ( 94 fotos), expectativa normal        : red 0.9 mm (9 de cada 10 < 2.2, peor 4.8) | sin vision 0.0 (p90 0.0)
+tanda 3 entera       ( 94 fotos), expectativa mal hasta 6 mm: red 0.9 mm (9 de cada 10 < 2.3, peor 5.3) | sin vision 4.7 (p90 7.0)

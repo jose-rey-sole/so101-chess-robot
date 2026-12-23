@@ -1,0 +1,164 @@
+<mujoco model="so101_robonine">
+  <!-- GENERADO por tools/build_model.py desde Fusion 360 (Robot_workspace_prueba_gripper).
+       No editar a mano: cambia config/mass_config.yaml o el script y regenera. -->
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" cone="elliptic" impratio="10" noslip_iterations="3"/>
+  <default>
+    <joint damping="0.08" armature="0.02" frictionloss="0.03"/>
+    <position kp="60" kv="2.5"/>
+    <default class="col"><geom contype="2" conaffinity="1" group="3" friction="0.7 0.01 0.001" rgba="0.2 0.8 0.2 0.2"/></default>
+    <default class="pad"><geom contype="2" conaffinity="1" group="3" friction="1.5 0.05 0.01" condim="6" solref="0.004 1" rgba="0.2 0.4 1 0.4"/></default>
+  </default>
+  <asset>
+    <mesh name="base_print" file="base_print.stl"/>
+    <mesh name="base_metal" file="base_metal.stl"/>
+    <mesh name="base_servo" file="base_servo.stl"/>
+    <mesh name="base_col" file="base_col.stl"/>
+    <mesh name="shoulder_print" file="shoulder_print.stl"/>
+    <mesh name="shoulder_servo" file="shoulder_servo.stl"/>
+    <mesh name="shoulder_metal" file="shoulder_metal.stl"/>
+    <mesh name="shoulder_col" file="shoulder_col.stl"/>
+    <mesh name="upper_arm_print" file="upper_arm_print.stl"/>
+    <mesh name="upper_arm_servo" file="upper_arm_servo.stl"/>
+    <mesh name="upper_arm_metal" file="upper_arm_metal.stl"/>
+    <mesh name="upper_arm_col" file="upper_arm_col.stl"/>
+    <mesh name="lower_arm_print" file="lower_arm_print.stl"/>
+    <mesh name="lower_arm_servo" file="lower_arm_servo.stl"/>
+    <mesh name="lower_arm_metal" file="lower_arm_metal.stl"/>
+    <mesh name="lower_arm_col" file="lower_arm_col.stl"/>
+    <mesh name="wrist_print" file="wrist_print.stl"/>
+    <mesh name="wrist_servo" file="wrist_servo.stl"/>
+    <mesh name="wrist_metal" file="wrist_metal.stl"/>
+    <mesh name="wrist_col" file="wrist_col.stl"/>
+    <mesh name="gripper_print" file="gripper_print.stl"/>
+    <mesh name="gripper_metal" file="gripper_metal.stl"/>
+    <mesh name="gripper_servo" file="gripper_servo.stl"/>
+    <mesh name="gripper_col" file="gripper_col.stl"/>
+    <mesh name="pinion_metal" file="pinion_metal.stl"/>
+    <mesh name="jaw_1_metal" file="jaw_1_metal.stl"/>
+    <mesh name="jaw_1_print" file="jaw_1_print.stl"/>
+    <mesh name="jaw_2_metal" file="jaw_2_metal.stl"/>
+    <mesh name="jaw_2_print" file="jaw_2_print.stl"/>
+    <mesh name="jaw_1_pad_col" file="jaw_1_pad_col.stl"/>
+    <mesh name="jaw_2_pad_col" file="jaw_2_pad_col.stl"/>
+    <mesh name="jaw_1_finger_col" file="jaw_1_finger_col.stl"/>
+    <mesh name="jaw_2_finger_col" file="jaw_2_finger_col.stl"/>
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <inertial pos="-0.00116673 -0.035201 0.0406271" mass="0.184596" fullinertia="0.000238734 0.000128845 0.000216637 -2.42877e-07 5.05585e-06 1.19844e-05"/>
+      <geom type="mesh" mesh="base_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="base_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="base_servo" rgba="0.1 0.1 0.1 1" contype="0" conaffinity="0" group="2" mass="0"/>
+      <geom type="mesh" mesh="base_col" class="col" mass="0"/>
+      <body name="shoulder" pos="-4.73151e-18 -8.88178e-18 0.0648">
+        <joint name="shoulder_pan" type="hinge" axis="-3.28692e-32 -1.85037e-17 -1" range="-1.91986 1.91986"/>
+        <inertial pos="-0.000927231 0.031515 0.0234213" mass="0.0925503" fullinertia="8.00818e-05 8.09408e-05 1.96772e-05 2.44725e-08 1.4787e-06 -2.02505e-06"/>
+        <geom type="mesh" mesh="shoulder_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+        <geom type="mesh" mesh="shoulder_servo" rgba="0.1 0.1 0.1 1" contype="0" conaffinity="0" group="2" mass="0"/>
+        <geom type="mesh" mesh="shoulder_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+        <geom type="mesh" mesh="shoulder_col" class="col" mass="0"/>
+        <body name="upper_arm" pos="0.018278 0.030399 0.0542">
+          <joint name="shoulder_lift" type="hinge" axis="-1 -9.99924e-06 8.7262e-08" range="-0.19413 3.29653"/>
+          <inertial pos="-0.0221368 -0.0802539 0.00728716" mass="0.119266" fullinertia="0.000211535 5.08042e-05 0.00022566 4.28366e-06 -6.0381e-07 2.63869e-05"/>
+          <geom type="mesh" mesh="upper_arm_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+          <geom type="mesh" mesh="upper_arm_servo" rgba="0.1 0.1 0.1 1" contype="0" conaffinity="0" group="2" mass="0"/>
+          <geom type="mesh" mesh="upper_arm_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+          <geom type="mesh" mesh="upper_arm_col" class="col" mass="0"/>
+          <body name="lower_arm" pos="1e-06 -0.111999 0.0302">
+            <joint name="elbow_flex" type="hinge" axis="-1 -9.99924e-06 8.7262e-08" range="-3.26667 0.11333"/>
+            <inertial pos="-0.0239782 0.0879934 0.000712434" mass="0.113548" fullinertia="0.000211272 3.37931e-05 0.000232294 -7.7564e-07 -1.80786e-07 -8.11761e-06"/>
+            <geom type="mesh" mesh="lower_arm_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+            <geom type="mesh" mesh="lower_arm_servo" rgba="0.1 0.1 0.1 1" contype="0" conaffinity="0" group="2" mass="0"/>
+            <geom type="mesh" mesh="lower_arm_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+            <geom type="mesh" mesh="lower_arm_col" class="col" mass="0"/>
+            <body name="wrist" pos="-1e-06 0.134988 0.001762">
+              <joint name="wrist_flex" type="hinge" axis="-0.999962 6.68144e-05 0.00872595" range="-1.63397 1.68215"/>
+              <inertial pos="-0.0357971 0.0358184 0.00141558" mass="0.0830672" fullinertia="3.2019e-05 2.8705e-05 5.14572e-05 1.5382e-06 -7.73671e-07 -8.38244e-07"/>
+              <geom type="mesh" mesh="wrist_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+              <geom type="mesh" mesh="wrist_servo" rgba="0.1 0.1 0.1 1" contype="0" conaffinity="0" group="2" mass="0"/>
+              <geom type="mesh" mesh="wrist_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+              <geom type="mesh" mesh="wrist_col" class="col" mass="0"/>
+              <body name="gripper" pos="-0.025338 0.058072 0.000728">
+                <joint name="wrist_roll" type="hinge" axis="2.35814e-18 -0.99995 0.01" range="-2.74715 2.83791"/>
+                <inertial pos="-0.000117213 0.0473277 0.0147228" mass="0.164464" fullinertia="0.000157729 0.000215579 0.000156513 -3.2876e-07 8.58172e-08 2.52739e-05"/>
+                <geom type="mesh" mesh="gripper_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                <geom type="mesh" mesh="gripper_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                <geom type="mesh" mesh="gripper_servo" rgba="0.1 0.1 0.1 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                <geom type="mesh" mesh="gripper_col" class="col" mass="0"/>
+                <site name="tcp" pos="4.44089e-18 0.117644 -0.0011765" xyaxes="-1 0 0 0 0 1" size="0.005" rgba="1 0 0 1"/>
+                <site name="tip" pos="4.44089e-18 0.132608 -0.0011765" xyaxes="-1 0 0 0 0 1" size="0.003" rgba="1 0.5 0 1"/>
+                <camera name="wrist_cam" pos="0.00100208 0.03427 0.0602862" xyaxes="1 0 0 0 0 1" fovy="70" resolution="640 480"/>
+                <body name="pinion" pos="0 0.0555478 -0.000555506">
+                  <joint name="gripper" type="hinge" axis="-2.66982e-17 0.99995 -0.01" range="0 5.55538" ref="5.55538" damping="0.02" armature="0.005" frictionloss="0.001"/>
+                  <inertial pos="4.0201e-10 -0.000596299 5.96311e-06" mass="0.010139" fullinertia="2.63328e-07 4.08714e-07 2.63436e-07 1.0001e-13 7.25419e-12 -1.45299e-09"/>
+                  <geom type="mesh" mesh="pinion_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                </body>
+                <body name="jaw_1" pos="-0.0452279 0.133906 0.00493589">
+                  <joint name="jaw_1_slide" type="slide" axis="-1 0 0" range="0 0.04" ref="0.04" damping="1.0" armature="0.002" frictionloss="0.01"/>
+                  <inertial pos="0.00724695 -0.0639978 -0.0107685" mass="0.0233429" fullinertia="1.11867e-05 8.06663e-06 1.53666e-05 2.45066e-06 1.06596e-06 -1.53792e-06"/>
+                  <geom type="mesh" mesh="jaw_1_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                  <geom type="mesh" mesh="jaw_1_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                  <geom type="mesh" mesh="jaw_1_finger_col" class="col" mass="0"/>
+                  <geom type="mesh" mesh="jaw_1_pad_col" class="pad" mass="0"/>
+                </body>
+                <body name="jaw_2" pos="0.0452279 0.133781 -0.00761289">
+                  <joint name="jaw_2_slide" type="slide" axis="1 0 0" range="0 0.04" ref="0.04" damping="1.0" armature="0.002" frictionloss="0.01"/>
+                  <inertial pos="-0.00724653 -0.0637672 0.012046" mass="0.0233441" fullinertia="1.11896e-05 8.13117e-06 1.53051e-05 -2.42931e-06 1.11481e-06 1.68298e-06"/>
+                  <geom type="mesh" mesh="jaw_2_metal" rgba="0.72 0.72 0.74 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                  <geom type="mesh" mesh="jaw_2_print" rgba="0.77 0.21 0.15 1" contype="0" conaffinity="0" group="2" mass="0"/>
+                  <geom type="mesh" mesh="jaw_2_finger_col" class="col" mass="0"/>
+                  <geom type="mesh" mesh="jaw_2_pad_col" class="pad" mass="0"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="gripper" body2="jaw_1"/><exclude body1="gripper" body2="jaw_2"/>
+    <exclude body1="gripper" body2="pinion"/><exclude body1="jaw_1" body2="jaw_2"/>
+  </contact>
+  <equality>
+    <!-- cremallera-pinon: cada dedo avanza R*theta (R=7.2 mm); ambos abren con +theta -->
+    <joint joint1="jaw_1_slide" joint2="gripper" polycoef="0 0.0072 0 0 0" solref="0.002 1"/>
+    <joint joint1="jaw_2_slide" joint2="gripper" polycoef="0 0.0072 0 0 0" solref="0.002 1"/>
+  </equality>
+  <actuator>
+    <position name="act_shoulder_pan" joint="shoulder_pan" ctrlrange="-1.91986 1.91986" forcerange="-1.9 1.9"/>
+    <position name="act_shoulder_lift" joint="shoulder_lift" ctrlrange="-0.19413 3.29653" forcerange="-1.9 1.9"/>
+    <position name="act_elbow_flex" joint="elbow_flex" ctrlrange="-3.26667 0.11333" forcerange="-1.9 1.9"/>
+    <position name="act_wrist_flex" joint="wrist_flex" ctrlrange="-1.63397 1.68215" forcerange="-1.9 1.9"/>
+    <position name="act_wrist_roll" joint="wrist_roll" ctrlrange="-2.74715 2.83791" forcerange="-1.9 1.9"/>
+    <position name="act_gripper" joint="gripper" ctrlrange="0 5.55538" kp="10" kv="0.3" forcerange="-0.10 0.10"/>
+  </actuator>
+  <sensor>
+    <jointpos name="q_shoulder_pan" joint="shoulder_pan"/>
+    <jointpos name="q_shoulder_lift" joint="shoulder_lift"/>
+    <jointpos name="q_elbow_flex" joint="elbow_flex"/>
+    <jointpos name="q_wrist_flex" joint="wrist_flex"/>
+    <jointpos name="q_wrist_roll" joint="wrist_roll"/>
+    <jointpos name="q_gripper" joint="gripper"/>
+    <jointvel name="dq_shoulder_pan" joint="shoulder_pan"/>
+    <jointvel name="dq_shoulder_lift" joint="shoulder_lift"/>
+    <jointvel name="dq_elbow_flex" joint="elbow_flex"/>
+    <jointvel name="dq_wrist_flex" joint="wrist_flex"/>
+    <jointvel name="dq_wrist_roll" joint="wrist_roll"/>
+    <jointvel name="dq_gripper" joint="gripper"/>
+    <actuatorfrc name="tau_shoulder_pan" actuator="act_shoulder_pan"/>
+    <actuatorfrc name="tau_shoulder_lift" actuator="act_shoulder_lift"/>
+    <actuatorfrc name="tau_elbow_flex" actuator="act_elbow_flex"/>
+    <actuatorfrc name="tau_wrist_flex" actuator="act_wrist_flex"/>
+    <actuatorfrc name="tau_wrist_roll" actuator="act_wrist_roll"/>
+    <actuatorfrc name="tau_gripper" actuator="act_gripper"/>
+    <framepos name="tcp_pos" objtype="site" objname="tcp"/>
+    <framequat name="tcp_quat" objtype="site" objname="tcp"/>
+    <framelinvel name="tcp_vel" objtype="site" objname="tcp"/>
+  </sensor>
+  <keyframe>
+    <key name="fusion_zero" qpos="0 0 0 0 0 5.55538 0.04 0.04" ctrl="0 0 0 0 0 5.55538"/>
+    <key name="ready" qpos="0 1.5708 -1.5708 0 0 5.55538 0.04 0.04" ctrl="0 1.5708 -1.5708 0 0 5.55538"/>
+  </keyframe>
+</mujoco>

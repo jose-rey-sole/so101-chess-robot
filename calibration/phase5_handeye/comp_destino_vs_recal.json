@@ -1,0 +1,1503 @@
+{
+ "bloqueadas": [],
+ "v_ref": {},
+ "nota": "semilla GP + 3 casillas medidas con ChArUco (d4 verificada con peon: error 2.6 mm)",
+ "a1": [
+  -7.38,
+  -9.9
+ ],
+ "a2": [
+  -8.8,
+  -9.2
+ ],
+ "a3": [
+  -10.43,
+  -8.19
+ ],
+ "a4": [
+  -11.95,
+  -7.09
+ ],
+ "a5": [
+  -13.38,
+  -5.88
+ ],
+ "a6": [
+  -14.8,
+  -4.58
+ ],
+ "a7": [
+  -16.23,
+  -3.17
+ ],
+ "a8": [
+  -17.45,
+  -1.77
+ ],
+ "b1": [
+  -7.33,
+  -10.35
+ ],
+ "b2": [
+  -8.85,
+  -9.75
+ ],
+ "b3": [
+  -10.38,
+  -8.94
+ ],
+ "b4": [
+  -11.8,
+  -8.04
+ ],
+ "b5": [
+  -13.23,
+  -7.03
+ ],
+ "b6": [
+  -14.55,
+  -5.93
+ ],
+ "b7": [
+  -15.67,
+  -4.72
+ ],
+ "b8": [
+  -16.8,
+  -3.52
+ ],
+ "c1": [
+  -7.28,
+  -10.5
+ ],
+ "c2": [
+  -8.7,
+  -10.1
+ ],
+ "c3": [
+  -10.13,
+  -9.59
+ ],
+ "c4": [
+  -11.45,
+  -8.89
+ ],
+ "c5": [
+  -12.67,
+  -8.08
+ ],
+ "c6": [
+  -13.8,
+  -7.28
+ ],
+ "c7": [
+  -14.92,
+  -6.27
+ ],
+ "c8": [
+  -15.85,
+  -5.27
+ ],
+ "d1": [
+  -6.93,
+  -10.75
+ ],
+ "d2": [
+  -8.25,
+  -10.44
+ ],
+ "d3": [
+  -9.48,
+  -10.14
+ ],
+ "d4": [
+  -10.7,
+  -9.74
+ ],
+ "d5": [
+  -11.72,
+  -9.23
+ ],
+ "d6": [
+  -12.75,
+  -8.63
+ ],
+ "d7": [
+  -13.57,
+  -7.82
+ ],
+ "d8": [
+  -14.4,
+  -7.12
+ ],
+ "e1": [
+  -6.18,
+  -10.9
+ ],
+ "e2": [
+  -7.4,
+  -10.79
+ ],
+ "e3": [
+  -8.42,
+  -10.69
+ ],
+ "e4": [
+  -9.45,
+  -10.58
+ ],
+ "e5": [
+  -10.27,
+  -10.28
+ ],
+ "e6": [
+  -11.1,
+  -9.88
+ ],
+ "e7": [
+  -11.72,
+  -9.37
+ ],
+ "e8": [
+  -12.35,
+  -8.87
+ ],
+ "f1": [
+  -5.12,
+  -11.25
+ ],
+ "f2": [
+  -6.15,
+  -11.24
+ ],
+ "f3": [
+  -6.97,
+  -11.34
+ ],
+ "f4": [
+  -7.7,
+  -11.33
+ ],
+ "f5": [
+  -8.42,
+  -11.33
+ ],
+ "f6": [
+  -8.95,
+  -11.12
+ ],
+ "f7": [
+  -9.47,
+  -10.92
+ ],
+ "f8": [
+  -10.0,
+  -10.62
+ ],
+ "g1": [
+  -3.67,
+  -11.7
+ ],
+ "g2": [
+  -4.4,
+  -11.79
+ ],
+ "g3": [
+  -5.12,
+  -11.99
+ ],
+ "g4": [
+  -5.65,
+  -12.18
+ ],
+ "g5": [
+  -6.07,
+  -12.38
+ ],
+ "g6": [
+  -6.5,
+  -12.37
+ ],
+ "g7": [
+  -6.92,
+  -12.37
+ ],
+ "g8": [
+  -7.25,
+  -12.16
+ ],
+ "h1": [
+  -1.92,
+  -12.25
+ ],
+ "h2": [
+  -2.45,
+  -12.54
+ ],
+ "h3": [
+  -2.97,
+  -12.84
+ ],
+ "h4": [
+  -3.3,
+  -13.13
+ ],
+ "h5": [
+  -3.52,
+  -13.43
+ ],
+ "h6": [
+  -3.85,
+  -13.62
+ ],
+ "h7": [
+  -4.07,
+  -13.72
+ ],
+ "h8": [
+  -4.4,
+  -13.61
+ ],
+ "historial_d4": [
+  {
+   "t": "2026-11-15",
+   "origen": "ChArUco sin pieza",
+   "usado": [
+    -1.6,
+    0.0
+   ],
+   "nuevo": [
+    -9.3,
+    -8.6
+   ]
+  },
+  {
+   "t": "2026-11-15 13:36:50",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.3,
+    -8.6
+   ],
+   "error_tcp": [
+    1.4,
+    2.2
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -10.7,
+    -10.8
+   ]
+  }
+ ],
+ "historial_a8": [
+  {
+   "t": "2026-11-15",
+   "origen": "ChArUco sin pieza",
+   "usado": [
+    -9.1,
+    14.0
+   ],
+   "nuevo": [
+    -19.1,
+    -1.4
+   ]
+  }
+ ],
+ "historial_h5": [
+  {
+   "t": "2026-11-15",
+   "origen": "ChArUco sin pieza",
+   "usado": [
+    1.5,
+    2.6
+   ],
+   "nuevo": [
+    -1.6,
+    -12.4
+   ]
+  }
+ ],
+ "historial_h8": [
+  {
+   "t": "2026-11-15 13:20:33",
+   "origen": "barrido ChArUco",
+   "usado": [
+    2.5,
+    -2.9
+   ],
+   "error_tcp": [
+    5.0,
+    11.6
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -2.5,
+    -14.5
+   ]
+  },
+  {
+   "t": "2026-11-15 13:29:21",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -2.5,
+    -14.5
+   ],
+   "error_tcp": [
+    -3.7,
+    1.0
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    1.2,
+    -15.5
+   ]
+  }
+ ],
+ "historial_a6": [
+  {
+   "t": "2026-11-15 13:21:08",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -7.6,
+    8.6
+   ],
+   "error_tcp": [
+    7.3,
+    13.4
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -14.9,
+    -4.8
+   ]
+  },
+  {
+   "t": "2026-11-15 13:29:52",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -14.9,
+    -4.8
+   ],
+   "error_tcp": [
+    -0.0,
+    0.0
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -14.9,
+    -4.8
+   ]
+  }
+ ],
+ "historial_g6": [
+  {
+   "t": "2026-11-15 13:21:36",
+   "origen": "barrido ChArUco",
+   "usado": [
+    0.5,
+    0.8
+   ],
+   "error_tcp": [
+    5.3,
+    13.2
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -4.8,
+    -12.4
+   ]
+  },
+  {
+   "t": "2026-11-15 13:30:21",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -4.8,
+    -12.4
+   ],
+   "error_tcp": [
+    1.4,
+    1.9
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -6.2,
+    -14.3
+   ]
+  }
+ ],
+ "historial_a4": [
+  {
+   "t": "2026-11-15 13:22:13",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -4.4,
+    3.7
+   ],
+   "error_tcp": [
+    8.5,
+    12.0
+   ],
+   "inclinacion": 14.0,
+   "nuevo": [
+    -12.9,
+    -8.3
+   ]
+  },
+  {
+   "t": "2026-11-15 13:30:53",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -12.9,
+    -8.3
+   ],
+   "error_tcp": [
+    -0.3,
+    -1.8
+   ],
+   "inclinacion": 12.0,
+   "nuevo": [
+    -12.6,
+    -6.5
+   ]
+  }
+ ],
+ "historial_h4": [
+  {
+   "t": "2026-11-15 13:22:46",
+   "origen": "barrido ChArUco",
+   "usado": [
+    2.4,
+    2.8
+   ],
+   "error_tcp": [
+    3.9,
+    16.6
+   ],
+   "inclinacion": 14.0,
+   "nuevo": [
+    -1.5,
+    -13.8
+   ]
+  },
+  {
+   "t": "2026-11-15 13:35:08",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -1.5,
+    -13.8
+   ],
+   "error_tcp": [
+    0.2,
+    1.8
+   ],
+   "inclinacion": 12.0,
+   "nuevo": [
+    -1.7,
+    -15.6
+   ]
+  }
+ ],
+ "historial_a3": [
+  {
+   "t": "2026-11-15 13:23:22",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -2.4,
+    2.1
+   ],
+   "error_tcp": [
+    8.5,
+    9.7
+   ],
+   "inclinacion": 17.0,
+   "nuevo": [
+    -10.9,
+    -7.6
+   ]
+  },
+  {
+   "t": "2026-11-15 13:35:44",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -10.9,
+    -7.6
+   ],
+   "error_tcp": [
+    1.6,
+    1.3
+   ],
+   "inclinacion": 15.0,
+   "nuevo": [
+    -12.5,
+    -8.9
+   ]
+  }
+ ],
+ "historial_d3": [
+  {
+   "t": "2026-11-15 13:23:56",
+   "origen": "barrido ChArUco",
+   "usado": [
+    0.2,
+    -1.1
+   ],
+   "error_tcp": [
+    9.3,
+    9.1
+   ],
+   "inclinacion": 14.0,
+   "nuevo": [
+    -9.1,
+    -10.2
+   ]
+  },
+  {
+   "t": "2026-11-15 13:36:18",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.1,
+    -10.2
+   ],
+   "error_tcp": [
+    0.5,
+    1.7
+   ],
+   "inclinacion": 13.0,
+   "nuevo": [
+    -9.6,
+    -11.9
+   ]
+  }
+ ],
+ "semilla_modelo": "casillas no medidas = afin + GP sobre 59 medidas (LOO RMS 2.4 mm), 2026-11-15",
+ "historial_b7": [
+  {
+   "t": "2026-11-15 14:01:59",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -15.6,
+    -4.6
+   ],
+   "error_tcp": [
+    1.3,
+    -1.0
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -16.9,
+    -3.6
+   ]
+  }
+ ],
+ "historial_g7": [
+  {
+   "t": "2026-11-15 14:02:26",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -4.1,
+    -13.7
+   ],
+   "error_tcp": [
+    3.3,
+    -0.7
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -7.4,
+    -13.0
+   ]
+  }
+ ],
+ "historial_h7": [
+  {
+   "t": "2026-11-15 14:02:52",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -0.7,
+    -14.9
+   ],
+   "error_tcp": [
+    5.0,
+    -0.1
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -5.7,
+    -14.8
+   ]
+  }
+ ],
+ "historial_a2": [
+  {
+   "t": "2026-11-15 14:03:57",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -10.3,
+    -8.1
+   ],
+   "error_tcp": [
+    -0.9,
+    1.4
+   ],
+   "inclinacion": 18.0,
+   "nuevo": [
+    -9.4,
+    -9.5
+   ]
+  }
+ ],
+ "historial_d2": [
+  {
+   "t": "2026-11-15 14:04:32",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -7.7,
+    -10.3
+   ],
+   "error_tcp": [
+    1.7,
+    0.1
+   ],
+   "inclinacion": 16.0,
+   "nuevo": [
+    -9.4,
+    -10.4
+   ]
+  }
+ ],
+ "historial_g2": [
+  {
+   "t": "2026-11-15 14:05:06",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -3.4,
+    -12.7
+   ],
+   "error_tcp": [
+    -0.2,
+    -1.6
+   ],
+   "inclinacion": 17.0,
+   "nuevo": [
+    -3.2,
+    -11.1
+   ]
+  }
+ ],
+ "historial_h2": [
+  {
+   "t": "2026-11-15 14:05:40",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -1.0,
+    -13.6
+   ],
+   "error_tcp": [
+    1.6,
+    -1.1
+   ],
+   "inclinacion": 19.0,
+   "nuevo": [
+    -2.6,
+    -12.5
+   ]
+  }
+ ],
+ "historial_a1": [
+  {
+   "t": "2026-11-15 14:06:17",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.8,
+    -8.7
+   ],
+   "error_tcp": [
+    -1.9,
+    2.4
+   ],
+   "inclinacion": 22.0,
+   "nuevo": [
+    -7.9,
+    -11.1
+   ]
+  }
+ ],
+ "historial_e1": [
+  {
+   "t": "2026-11-15 14:07:29",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -5.7,
+    -11.5
+   ],
+   "error_tcp": [
+    2.1,
+    -0.5
+   ],
+   "inclinacion": 19.0,
+   "nuevo": [
+    -7.8,
+    -11.0
+   ]
+  }
+ ],
+ "historial_g1": [
+  {
+   "t": "2026-11-15 14:08:04",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -2.4,
+    -13.2
+   ],
+   "error_tcp": [
+    1.7,
+    -3.0
+   ],
+   "inclinacion": 21.0,
+   "nuevo": [
+    -4.1,
+    -10.2
+   ]
+  }
+ ],
+ "historial_h1": [
+  {
+   "t": "2026-11-15 14:33:24",
+   "origen": "pick&place real d8->h1 visto con camara fija",
+   "usado": [
+    -1.6,
+    -11.7
+   ],
+   "error_peon": [
+    -1.6,
+    3.6
+   ],
+   "nuevo": [
+    -0.3,
+    -14.6
+   ]
+  }
+ ],
+ "historial_b8": [
+  {
+   "t": "2026-11-15 14:37:24",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -17.7,
+    -3.1
+   ],
+   "error_tcp": [
+    -0.7,
+    -2.0
+   ],
+   "inclinacion": 6.0,
+   "nuevo": [
+    -17.0,
+    -1.1
+   ]
+  }
+ ],
+ "historial_c8": [
+  {
+   "t": "2026-11-15 14:38:55",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -16.4,
+    -5.0
+   ],
+   "error_tcp": [
+    0.6,
+    1.9
+   ],
+   "inclinacion": 4.0,
+   "nuevo": [
+    -17.0,
+    -6.9
+   ]
+  }
+ ],
+ "historial_a7": [
+  {
+   "t": "2026-11-15 14:45:12",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -17.4,
+    -2.7
+   ],
+   "error_tcp": [
+    -5.2,
+    1.3
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -12.2,
+    -4.0
+   ]
+  }
+ ],
+ "historial_c7": [
+  {
+   "t": "2026-11-15 14:46:06",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -15.6,
+    -6.1
+   ],
+   "error_tcp": [
+    1.4,
+    1.7
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -17.0,
+    -7.8
+   ]
+  }
+ ],
+ "historial_d7": [
+  {
+   "t": "2026-11-15 14:46:58",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -14.1,
+    -8.1
+   ],
+   "error_tcp": [
+    1.2,
+    1.9
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -15.3,
+    -10.0
+   ]
+  }
+ ],
+ "historial_e7": [
+  {
+   "t": "2026-11-15 14:47:49",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -12.0,
+    -10.1
+   ],
+   "error_tcp": [
+    -0.8,
+    1.1
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -11.2,
+    -11.2
+   ]
+  }
+ ],
+ "historial_f7": [
+  {
+   "t": "2026-11-15 14:48:40",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.2,
+    -11.9
+   ],
+   "error_tcp": [
+    0.8,
+    -2.1
+   ],
+   "inclinacion": 8.0,
+   "nuevo": [
+    -10.0,
+    -9.8
+   ]
+  }
+ ],
+ "historial_b6": [
+  {
+   "t": "2026-11-15 14:49:19",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -15.2,
+    -5.6
+   ],
+   "error_tcp": [
+    0.3,
+    -0.5
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -15.5,
+    -5.1
+   ]
+  }
+ ],
+ "historial_c6": [
+  {
+   "t": "2026-11-15 14:49:54",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -14.5,
+    -7.3
+   ],
+   "error_tcp": [
+    -0.4,
+    2.9
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -14.1,
+    -10.2
+   ]
+  }
+ ],
+ "historial_d6": [
+  {
+   "t": "2026-11-15 14:50:27",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -13.3,
+    -9.0
+   ],
+   "error_tcp": [
+    -0.9,
+    -0.5
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -12.4,
+    -8.5
+   ]
+  }
+ ],
+ "historial_e6": [
+  {
+   "t": "2026-11-15 14:50:58",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -11.5,
+    -10.7
+   ],
+   "error_tcp": [
+    0.5,
+    -0.1
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -12.0,
+    -10.6
+   ]
+  }
+ ],
+ "historial_f6": [
+  {
+   "t": "2026-11-15 14:51:30",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -8.9,
+    -12.2
+   ],
+   "error_tcp": [
+    -1.6,
+    -1.5
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -7.3,
+    -10.7
+   ]
+  }
+ ],
+ "historial_h6": [
+  {
+   "t": "2026-11-15 14:52:03",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -2.7,
+    -14.7
+   ],
+   "error_tcp": [
+    -2.6,
+    -1.1
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -0.1,
+    -13.6
+   ]
+  }
+ ],
+ "historial_a5": [
+  {
+   "t": "2026-11-15 14:52:41",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -14.3,
+    -5.7
+   ],
+   "error_tcp": [
+    -0.3,
+    1.7
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -14.0,
+    -7.4
+   ]
+  }
+ ],
+ "historial_b5": [
+  {
+   "t": "2026-11-15 14:53:16",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -13.8,
+    -7.1
+   ],
+   "error_tcp": [
+    -0.1,
+    3.2
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -13.7,
+    -10.3
+   ]
+  }
+ ],
+ "historial_c5": [
+  {
+   "t": "2026-11-15 14:53:52",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -13.2,
+    -8.5
+   ],
+   "error_tcp": [
+    4.8,
+    -2.3
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -18.0,
+    -6.2
+   ]
+  }
+ ],
+ "historial_d5": [
+  {
+   "t": "2026-11-15 14:54:22",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -12.2,
+    -9.9
+   ],
+   "error_tcp": [
+    -1.2,
+    1.7
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -11.0,
+    -11.6
+   ]
+  }
+ ],
+ "historial_f5": [
+  {
+   "t": "2026-11-15 14:55:31",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -8.4,
+    -12.3
+   ],
+   "error_tcp": [
+    -1.4,
+    0.5
+   ],
+   "inclinacion": 9.0,
+   "nuevo": [
+    -7.0,
+    -12.8
+   ]
+  }
+ ],
+ "historial_g5": [
+  {
+   "t": "2026-11-15 14:56:02",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -5.6,
+    -13.4
+   ],
+   "error_tcp": [
+    -0.3,
+    -1.6
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -5.3,
+    -11.8
+   ]
+  }
+ ],
+ "historial_b4": [
+  {
+   "t": "2026-11-15 14:56:41",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -12.2,
+    -8.5
+   ],
+   "error_tcp": [
+    0.3,
+    -0.1
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -12.5,
+    -8.4
+   ]
+  }
+ ],
+ "historial_c4": [
+  {
+   "t": "2026-11-15 14:57:18",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -11.8,
+    -9.6
+   ],
+   "error_tcp": [
+    1.8,
+    0.6
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -13.6,
+    -10.2
+   ]
+  }
+ ],
+ "historial_e4": [
+  {
+   "t": "2026-11-15 14:57:55",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.7,
+    -11.4
+   ],
+   "error_tcp": [
+    -0.0,
+    -1.0
+   ],
+   "inclinacion": 10.0,
+   "nuevo": [
+    -9.7,
+    -10.4
+   ]
+  }
+ ],
+ "historial_f4": [
+  {
+   "t": "2026-11-15 14:58:32",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -7.7,
+    -12.1
+   ],
+   "error_tcp": [
+    -2.2,
+    -1.5
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -5.5,
+    -10.6
+   ]
+  }
+ ],
+ "historial_g4": [
+  {
+   "t": "2026-11-15 14:59:09",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -5.2,
+    -12.9
+   ],
+   "error_tcp": [
+    -0.3,
+    0.0
+   ],
+   "inclinacion": 11.0,
+   "nuevo": [
+    -4.9,
+    -12.9
+   ]
+  }
+ ],
+ "historial_b3": [
+  {
+   "t": "2026-11-15 14:59:49",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -10.8,
+    -9.6
+   ],
+   "error_tcp": [
+    1.4,
+    1.0
+   ],
+   "inclinacion": 14.0,
+   "nuevo": [
+    -12.2,
+    -10.6
+   ]
+  }
+ ],
+ "historial_c3": [
+  {
+   "t": "2026-11-15 15:00:29",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -10.5,
+    -10.4
+   ],
+   "error_tcp": [
+    -0.2,
+    1.0
+   ],
+   "inclinacion": 13.0,
+   "nuevo": [
+    -10.3,
+    -11.4
+   ]
+  }
+ ],
+ "historial_e3": [
+  {
+   "t": "2026-11-15 15:01:06",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -8.8,
+    -11.4
+   ],
+   "error_tcp": [
+    -0.3,
+    -1.5
+   ],
+   "inclinacion": 13.0,
+   "nuevo": [
+    -8.5,
+    -9.9
+   ]
+  }
+ ],
+ "historial_f3": [
+  {
+   "t": "2026-11-15 15:01:42",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -7.0,
+    -11.7
+   ],
+   "error_tcp": [
+    4.3,
+    -1.4
+   ],
+   "inclinacion": 13.0,
+   "nuevo": [
+    -11.3,
+    -10.3
+   ]
+  }
+ ],
+ "historial_g3": [
+  {
+   "t": "2026-11-15 15:02:21",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -4.7,
+    -12.3
+   ],
+   "error_tcp": [
+    2.6,
+    -0.3
+   ],
+   "inclinacion": 14.0,
+   "nuevo": [
+    -7.3,
+    -12.0
+   ]
+  }
+ ],
+ "historial_h3": [
+  {
+   "t": "2026-11-15 15:02:59",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -2.1,
+    -13.1
+   ],
+   "error_tcp": [
+    2.2,
+    -2.3
+   ],
+   "inclinacion": 15.0,
+   "nuevo": [
+    -4.3,
+    -10.8
+   ]
+  }
+ ],
+ "historial_b2": [
+  {
+   "t": "2026-11-15 15:03:41",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.5,
+    -10.5
+   ],
+   "error_tcp": [
+    0.1,
+    -1.0
+   ],
+   "inclinacion": 17.0,
+   "nuevo": [
+    -9.6,
+    -9.5
+   ]
+  }
+ ],
+ "historial_c2": [
+  {
+   "t": "2026-11-15 15:04:20",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -9.3,
+    -11.0
+   ],
+   "error_tcp": [
+    -1.1,
+    -0.2
+   ],
+   "inclinacion": 16.0,
+   "nuevo": [
+    -8.2,
+    -10.8
+   ]
+  }
+ ],
+ "historial_e2": [
+  {
+   "t": "2026-11-15 15:04:59",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -7.9,
+    -11.1
+   ],
+   "error_tcp": [
+    -2.9,
+    -1.4
+   ],
+   "inclinacion": 16.0,
+   "nuevo": [
+    -5.0,
+    -9.7
+   ]
+  }
+ ],
+ "historial_f2": [
+  {
+   "t": "2026-11-15 15:05:38",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -6.4,
+    -11.2
+   ],
+   "error_tcp": [
+    2.9,
+    -0.5
+   ],
+   "inclinacion": 16.0,
+   "nuevo": [
+    -9.3,
+    -10.7
+   ]
+  }
+ ],
+ "historial_b1": [
+  {
+   "t": "2026-11-15 15:06:22",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -8.4,
+    -11.1
+   ],
+   "error_tcp": [
+    -0.2,
+    -0.3
+   ],
+   "inclinacion": 21.0,
+   "nuevo": [
+    -8.2,
+    -10.8
+   ]
+  }
+ ],
+ "historial_c1": [
+  {
+   "t": "2026-11-15 15:07:04",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -8.3,
+    -11.3
+   ],
+   "error_tcp": [
+    0.1,
+    -1.6
+   ],
+   "inclinacion": 20.0,
+   "nuevo": [
+    -8.4,
+    -9.7
+   ]
+  }
+ ],
+ "historial_d1": [
+  {
+   "t": "2026-11-15 15:07:45",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -8.0,
+    -11.1
+   ],
+   "error_tcp": [
+    -0.9,
+    -1.2
+   ],
+   "inclinacion": 19.0,
+   "nuevo": [
+    -7.1,
+    -9.9
+   ]
+  }
+ ],
+ "historial_f1": [
+  {
+   "t": "2026-11-15 15:08:26",
+   "origen": "barrido ChArUco",
+   "usado": [
+    -5.8,
+    -10.7
+   ],
+   "error_tcp": [
+    -1.4,
+    0.2
+   ],
+   "inclinacion": 20.0,
+   "nuevo": [
+    -4.4,
+    -10.9
+   ]
+  }
+ ]
+}
