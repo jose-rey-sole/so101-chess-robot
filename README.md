@@ -6,7 +6,7 @@
 
 Proyecto del curso **Robótica Avanzada** (Mecatrónica, UTEC).
 
-**Equipo:** [José Rey Solé](https://github.com/jose-rey-sole), Alessandro Cartagena Estremadoyro y Marcelo Marinios Herrera.  
+**Equipo:** [José Rey Solé](https://github.com/jose-rey-sole), Alessandro Cartagena Estremadoyro y Marcelo Mariños Herrera.  
 **Profesor:** Oscar Ramos.
 
 ## Resumen
