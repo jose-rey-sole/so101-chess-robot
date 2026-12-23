@@ -11,7 +11,8 @@ La tabla indica la licencia declarada por cada proyecto; no es asesoría legal. 
 | Piezas de ajedrez **Maestro** (sadsnake1, vía Lichess) | `src/control/visor/web/piezas/*.svg` | ⚠️ CC BY-NC-SA 4.0 (**no comercial**, compartir igual) | Citada en el README original del proyecto; confirmar en el [COPYING de Lichess](https://github.com/lichess-org/lila/blob/master/COPYING.md) |
 | Modelos 3D del brazo SO-101 (base, soportes de motor, eslabones) | `hardware/model/`, `hardware/fusion_export/` | Apache-2.0, ver [`licenses/Apache-2.0.txt`](licenses/Apache-2.0.txt) (diseño abierto [SO-ARM100 / SO-101](https://github.com/TheRobotStudio/SO-ARM100), TheRobotStudio) | Licencia declarada en el repositorio original |
 | Pinza **Robonine** (cremallera-piñón) | `hardware/model/`, `hardware/fusion_export/` | CERN-OHL-P-2.0 para CAD y mallas ([repositorio original](https://github.com/roboninecom/SO-ARM100-101-Parallel-Gripper), © Robonine); las versiones hasta v0.3.1 se publicaron bajo GPL-3.0 | Licencia declarada en el repositorio original; aquí no consta de qué versión salió el CAD |
-| Dedos, almohadillas TPU, tablón, tablero, soportes de cámara, piezas de ajedrez impresas | `hardware/` | Sin licencia propia declarada | Forman parte del documento Fusion `Robot_workspace_prueba_gripper` del equipo |
+| **Piezas de ajedrez impresas** | `hardware/` | Propias del equipo | Diseñadas por el equipo, optimizadas para la sujeción con la pinza |
+| Dedos, almohadillas TPU, tablón, tablero, soportes de cámara | `hardware/` | Sin licencia propia declarada | Forman parte del documento Fusion `Robot_workspace_prueba_gripper` del equipo |
 | Servo STS3215 (geometría del CAD) | `hardware/model/` | ⚠️ Origen **por confirmar** | Puede ser CAD del fabricante (Feetech) o una versión simplificada |
 | Calibraciones, pesos de red (`red_casillas.pt`, `red_muneca.pt`), datos y resultados | `calibration/`, `src/*/`, `results/` | Propios del equipo | Sí |
 

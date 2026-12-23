@@ -110,7 +110,7 @@ Un informe anterior (27-nov, partidas previas a la calibración geométrica) doc
 
 ## Hardware
 
-SO-101 *follower* con servos Feetech STS3215, pinza Robonine de cremallera-piñón, dos cámaras USB (fija y de muñeca), tablero impreso sobre un tablón y piezas impresas en 3D. Detalle, modelos y licencias en [`hardware/LEEME.md`](hardware/LEEME.md) y [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+SO-101 *follower* con servos Feetech STS3215, pinza Robonine de cremallera-piñón, dos cámaras USB (fija y de muñeca), tablero impreso sobre un tablón y piezas impresas en 3D. Las piezas de ajedrez las diseñamos nosotros, optimizadas para que la pinza las sujete. Detalle, modelos y licencias en [`hardware/LEEME.md`](hardware/LEEME.md) y [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 | Cámara de muñeca durante un agarre | Gemelo digital en MuJoCo |
 |---|---|
