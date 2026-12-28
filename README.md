@@ -116,7 +116,7 @@ Un informe anterior (27-nov, partidas previas a la calibración geométrica) doc
 
 ### Pruebas automáticas
 
-`cd src && ./py.sh -m pytest -q tests` → **145 pasan, 2 fallan** en esta copia. Los dos fallos ocurren **igual en el código original con los mismos datos**: `test_ruta_alta_reduce_duracion…` (altura mínima de 97,9 mm frente a un umbral de 100 mm) y `test_calibracion_de_la_vista_lateral` (probablemente porque la retícula `lattice_fija_px.npy`, que `jugar.py` regenera en cada partida, ya no corresponde a la foto antigua con la que se escribió el test). Los tests no usan el robot.
+`cd src && ./py.sh -m pytest -q tests` → **145 pasan, 2 fallan** en esta copia, con la calibración de referencia instalada (`bash scripts/instalar_calibracion.sh`) y la calibración de servos de LeRobot (`my_follower.json`, propia de cada robot y no incluida; sin ella fallan más pruebas). Los dos fallos ocurren **igual en el código original con los mismos datos**: `test_ruta_alta_reduce_duracion…` (altura mínima de 97,9 mm frente a un umbral de 100 mm) y `test_calibracion_de_la_vista_lateral` (probablemente porque la retícula `lattice_fija_px.npy`, que `jugar.py` regenera en cada partida, ya no corresponde a la foto antigua con la que se escribió el test). Los tests no usan el robot.
 
 ## Hardware
 
