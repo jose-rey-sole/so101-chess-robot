@@ -15,6 +15,16 @@ Un brazo robótico SO-101 de bajo costo juega partidas de ajedrez completas, con
 
 El sistema combina visión con dos cámaras, detección y clasificación de piezas con redes neuronales, corrección visual de la posición del agarre (PBVS e IBVS), cinemática inversa calibrada, optimización de trayectorias y control dinámico del brazo. Más abajo se detalla qué técnica está realmente en el flujo de la partida y cuál es solo un módulo experimental.
 
+## Reconocimiento
+
+**Primer puesto en el ELMT-Day**, la feria de la facultad de Ingeniería Electrónica y Mecatrónica de UTEC: **Premio Arturo Rojas**, categoría de proyectos de cursos de la carrera de Ingeniería Mecatrónica.
+
+<p align="center">
+  <img src="media/premio_elmt_day.jpg" width="480" alt="El equipo recibe el Premio Arturo Rojas en el ELMT-Day de UTEC">
+</p>
+
+*El equipo (José Rey Solé, Alessandro Cartagena Estremadoyro y Marcelo Mariños Herrera) con el premio.*
+
 ## El problema
 
 Jugar al ajedrez con un brazo de bajo costo es difícil por tres razones:
