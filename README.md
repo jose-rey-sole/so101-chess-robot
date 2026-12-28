@@ -23,7 +23,7 @@ El sistema combina visión con dos cámaras, detección y clasificación de piez
   <img src="media/premio_elmt_day.jpg" width="480" alt="El equipo recibe el Premio Arturo Rojas en el ELMT-Day de UTEC">
 </p>
 
-*El equipo (José Rey Solé, Alessandro Cartagena Estremadoyro y Marcelo Mariños Herrera) con el premio.*
+*De izquierda a derecha: Alessandro Cartagena Estremadoyro, José Rey Solé y Marcelo Mariños Herrera.*
 
 ## El problema
 
